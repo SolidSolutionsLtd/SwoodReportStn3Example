@@ -1,31 +1,87 @@
 const reportDataRaw ={
-  "guid": "e3a08d07-ebff-45c4-b6af-7c516ccd5419",
-  "reportGUID": "4e5fc9de-a8bc-4656-ae56-bf6911bc6552",
-  "reportVersion": "2025.2.0",
-  "schemaVersion": 1,
+  "guid": "4e1eb51b-a422-4691-af68-c1d212e395e4",
+  "reportGUID": "48965347-4cf5-4952-8f01-f3596157ff5d",
+  "reportVersion": "2026.0.1",
+  "schemaVersion": 2,
   "projectName": "SwoodDesign",
   "projectPath": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign.sldasm",
-  "reportPath": "C:\\Swood Reports\\2025_12\\SwoodDesign",
+  "reportPath": "C:\\Swood Reports\\2026_05\\SwoodDesign",
   "variables": [
     {
       "alias": "AutoDrawings",
       "value": "False"
     },
     {
-      "alias": "CUTTINGPATTERN_FULL_RESULT",
-      "value": "[\r\n  {\r\n    \"version\": 1,\r\n    \"stocks\": [\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 0,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 2.0,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"V\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 0.015,\r\n          \"width\": 2.0,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.98,\r\n          \"width\": 2.0,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"V\",\r\n          \"cut-coordinate\": 0.6,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 0.6,\r\n            \"width\": 2.0,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.6,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.6,\r\n              \"width\": 1.98,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.95,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 3,\r\n                  \"rotation\": \"HWT\"\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 0.6,\r\n                \"width\": 0.95,\r\n                \"panel-name\": \"Right_Doors_SwoodDesign_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.6,\r\n                \"width\": 1.025,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.95,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 4,\r\n                    \"rotation\": \"HWT\"\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.6,\r\n                  \"width\": 0.95,\r\n                  \"panel-name\": \"Left_Doors_SwoodDesign_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.6,\r\n                  \"width\": 0.07,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.375,\r\n            \"width\": 2.0,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.375,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.375,\r\n              \"width\": 1.98,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.1,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.375,\r\n                \"width\": 0.1,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"V\",\r\n                \"cut-coordinate\": 1.158,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 5,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.158,\r\n                  \"width\": 0.1,\r\n                  \"panel-name\": \"Front Support_Doors_SwoodDesign_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.212,\r\n                  \"width\": 0.1,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"V\",\r\n                  \"cut-coordinate\": 1.158,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 6,\r\n                      \"rotation\": null\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.158,\r\n                    \"width\": 0.1,\r\n                    \"panel-name\": \"Back Support_Doors_SwoodDesign_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.049,\r\n                    \"width\": 0.1,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.375,\r\n                \"width\": 1.875,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.908,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 2.375,\r\n                  \"width\": 0.908,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"V\",\r\n                  \"cut-coordinate\": 0.6,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 2,\r\n                      \"rotation\": \"HWT\"\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.6,\r\n                    \"width\": 0.908,\r\n                    \"panel-name\": \"Front Support_High Cabinet_SwoodDesign_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.77,\r\n                    \"width\": 0.908,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 2.375,\r\n                  \"width\": 0.962,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 0,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      },\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 0,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 2.0,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"V\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 0.015,\r\n          \"width\": 2.0,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.98,\r\n          \"width\": 2.0,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"V\",\r\n          \"cut-coordinate\": 2.4,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.4,\r\n            \"width\": 2.0,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.4,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.4,\r\n              \"width\": 1.98,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.6,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 0,\r\n                  \"rotation\": null\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 2.4,\r\n                \"width\": 0.6,\r\n                \"panel-name\": \"Left_High Cabinet_SwoodDesign_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.4,\r\n                \"width\": 1.375,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.6,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 1,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 2.4,\r\n                  \"width\": 0.6,\r\n                  \"panel-name\": \"Right_High Cabinet_SwoodDesign_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 2.4,\r\n                  \"width\": 0.77,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": \"waste\",\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 0.575,\r\n            \"width\": 2.0,\r\n            \"panel-name\": \"\",\r\n            \"cut\": null,\r\n            \"cut-coordinate\": 0.0,\r\n            \"cut-half-thickness\": 0.0,\r\n            \"left-stock\": null,\r\n            \"right-stock\": null,\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 0,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      }\r\n    ],\r\n    \"material\": \"MDF 19mm\",\r\n    \"name\": \"MDF Board 19mm\",\r\n    \"db-board-id\": 48,\r\n    \"thickness\": 0.019,\r\n    \"Description\": null,\r\n    \"ProcessOn\": null,\r\n    \"ProcessOnTypedObject\": null,\r\n    \"UserDefined\": false,\r\n    \"ForceExposeToEndUser\": true\r\n  },\r\n  {\r\n    \"version\": 1,\r\n    \"stocks\": [\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 1,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 1.5,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"H\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 0.015,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 1.48,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"H\",\r\n          \"cut-coordinate\": 0.3805,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 0.3805,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.015,\r\n              \"width\": 0.3805,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.98,\r\n              \"width\": 0.3805,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 0.946,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 12,\r\n                  \"rotation\": null\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 0.946,\r\n                \"width\": 0.3805,\r\n                \"panel-name\": \"Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 1,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.029,\r\n                \"width\": 0.3805,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"V\",\r\n                \"cut-coordinate\": 0.946,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 12,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.946,\r\n                  \"width\": 0.3805,\r\n                  \"panel-name\": \"Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.078,\r\n                  \"width\": 0.3805,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"V\",\r\n                  \"cut-coordinate\": 0.946,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 12,\r\n                      \"rotation\": null\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.946,\r\n                    \"width\": 0.3805,\r\n                    \"panel-name\": \"Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.127,\r\n                    \"width\": 0.3805,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 1.0945,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.015,\r\n              \"width\": 1.0945,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.98,\r\n              \"width\": 1.0945,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 1.1515,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 1.1515,\r\n                \"width\": 1.0945,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.472,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 9,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.1515,\r\n                  \"width\": 0.472,\r\n                  \"panel-name\": \"Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.1515,\r\n                  \"width\": 0.6175,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"H\",\r\n                  \"cut-coordinate\": 0.472,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 10,\r\n                      \"rotation\": null\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.1515,\r\n                    \"width\": 0.472,\r\n                    \"panel-name\": \"Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.1515,\r\n                    \"width\": 0.1405,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"H\",\r\n                    \"cut-coordinate\": 0.1,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": null,\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.1515,\r\n                      \"width\": 0.1,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": \"V\",\r\n                      \"cut-coordinate\": 0.95,\r\n                      \"cut-half-thickness\": 0.0025,\r\n                      \"left-stock\": {\r\n                        \"type\": \"item\",\r\n                        \"item\": {\r\n                          \"template-item-id\": 7,\r\n                          \"rotation\": null\r\n                        },\r\n                        \"quantity\": 1,\r\n                        \"length\": 0.95,\r\n                        \"width\": 0.1,\r\n                        \"panel-name\": \"Kickboard_High Cabinet_SwoodDesign_1\",\r\n                        \"cut\": null,\r\n                        \"cut-coordinate\": 0.0,\r\n                        \"cut-half-thickness\": 0.0,\r\n                        \"left-stock\": null,\r\n                        \"right-stock\": null,\r\n                        \"grain-direction\": 1,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"right-stock\": {\r\n                        \"type\": \"waste\",\r\n                        \"item\": null,\r\n                        \"quantity\": 1,\r\n                        \"length\": 0.1965,\r\n                        \"width\": 0.1,\r\n                        \"panel-name\": \"\",\r\n                        \"cut\": null,\r\n                        \"cut-coordinate\": 0.0,\r\n                        \"cut-half-thickness\": 0.0,\r\n                        \"left-stock\": null,\r\n                        \"right-stock\": null,\r\n                        \"grain-direction\": 0,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": \"waste\",\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.1515,\r\n                      \"width\": 0.0355,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 1.8235,\r\n                \"width\": 1.0945,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.593,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.8235,\r\n                  \"width\": 0.593,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"V\",\r\n                  \"cut-coordinate\": 0.819,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 15,\r\n                      \"rotation\": null\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.819,\r\n                    \"width\": 0.593,\r\n                    \"panel-name\": \"Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.9995,\r\n                    \"width\": 0.593,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"V\",\r\n                    \"cut-coordinate\": 0.819,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": \"item\",\r\n                      \"item\": {\r\n                        \"template-item-id\": 16,\r\n                        \"rotation\": null\r\n                      },\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.819,\r\n                      \"width\": 0.593,\r\n                      \"panel-name\": \"Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 1,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": \"waste\",\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.1755,\r\n                      \"width\": 0.593,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.8235,\r\n                  \"width\": 0.4965,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"H\",\r\n                  \"cut-coordinate\": 0.1,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.8235,\r\n                    \"width\": 0.1,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"V\",\r\n                    \"cut-coordinate\": 1.2,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": \"item\",\r\n                      \"item\": {\r\n                        \"template-item-id\": 17,\r\n                        \"rotation\": null\r\n                      },\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.2,\r\n                      \"width\": 0.1,\r\n                      \"panel-name\": \"Kickboard_Doors_SwoodDesign_1\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 1,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": \"waste\",\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.6185,\r\n                      \"width\": 0.1,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.8235,\r\n                    \"width\": 0.3915,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"H\",\r\n                    \"cut-coordinate\": 0.05,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": null,\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.8235,\r\n                      \"width\": 0.05,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": \"V\",\r\n                      \"cut-coordinate\": 1.158,\r\n                      \"cut-half-thickness\": 0.0025,\r\n                      \"left-stock\": {\r\n                        \"type\": \"item\",\r\n                        \"item\": {\r\n                          \"template-item-id\": 14,\r\n                          \"rotation\": null\r\n                        },\r\n                        \"quantity\": 1,\r\n                        \"length\": 1.158,\r\n                        \"width\": 0.05,\r\n                        \"panel-name\": \"Front_Doors_SwoodDesign_1\",\r\n                        \"cut\": null,\r\n                        \"cut-coordinate\": 0.0,\r\n                        \"cut-half-thickness\": 0.0,\r\n                        \"left-stock\": null,\r\n                        \"right-stock\": null,\r\n                        \"grain-direction\": 1,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"right-stock\": {\r\n                        \"type\": \"waste\",\r\n                        \"item\": null,\r\n                        \"quantity\": 1,\r\n                        \"length\": 0.6605,\r\n                        \"width\": 0.05,\r\n                        \"panel-name\": \"\",\r\n                        \"cut\": null,\r\n                        \"cut-coordinate\": 0.0,\r\n                        \"cut-half-thickness\": 0.0,\r\n                        \"left-stock\": null,\r\n                        \"right-stock\": null,\r\n                        \"grain-direction\": 0,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": \"waste\",\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.8235,\r\n                      \"width\": 0.3365,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 1,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      },\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 1,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 1.5,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"V\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 0.015,\r\n          \"width\": 1.5,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.98,\r\n          \"width\": 1.5,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"V\",\r\n          \"cut-coordinate\": 0.908,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 0.908,\r\n            \"width\": 1.5,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.908,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.908,\r\n              \"width\": 1.48,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.6,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 8,\r\n                  \"rotation\": null\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 0.908,\r\n                \"width\": 0.6,\r\n                \"panel-name\": \"Bottom_High Cabinet_SwoodDesign_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 1,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.908,\r\n                \"width\": 0.875,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.585,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 11,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.908,\r\n                  \"width\": 0.585,\r\n                  \"panel-name\": \"Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.908,\r\n                  \"width\": 0.285,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.067,\r\n            \"width\": 1.5,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.067,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.067,\r\n              \"width\": 1.48,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.562,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.067,\r\n                \"width\": 0.562,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"V\",\r\n                \"cut-coordinate\": 1.158,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 13,\r\n                    \"rotation\": null\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.158,\r\n                  \"width\": 0.562,\r\n                  \"panel-name\": \"Bottom_Doors_SwoodDesign_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.904,\r\n                  \"width\": 0.562,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": \"waste\",\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.067,\r\n                \"width\": 0.913,\r\n                \"panel-name\": \"\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 1,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      }\r\n    ],\r\n    \"material\": \"Beech 19mm\",\r\n    \"name\": \"Beech Board 19mm\",\r\n    \"db-board-id\": 5,\r\n    \"thickness\": 0.019,\r\n    \"Description\": null,\r\n    \"ProcessOn\": null,\r\n    \"ProcessOnTypedObject\": null,\r\n    \"UserDefined\": false,\r\n    \"ForceExposeToEndUser\": true\r\n  },\r\n  {\r\n    \"version\": 1,\r\n    \"stocks\": [\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 2,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 1.5,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"H\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 0.015,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 1.48,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"H\",\r\n          \"cut-coordinate\": 0.918,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 0.918,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.015,\r\n              \"width\": 0.918,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.98,\r\n              \"width\": 0.918,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 2.27,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 18,\r\n                  \"rotation\": \"HWT\"\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 2.27,\r\n                \"width\": 0.918,\r\n                \"panel-name\": \"BACK_Back_High Cabinet_SwoodDesign_1_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": \"waste\",\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.705,\r\n                \"width\": 0.918,\r\n                \"panel-name\": \"\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": \"waste\",\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 0.557,\r\n            \"panel-name\": \"\",\r\n            \"cut\": null,\r\n            \"cut-coordinate\": 0.0,\r\n            \"cut-half-thickness\": 0.0,\r\n            \"left-stock\": null,\r\n            \"right-stock\": null,\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 0,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      },\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 2,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 3.0,\r\n        \"width\": 1.5,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"H\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 0.015,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 3.0,\r\n          \"width\": 1.48,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"H\",\r\n          \"cut-coordinate\": 0.931,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 0.931,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.015,\r\n              \"width\": 0.931,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.98,\r\n              \"width\": 0.931,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 1.158,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 19,\r\n                  \"rotation\": \"HWT\"\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 1.158,\r\n                \"width\": 0.931,\r\n                \"panel-name\": \"Back_Doors_SwoodDesign_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": \"waste\",\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 1.817,\r\n                \"width\": 0.931,\r\n                \"panel-name\": \"\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": \"waste\",\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 3.0,\r\n            \"width\": 0.544,\r\n            \"panel-name\": \"\",\r\n            \"cut\": null,\r\n            \"cut-coordinate\": 0.0,\r\n            \"cut-half-thickness\": 0.0,\r\n            \"left-stock\": null,\r\n            \"right-stock\": null,\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 0,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      }\r\n    ],\r\n    \"material\": \"MDF 5mm\",\r\n    \"name\": \"MDF 5mm\",\r\n    \"db-board-id\": 36,\r\n    \"thickness\": 0.005,\r\n    \"Description\": null,\r\n    \"ProcessOn\": null,\r\n    \"ProcessOnTypedObject\": null,\r\n    \"UserDefined\": false,\r\n    \"ForceExposeToEndUser\": true\r\n  },\r\n  {\r\n    \"version\": 1,\r\n    \"stocks\": [\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 3,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 2.44,\r\n        \"width\": 1.22,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"V\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 0.015,\r\n          \"width\": 1.22,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.42,\r\n          \"width\": 1.22,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"V\",\r\n          \"cut-coordinate\": 0.3255,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 0.3255,\r\n            \"width\": 1.22,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"H\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.3255,\r\n              \"width\": 0.015,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.3255,\r\n              \"width\": 1.2,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.565,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 22,\r\n                  \"rotation\": \"HWT\"\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 0.565,\r\n                \"panel-name\": \"Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 1,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 0.63,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.565,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 22,\r\n                    \"rotation\": \"HWT\"\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 0.565,\r\n                  \"panel-name\": \"Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": \"waste\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 0.06,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.0895,\r\n            \"width\": 1.22,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.3255,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.3255,\r\n              \"width\": 1.22,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"H\",\r\n              \"cut-coordinate\": 0.015,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"padding\",\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 0.015,\r\n                \"panel-name\": \"\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 1.2,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.565,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 22,\r\n                    \"rotation\": \"HWT\"\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 0.565,\r\n                  \"panel-name\": \"Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 0.63,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"H\",\r\n                  \"cut-coordinate\": 0.565,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 23,\r\n                      \"rotation\": \"HWT\"\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.3255,\r\n                    \"width\": 0.565,\r\n                    \"panel-name\": \"Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.3255,\r\n                    \"width\": 0.06,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 1.759,\r\n              \"width\": 1.22,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 0.3255,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 1.22,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.015,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"padding\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 0.015,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.3255,\r\n                  \"width\": 1.2,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"H\",\r\n                  \"cut-coordinate\": 0.565,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 23,\r\n                      \"rotation\": \"HWT\"\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.3255,\r\n                    \"width\": 0.565,\r\n                    \"panel-name\": \"Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.3255,\r\n                    \"width\": 0.63,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"H\",\r\n                    \"cut-coordinate\": 0.565,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": \"item\",\r\n                      \"item\": {\r\n                        \"template-item-id\": 23,\r\n                        \"rotation\": \"HWT\"\r\n                      },\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.3255,\r\n                      \"width\": 0.565,\r\n                      \"panel-name\": \"Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 1,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": \"waste\",\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.3255,\r\n                      \"width\": 0.06,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 1.4285,\r\n                \"width\": 1.22,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"H\",\r\n                \"cut-coordinate\": 0.015,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"padding\",\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.4285,\r\n                  \"width\": 0.015,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.4285,\r\n                  \"width\": 1.2,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"H\",\r\n                  \"cut-coordinate\": 0.8506,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": null,\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.4285,\r\n                    \"width\": 0.8506,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": \"V\",\r\n                    \"cut-coordinate\": 0.3255,\r\n                    \"cut-half-thickness\": 0.0025,\r\n                    \"left-stock\": {\r\n                      \"type\": \"item\",\r\n                      \"item\": {\r\n                        \"template-item-id\": 20,\r\n                        \"rotation\": \"HWT\"\r\n                      },\r\n                      \"quantity\": 1,\r\n                      \"length\": 0.3255,\r\n                      \"width\": 0.8506,\r\n                      \"panel-name\": \"Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                      \"cut\": null,\r\n                      \"cut-coordinate\": 0.0,\r\n                      \"cut-half-thickness\": 0.0,\r\n                      \"left-stock\": null,\r\n                      \"right-stock\": null,\r\n                      \"grain-direction\": 1,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"right-stock\": {\r\n                      \"type\": null,\r\n                      \"item\": null,\r\n                      \"quantity\": 1,\r\n                      \"length\": 1.098,\r\n                      \"width\": 0.8506,\r\n                      \"panel-name\": \"\",\r\n                      \"cut\": \"V\",\r\n                      \"cut-coordinate\": 0.3255,\r\n                      \"cut-half-thickness\": 0.0025,\r\n                      \"left-stock\": {\r\n                        \"type\": \"item\",\r\n                        \"item\": {\r\n                          \"template-item-id\": 20,\r\n                          \"rotation\": \"HWT\"\r\n                        },\r\n                        \"quantity\": 1,\r\n                        \"length\": 0.3255,\r\n                        \"width\": 0.8506,\r\n                        \"panel-name\": \"Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                        \"cut\": null,\r\n                        \"cut-coordinate\": 0.0,\r\n                        \"cut-half-thickness\": 0.0,\r\n                        \"left-stock\": null,\r\n                        \"right-stock\": null,\r\n                        \"grain-direction\": 1,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"right-stock\": {\r\n                        \"type\": null,\r\n                        \"item\": null,\r\n                        \"quantity\": 1,\r\n                        \"length\": 0.7675,\r\n                        \"width\": 0.8506,\r\n                        \"panel-name\": \"\",\r\n                        \"cut\": \"V\",\r\n                        \"cut-coordinate\": 0.544,\r\n                        \"cut-half-thickness\": 0.0025,\r\n                        \"left-stock\": {\r\n                          \"type\": \"item\",\r\n                          \"item\": {\r\n                            \"template-item-id\": 21,\r\n                            \"rotation\": \"HWT\"\r\n                          },\r\n                          \"quantity\": 1,\r\n                          \"length\": 0.544,\r\n                          \"width\": 0.8506,\r\n                          \"panel-name\": \"Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                          \"cut\": null,\r\n                          \"cut-coordinate\": 0.0,\r\n                          \"cut-half-thickness\": 0.0,\r\n                          \"left-stock\": null,\r\n                          \"right-stock\": null,\r\n                          \"grain-direction\": 1,\r\n                          \"Description\": null,\r\n                          \"ProcessOn\": null,\r\n                          \"ProcessOnTypedObject\": null,\r\n                          \"UserDefined\": false,\r\n                          \"ForceExposeToEndUser\": true\r\n                        },\r\n                        \"right-stock\": {\r\n                          \"type\": \"waste\",\r\n                          \"item\": null,\r\n                          \"quantity\": 1,\r\n                          \"length\": 0.2185,\r\n                          \"width\": 0.8506,\r\n                          \"panel-name\": \"\",\r\n                          \"cut\": null,\r\n                          \"cut-coordinate\": 0.0,\r\n                          \"cut-half-thickness\": 0.0,\r\n                          \"left-stock\": null,\r\n                          \"right-stock\": null,\r\n                          \"grain-direction\": 0,\r\n                          \"Description\": null,\r\n                          \"ProcessOn\": null,\r\n                          \"ProcessOnTypedObject\": null,\r\n                          \"UserDefined\": false,\r\n                          \"ForceExposeToEndUser\": true\r\n                        },\r\n                        \"grain-direction\": 0,\r\n                        \"Description\": null,\r\n                        \"ProcessOn\": null,\r\n                        \"ProcessOnTypedObject\": null,\r\n                        \"UserDefined\": false,\r\n                        \"ForceExposeToEndUser\": true\r\n                      },\r\n                      \"grain-direction\": 0,\r\n                      \"Description\": null,\r\n                      \"ProcessOn\": null,\r\n                      \"ProcessOnTypedObject\": null,\r\n                      \"UserDefined\": false,\r\n                      \"ForceExposeToEndUser\": true\r\n                    },\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 1.4285,\r\n                    \"width\": 0.3444,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 2,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      },\r\n      {\r\n        \"type\": null,\r\n        \"template-stock-id\": 3,\r\n        \"item\": null,\r\n        \"quantity\": 1,\r\n        \"length\": 2.44,\r\n        \"width\": 1.22,\r\n        \"panel-name\": \"\",\r\n        \"cut\": \"H\",\r\n        \"cut-coordinate\": 0.015,\r\n        \"cut-half-thickness\": 0.0025,\r\n        \"left-stock\": {\r\n          \"type\": \"padding\",\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.44,\r\n          \"width\": 0.015,\r\n          \"panel-name\": \"\",\r\n          \"cut\": null,\r\n          \"cut-coordinate\": 0.0,\r\n          \"cut-half-thickness\": 0.0,\r\n          \"left-stock\": null,\r\n          \"right-stock\": null,\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"right-stock\": {\r\n          \"type\": null,\r\n          \"item\": null,\r\n          \"quantity\": 1,\r\n          \"length\": 2.44,\r\n          \"width\": 1.2,\r\n          \"panel-name\": \"\",\r\n          \"cut\": \"H\",\r\n          \"cut-coordinate\": 0.8506,\r\n          \"cut-half-thickness\": 0.0025,\r\n          \"left-stock\": {\r\n            \"type\": null,\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.44,\r\n            \"width\": 0.8506,\r\n            \"panel-name\": \"\",\r\n            \"cut\": \"V\",\r\n            \"cut-coordinate\": 0.015,\r\n            \"cut-half-thickness\": 0.0025,\r\n            \"left-stock\": {\r\n              \"type\": \"padding\",\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 0.015,\r\n              \"width\": 0.8506,\r\n              \"panel-name\": \"\",\r\n              \"cut\": null,\r\n              \"cut-coordinate\": 0.0,\r\n              \"cut-half-thickness\": 0.0,\r\n              \"left-stock\": null,\r\n              \"right-stock\": null,\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"right-stock\": {\r\n              \"type\": null,\r\n              \"item\": null,\r\n              \"quantity\": 1,\r\n              \"length\": 2.42,\r\n              \"width\": 0.8506,\r\n              \"panel-name\": \"\",\r\n              \"cut\": \"V\",\r\n              \"cut-coordinate\": 0.3255,\r\n              \"cut-half-thickness\": 0.0025,\r\n              \"left-stock\": {\r\n                \"type\": \"item\",\r\n                \"item\": {\r\n                  \"template-item-id\": 20,\r\n                  \"rotation\": \"HWT\"\r\n                },\r\n                \"quantity\": 1,\r\n                \"length\": 0.3255,\r\n                \"width\": 0.8506,\r\n                \"panel-name\": \"Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                \"cut\": null,\r\n                \"cut-coordinate\": 0.0,\r\n                \"cut-half-thickness\": 0.0,\r\n                \"left-stock\": null,\r\n                \"right-stock\": null,\r\n                \"grain-direction\": 1,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"right-stock\": {\r\n                \"type\": null,\r\n                \"item\": null,\r\n                \"quantity\": 1,\r\n                \"length\": 2.0895,\r\n                \"width\": 0.8506,\r\n                \"panel-name\": \"\",\r\n                \"cut\": \"V\",\r\n                \"cut-coordinate\": 0.544,\r\n                \"cut-half-thickness\": 0.0025,\r\n                \"left-stock\": {\r\n                  \"type\": \"item\",\r\n                  \"item\": {\r\n                    \"template-item-id\": 21,\r\n                    \"rotation\": \"HWT\"\r\n                  },\r\n                  \"quantity\": 1,\r\n                  \"length\": 0.544,\r\n                  \"width\": 0.8506,\r\n                  \"panel-name\": \"Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                  \"cut\": null,\r\n                  \"cut-coordinate\": 0.0,\r\n                  \"cut-half-thickness\": 0.0,\r\n                  \"left-stock\": null,\r\n                  \"right-stock\": null,\r\n                  \"grain-direction\": 1,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"right-stock\": {\r\n                  \"type\": null,\r\n                  \"item\": null,\r\n                  \"quantity\": 1,\r\n                  \"length\": 1.5405,\r\n                  \"width\": 0.8506,\r\n                  \"panel-name\": \"\",\r\n                  \"cut\": \"V\",\r\n                  \"cut-coordinate\": 0.544,\r\n                  \"cut-half-thickness\": 0.0025,\r\n                  \"left-stock\": {\r\n                    \"type\": \"item\",\r\n                    \"item\": {\r\n                      \"template-item-id\": 21,\r\n                      \"rotation\": \"HWT\"\r\n                    },\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.544,\r\n                    \"width\": 0.8506,\r\n                    \"panel-name\": \"Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 1,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"right-stock\": {\r\n                    \"type\": \"waste\",\r\n                    \"item\": null,\r\n                    \"quantity\": 1,\r\n                    \"length\": 0.9915,\r\n                    \"width\": 0.8506,\r\n                    \"panel-name\": \"\",\r\n                    \"cut\": null,\r\n                    \"cut-coordinate\": 0.0,\r\n                    \"cut-half-thickness\": 0.0,\r\n                    \"left-stock\": null,\r\n                    \"right-stock\": null,\r\n                    \"grain-direction\": 0,\r\n                    \"Description\": null,\r\n                    \"ProcessOn\": null,\r\n                    \"ProcessOnTypedObject\": null,\r\n                    \"UserDefined\": false,\r\n                    \"ForceExposeToEndUser\": true\r\n                  },\r\n                  \"grain-direction\": 0,\r\n                  \"Description\": null,\r\n                  \"ProcessOn\": null,\r\n                  \"ProcessOnTypedObject\": null,\r\n                  \"UserDefined\": false,\r\n                  \"ForceExposeToEndUser\": true\r\n                },\r\n                \"grain-direction\": 0,\r\n                \"Description\": null,\r\n                \"ProcessOn\": null,\r\n                \"ProcessOnTypedObject\": null,\r\n                \"UserDefined\": false,\r\n                \"ForceExposeToEndUser\": true\r\n              },\r\n              \"grain-direction\": 0,\r\n              \"Description\": null,\r\n              \"ProcessOn\": null,\r\n              \"ProcessOnTypedObject\": null,\r\n              \"UserDefined\": false,\r\n              \"ForceExposeToEndUser\": true\r\n            },\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"right-stock\": {\r\n            \"type\": \"waste\",\r\n            \"item\": null,\r\n            \"quantity\": 1,\r\n            \"length\": 2.44,\r\n            \"width\": 0.3444,\r\n            \"panel-name\": \"\",\r\n            \"cut\": null,\r\n            \"cut-coordinate\": 0.0,\r\n            \"cut-half-thickness\": 0.0,\r\n            \"left-stock\": null,\r\n            \"right-stock\": null,\r\n            \"grain-direction\": 0,\r\n            \"Description\": null,\r\n            \"ProcessOn\": null,\r\n            \"ProcessOnTypedObject\": null,\r\n            \"UserDefined\": false,\r\n            \"ForceExposeToEndUser\": true\r\n          },\r\n          \"grain-direction\": 0,\r\n          \"Description\": null,\r\n          \"ProcessOn\": null,\r\n          \"ProcessOnTypedObject\": null,\r\n          \"UserDefined\": false,\r\n          \"ForceExposeToEndUser\": true\r\n        },\r\n        \"grain-direction\": 2,\r\n        \"Description\": null,\r\n        \"ProcessOn\": null,\r\n        \"ProcessOnTypedObject\": null,\r\n        \"UserDefined\": false,\r\n        \"ForceExposeToEndUser\": true\r\n      }\r\n    ],\r\n    \"material\": \"Beech 16mm\",\r\n    \"name\": \"Beech16\",\r\n    \"db-board-id\": 16,\r\n    \"thickness\": 0.016,\r\n    \"Description\": null,\r\n    \"ProcessOn\": null,\r\n    \"ProcessOnTypedObject\": null,\r\n    \"UserDefined\": false,\r\n    \"ForceExposeToEndUser\": true\r\n  }\r\n]"
+      "alias": "CuttingPatternPlus",
+      "value": "False"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingBottom",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingLeft",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingRight",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_paddingTop",
+      "value": "20"
+    },
+    {
+      "alias": "CuttingPatternPlus_sawHorizontal",
+      "value": "5"
+    },
+    {
+      "alias": "CuttingPatternPlus_sawVertical",
+      "value": "5"
+    },
+    {
+      "alias": "DAY",
+      "value": "18"
     },
     {
       "alias": "DXFPanels",
       "value": "False"
     },
     {
-      "alias": "isCompleted",
+      "alias": "DXFSheets",
       "value": "False"
     },
     {
+      "alias": "eDrawingsFrames",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsHardware",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsPanels",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsProject",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsSheets",
+      "value": "False"
+    },
+    {
+      "alias": "eDrawingsSubFrames",
+      "value": "False"
+    },
+    {
+      "alias": "MODULE_PROGRAMOFFCUTS_ISACTIVE",
+      "value": "True"
+    },
+    {
       "alias": "MONTH",
-      "value": "12"
+      "value": "05"
     },
     {
       "alias": "NESTING_OFFCUTS_AREA_RATIO",
@@ -73,7 +129,7 @@ const reportDataRaw ={
     },
     {
       "alias": "REPORT_VERSION",
-      "value": "2025.2.0"
+      "value": "2026.0.1"
     },
     {
       "alias": "REPORTCFGDIR",
@@ -93,19 +149,15 @@ const reportDataRaw ={
     },
     {
       "alias": "REPORTPATH",
-      "value": "C:\\Swood Reports\\2025_12\\SwoodDesign"
+      "value": "C:\\Swood Reports\\2026_05\\SwoodDesign"
     },
     {
       "alias": "ReportVersion",
-      "value": "3.0.0-beta.1"
+      "value": "3.0.0-beta.11"
     },
     {
       "alias": "SimpleReport",
       "value": "False"
-    },
-    {
-      "alias": "status",
-      "value": "pending"
     },
     {
       "alias": "SummaryAuthor",
@@ -117,7 +169,7 @@ const reportDataRaw ={
     },
     {
       "alias": "SummaryCreatedDate",
-      "value": "14/07/2023 17:20:02"
+      "value": "14/07/2023 18:20:02"
     },
     {
       "alias": "SummaryKeywords",
@@ -129,7 +181,7 @@ const reportDataRaw ={
     },
     {
       "alias": "SummarySavedDate",
-      "value": "24/11/2025 09:54:53"
+      "value": "18/05/2026 20:39:16"
     },
     {
       "alias": "SummarySubject",
@@ -144,15 +196,31 @@ const reportDataRaw ={
       "value": "C:\\Swood Data Directory\\"
     },
     {
+      "alias": "SwoodManager",
+      "value": "False"
+    },
+    {
+      "alias": "SwoodManagerHost",
+      "value": "localhost"
+    },
+    {
+      "alias": "SwoodManagerPort",
+      "value": "5000"
+    },
+    {
+      "alias": "SwoodManagerReportsDirectory",
+      "value": "C:\\Swood Reports"
+    },
+    {
       "alias": "YEAR",
-      "value": "2025"
+      "value": "2026"
     }
   ],
   "serialNumbers": {
     "name": "REPORT_SERIALNUMBERS",
     "variables": []
   },
-  "createdDate": "2025-12-09T14:30:47.7885889+00:00",
+  "createdDate": "2026-05-18T22:59:41.2998697+01:00",
   "createdBy": "AzureAD\\RomelCumare",
   "variableDefinitions": {
     "report": [
@@ -166,14 +234,88 @@ const reportDataRaw ={
         "type": "S"
       },
       {
+        "alias": "CuttingPatternPlus",
+        "type": "B",
+        "desc": "Enable CuttingPatternPlus"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingBottom",
+        "type": "D",
+        "desc": "Bottom padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingLeft",
+        "type": "D",
+        "desc": "Left padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingRight",
+        "type": "D",
+        "desc": "Right padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_paddingTop",
+        "type": "D",
+        "desc": "Top padding"
+      },
+      {
+        "alias": "CuttingPatternPlus_sawHorizontal",
+        "type": "D",
+        "desc": "Saw horizontal thickness "
+      },
+      {
+        "alias": "CuttingPatternPlus_sawVertical",
+        "type": "D",
+        "desc": "Saw vertical thickness "
+      },
+      {
+        "alias": "DAY",
+        "type": "S",
+        "desc": ""
+      },
+      {
         "alias": "DXFPanels",
         "type": "B",
         "desc": ""
       },
       {
-        "alias": "isCompleted",
+        "alias": "DXFSheets",
         "type": "B",
         "desc": ""
+      },
+      {
+        "alias": "eDrawingsFrames",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsHardware",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsPanels",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsProject",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsSheets",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "eDrawingsSubFrames",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "MODULE_PROGRAMOFFCUTS_ISACTIVE",
+        "type": "B"
       },
       {
         "alias": "MONTH",
@@ -263,11 +405,6 @@ const reportDataRaw ={
         "desc": ""
       },
       {
-        "alias": "status",
-        "type": "S",
-        "desc": ""
-      },
-      {
         "alias": "SummaryAuthor",
         "type": "S",
         "desc": ""
@@ -313,22 +450,32 @@ const reportDataRaw ={
         "desc": ""
       },
       {
+        "alias": "SwoodManager",
+        "type": "B",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerHost",
+        "type": "S",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerPort",
+        "type": "I",
+        "desc": ""
+      },
+      {
+        "alias": "SwoodManagerReportsDirectory",
+        "type": "S",
+        "desc": ""
+      },
+      {
         "alias": "YEAR",
         "type": "S",
         "desc": ""
       }
     ],
     "panels": [
-      {
-        "alias": "isCompleted",
-        "type": "B",
-        "desc": ""
-      },
-      {
-        "alias": "isDamaged",
-        "type": "B",
-        "desc": ""
-      },
       {
         "alias": "PAN_ANGLEINPART",
         "type": "A"
@@ -752,6 +899,11 @@ const reportDataRaw ={
         "desc": ""
       },
       {
+        "alias": "MASS",
+        "type": "R",
+        "desc": ""
+      },
+      {
         "alias": "NAME",
         "type": "S"
       },
@@ -855,6 +1007,10 @@ const reportDataRaw ={
       {
         "alias": "BAND_WIDTH",
         "type": "R"
+      },
+      {
+        "alias": "EBMAT_ALPHA_IDX",
+        "type": "S"
       },
       {
         "alias": "EBMAT_C",
@@ -969,16 +1125,28 @@ const reportDataRaw ={
         "type": "S"
       },
       {
-        "alias": "DRAWING_LAYER",
-        "type": "S"
-      },
-      {
         "alias": "EXCLUDE",
         "type": "B"
       },
       {
         "alias": "EXCLUDEID",
         "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
       },
       {
         "alias": "MAT_COSTTYPE",
@@ -1043,14 +1211,6 @@ const reportDataRaw ={
       {
         "alias": "MAT_WITHGRAIN",
         "type": "B"
-      },
-      {
-        "alias": "MATERIAL_TYPE",
-        "type": "S"
-      },
-      {
-        "alias": "MYCUSTOMPROP",
-        "type": "S"
       },
       {
         "alias": "PAINT",
@@ -1144,19 +1304,19 @@ const reportDataRaw ={
       },
       {
         "alias": "PROG_NSHEETSURFACE",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETSURFACEUSEDBYPARTS",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETSURFACEUSEDBYSCRAPS",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_NSHEETWASTEAREA",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_OFFCUTCOUNT",
@@ -1164,7 +1324,7 @@ const reportDataRaw ={
       },
       {
         "alias": "PROG_OFFCUTS_AREA",
-        "type": "S"
+        "type": "AR"
       },
       {
         "alias": "PROG_OP0ZXPANELZ",
@@ -1287,12 +1447,40 @@ const reportDataRaw ={
       {
         "alias": "PROGPART_NESTING_PARENT",
         "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTCOLOR",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTCONFIG",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTINDEX",
+        "type": "I"
+      },
+      {
+        "alias": "PROGPART_NPARENTNAME",
+        "type": "S"
+      },
+      {
+        "alias": "PROGPART_NPARENTPATH",
+        "type": "S"
       }
     ],
     "boards": [
       {
         "alias": "MYBOARDPROP",
         "type": "S"
+      },
+      {
+        "alias": "NBOARD_BOT_GRAIN_ANGLE",
+        "type": "A"
+      },
+      {
+        "alias": "NBOARD_CAN_FLIP_TOP_BOT",
+        "type": "B"
       },
       {
         "alias": "NBOARD_COST",
@@ -1339,12 +1527,20 @@ const reportDataRaw ={
         "type": "D"
       },
       {
+        "alias": "NBOARD_TOP_GRAIN_ANGLE",
+        "type": "A"
+      },
+      {
         "alias": "NBOARD_TYPE",
         "type": "I"
       },
       {
         "alias": "NBOARD_W",
         "type": "D"
+      },
+      {
+        "alias": "TESTING",
+        "type": "S"
       }
     ],
     "tools": [
@@ -1463,6 +1659,310 @@ const reportDataRaw ={
       {
         "alias": "TOOL_USED",
         "type": "B"
+      }
+    ],
+    "shapeVariables": [
+      {
+        "alias": "EBSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBSHAPE_N",
+        "type": "S"
+      }
+    ],
+    "endShapeVariables": [
+      {
+        "alias": "EBENDSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBENDSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBENDSHAPE_N",
+        "type": "S"
+      },
+      {
+        "alias": "EBENDSHAPE_ROUNDED",
+        "type": "B"
+      }
+    ],
+    "additionalShapeVariables": [
+      {
+        "alias": "EBADDSHAPE_D",
+        "type": "S"
+      },
+      {
+        "alias": "EBADDSHAPE_ID",
+        "type": "I"
+      },
+      {
+        "alias": "EBADDSHAPE_N",
+        "type": "S"
+      }
+    ],
+    "bottomMaterialVariables": [
+      {
+        "alias": "BEAM_SAW",
+        "type": "B"
+      },
+      {
+        "alias": "BOARD_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "BOARD_WIDTH",
+        "type": "R"
+      },
+      {
+        "alias": "CATEGORY",
+        "type": "S"
+      },
+      {
+        "alias": "EXCLUDE",
+        "type": "B"
+      },
+      {
+        "alias": "EXCLUDEID",
+        "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_COSTTYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_CUTREF",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_DENSITY",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_DESC",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_ISFORSAW",
+        "type": "B"
+      },
+      {
+        "alias": "MAT_LAYERSCOUNT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_MACHININGCOSTFACTOR",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_NAME",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_STOCKS_AREA",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_STOCKS_COUNT",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_STOCKS_LENGTH",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_STOCKS_VOLUME",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_T",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_TYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_UCOST",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_WITHGRAIN",
+        "type": "B"
+      },
+      {
+        "alias": "PAINT",
+        "type": "B"
+      },
+      {
+        "alias": "WELDMENT",
+        "type": "B"
+      }
+    ],
+    "topMaterialVariables": [
+      {
+        "alias": "BEAM_SAW",
+        "type": "B"
+      },
+      {
+        "alias": "BOARD_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "BOARD_WIDTH",
+        "type": "R"
+      },
+      {
+        "alias": "CATEGORY",
+        "type": "S"
+      },
+      {
+        "alias": "EXCLUDE",
+        "type": "B"
+      },
+      {
+        "alias": "EXCLUDEID",
+        "type": "B"
+      },
+      {
+        "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_LENGTH",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_LEFT",
+        "type": "R"
+      },
+      {
+        "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_COSTTYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_CUTREF",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_DENSITY",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_DESC",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_ISFORSAW",
+        "type": "B"
+      },
+      {
+        "alias": "MAT_LAYERSCOUNT",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_MACHININGCOSTFACTOR",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_NAME",
+        "type": "S"
+      },
+      {
+        "alias": "MAT_STOCKS_AREA",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_STOCKS_COUNT",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_STOCKS_LENGTH",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_STOCKS_VOLUME",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_T",
+        "type": "D"
+      },
+      {
+        "alias": "MAT_TYPE",
+        "type": "I"
+      },
+      {
+        "alias": "MAT_UCOST",
+        "type": "R"
+      },
+      {
+        "alias": "MAT_WITHGRAIN",
+        "type": "B"
+      },
+      {
+        "alias": "PAINT",
+        "type": "B"
+      },
+      {
+        "alias": "WELDMENT",
+        "type": "B"
+      }
+    ],
+    "multiBodyStockVariables": [
+      {
+        "alias": "MBST_BODYL",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_BODYT",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_BODYW",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_B",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_F",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_L",
+        "type": "D"
+      },
+      {
+        "alias": "MBST_EXT_R",
+        "type": "D"
       }
     ],
     "spindles": [
@@ -1594,177 +2094,16 @@ const reportDataRaw ={
   },
   "panels": [
     {
-      "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
-      "name": "Left_High Cabinet_SwoodDesign_1",
-      "programs": [
-        "Left_High Cabinet_SwoodDesign_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599.BOTTOM",
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599.Edge Band1"
-      ],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "1"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "2"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "1"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "2400"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "2400"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "2400"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "2400"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "21.0000000000004"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "21"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "21.0000000000004"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19.0000000000003"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "599"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-01"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Left_High Cabinet_SwoodDesign_1_panel-01.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        },
-        {
-          "documentName": "PDF_PANEL",
-          "type": "PDF_PANEL",
-          "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Left_High Cabinet_SwoodDesign_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+      "ID": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
       "name": "Kickboard_High Cabinet_SwoodDesign_1",
       "programs": [],
       "stocks": [
-        "794c6ecf-e2fb-4398-9bae-a9ca84a6994f.CORE"
+        "47c1c360-aeb4-47a0-b93c-f78b524feb03.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -1811,15 +2150,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_LWEB",
-          "value": "950.000000000001"
+          "value": "950"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "950.000000000001"
+          "value": "950"
         },
         {
           "alias": "PAN_STL",
-          "value": "950.000000000001"
+          "value": "950"
         },
         {
           "alias": "PAN_STT",
@@ -1852,6 +2191,151 @@ const reportDataRaw ={
         {
           "alias": "PAN_WWOEB",
           "value": "100"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-01"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Kickboard_High Cabinet_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        },
+        {
+          "documentName": "PDF_PANEL",
+          "type": "PDF_PANEL",
+          "docType": "DRAWING2PDF",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Kickboard_High Cabinet_SwoodDesign_1_Default.pdf",
+          "hidden": true,
+          "storageType": 0,
+          "exists": false,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2",
+      "name": "Left_High Cabinet_SwoodDesign_1",
+      "programs": [
+        "Left_High Cabinet_SwoodDesign_1_Milling_1_Default"
+      ],
+      "stocks": [
+        "1d64c626-749e-47fe-99d4-9e563270b7d2.BOTTOM",
+        "1d64c626-749e-47fe-99d4-9e563270b7d2.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [
+        "1d64c626-749e-47fe-99d4-9e563270b7d2.Edge Band1"
+      ],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "1"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "2"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "1"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": "000:::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "2400"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "2400"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "2400"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "2400"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "21"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "600"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "21"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "21"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "600"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "600"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "599"
         }
       ],
       "serialNumbers": {
@@ -1875,7 +2359,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Kickboard_High Cabinet_SwoodDesign_1_panel-02.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Left_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -1886,7 +2370,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Kickboard_High Cabinet_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Left_High Cabinet_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -1895,29 +2379,20 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "42eabf59-e148-4cc1-baa8-4112365b304e",
-      "name": "Right_High Cabinet_SwoodDesign_1",
+      "ID": "564568de-a0a9-4194-a2bf-444081f67ab8",
+      "name": "Bottom_High Cabinet_SwoodDesign_1",
       "programs": [
-        "Right_High Cabinet_SwoodDesign_1_Milling_1_Default"
+        "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "42eabf59-e148-4cc1-baa8-4112365b304e.BOTTOM",
-        "42eabf59-e148-4cc1-baa8-4112365b304e.CORE"
+        "564568de-a0a9-4194-a2bf-444081f67ab8.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "42eabf59-e148-4cc1-baa8-4112365b304e.Edgeband1"
+        "564568de-a0a9-4194-a2bf-444081f67ab8.Edge Band1"
       ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -1960,35 +2435,35 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "2400"
+          "value": "908"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "2400"
+          "value": "908"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "2400"
+          "value": "908"
         },
         {
           "alias": "PAN_STL",
-          "value": "2400"
+          "value": "908"
         },
         {
           "alias": "PAN_STT",
-          "value": "21"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PAN_T",
-          "value": "21"
+          "value": "19"
         },
         {
           "alias": "PAN_TWL",
-          "value": "21"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
@@ -2000,11 +2475,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "599.000000000003"
+          "value": "599"
         }
       ],
       "serialNumbers": {
@@ -2028,7 +2503,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Right_High Cabinet_SwoodDesign_1_panel-03.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Bottom_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2038,38 +2513,31 @@ const reportDataRaw ={
           "documentName": "PDF_PANEL",
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Right_High Cabinet_SwoodDesign_1.pdf",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Bottom_High Cabinet_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
-          "exists": true,
+          "exists": false,
           "objType": "PANEL"
         }
       ]
     },
     {
-      "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
-      "name": "Bottom_High Cabinet_SwoodDesign_1",
+      "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
+      "name": "Right_High Cabinet_SwoodDesign_1",
       "programs": [
-        "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default"
+        "Right_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "9df51ea9-eb4b-4f43-a77d-b86996009a01.CORE"
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.BOTTOM",
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "9df51ea9-eb4b-4f43-a77d-b86996009a01.Edge Band1"
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.Edgeband1"
       ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -2112,35 +2580,35 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "908"
+          "value": "2400"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "908"
+          "value": "2400"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "908"
+          "value": "2400"
         },
         {
           "alias": "PAN_STL",
-          "value": "908"
+          "value": "2400"
         },
         {
           "alias": "PAN_STT",
-          "value": "19"
+          "value": "21"
         },
         {
           "alias": "PAN_STW",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PAN_T",
-          "value": "19"
+          "value": "21"
         },
         {
           "alias": "PAN_TWL",
-          "value": "19"
+          "value": "21"
         },
         {
           "alias": "PAN_TWOL",
@@ -2152,11 +2620,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "599.000000000004"
+          "value": "599"
         }
       ],
       "serialNumbers": {
@@ -2180,7 +2648,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Bottom_High Cabinet_SwoodDesign_1_panel-04.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Right_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2190,39 +2658,31 @@ const reportDataRaw ={
           "documentName": "PDF_PANEL",
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Bottom_High Cabinet_SwoodDesign_1.pdf",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Right_High Cabinet_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
-          "exists": false,
+          "exists": true,
           "objType": "PANEL"
         }
       ]
     },
     {
-      "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "name": "Front Support_High Cabinet_SwoodDesign_1",
       "programs": [
         "Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4.BOTTOM",
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4.CORE"
+        "74726bc3-896c-4a21-844b-42a87b5d09e3.BOTTOM",
+        "74726bc3-896c-4a21-844b-42a87b5d09e3.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4.Edgeband1"
+        "74726bc3-896c-4a21-844b-42a87b5d09e3.Edgeband1"
       ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -2281,11 +2741,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PAN_STW",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PAN_T",
@@ -2293,11 +2753,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -2305,11 +2765,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "599.000000000003"
+          "value": "599"
         }
       ],
       "serialNumbers": {
@@ -2333,7 +2793,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front Support_High Cabinet_SwoodDesign_1_panel-05.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front Support_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2344,7 +2804,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front Support_High Cabinet_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front Support_High Cabinet_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -2353,189 +2813,26 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
-      "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
-      "programs": [
-        "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband1",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband2",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband3",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband4"
-      ],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "3"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:001:001:011"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "946"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1151.5"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1149.5"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1151.5"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19.0000000000079"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "472.000000000033"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19.0000000000079"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19.0000000000079"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "1151.5"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "472.000000000033"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "470.000000000033"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-06"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-06.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        },
-        {
-          "documentName": "PDF_PANEL",
-          "type": "PDF_PANEL",
-          "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
         "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "94644e69-7ec8-4784-9f06-c58254304cb3.CORE"
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband1",
-        "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband2",
-        "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband3",
-        "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband4"
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband1",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband2",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband3",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband4"
       ],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -2563,7 +2860,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -2579,23 +2876,23 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_LWEB",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "1149.50000000002"
+          "value": "1149.5"
         },
         {
           "alias": "PAN_STL",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000077"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "PAN_T",
@@ -2603,11 +2900,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000077"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000077"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -2615,11 +2912,151 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "470.000000000004"
+          "value": "470"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-06"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        },
+        {
+          "documentName": "PDF_PANEL",
+          "type": "PDF_PANEL",
+          "docType": "DRAWING2PDF",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
+          "hidden": true,
+          "storageType": 0,
+          "exists": false,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
+      "name": "Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1",
+      "programs": [],
+      "stocks": [
+        "cf92d41d-5a1b-456a-8577-9b5bdcfd0824.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1001.5"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "322"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "322"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "322"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "7"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "1001.5"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "7"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "7"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "7"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "322"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "1001.5"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "1001.5"
         }
       ],
       "serialNumbers": {
@@ -2643,7 +3080,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-07.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2654,7 +3091,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -2663,55 +3100,54 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a",
-      "name": "Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1",
-      "programs": [],
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b",
+      "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
+      "programs": [
+        "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+      ],
       "stocks": [
-        "91479fab-19fb-4905-a925-0b99b53fcb2a.CORE"
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.CORE"
       ],
       "processZones": [],
-      "edgebands": [],
+      "edgebands": [
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband1",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband2",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband3",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband4"
+      ],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBC_RB",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
+          "value": "000:001:001:011"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -2719,55 +3155,55 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_ISSS",
-          "value": "False"
+          "value": "True"
         },
         {
           "alias": "PAN_L",
-          "value": "1001.5"
+          "value": "946"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "321.999999999999"
+          "value": "1151.5"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "321.999999999999"
+          "value": "1149.5"
         },
         {
           "alias": "PAN_STL",
-          "value": "321.999999999999"
+          "value": "1151.5"
         },
         {
           "alias": "PAN_STT",
-          "value": "7.00000000000003"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "1001.5"
+          "value": "472"
         },
         {
           "alias": "PAN_T",
-          "value": "7"
+          "value": "19"
         },
         {
           "alias": "PAN_TWL",
-          "value": "7.00000000000003"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "7.00000000000003"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
-          "value": "NaN"
+          "value": "1151.5"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "1001.5"
+          "value": "472"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "1001.5"
+          "value": "470"
         }
       ],
       "serialNumbers": {
@@ -2791,7 +3227,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-08.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2802,7 +3238,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -2811,24 +3247,16 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+      "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
       "name": "Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [],
       "stocks": [
-        "3b8a4394-5c89-482b-80b4-b6de4e392d67.CORE"
+        "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -2887,7 +3315,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "7.00000000000001"
+          "value": "7"
         },
         {
           "alias": "PAN_STW",
@@ -2899,15 +3327,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "7.00000000000001"
+          "value": "7"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "7.00000000000001"
+          "value": "7"
         },
         {
           "alias": "PAN_W",
-          "value": "NaN"
+          "value": "322"
         },
         {
           "alias": "PAN_WWEB",
@@ -2939,7 +3367,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_panel-09.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -2950,7 +3378,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -2959,24 +3387,16 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+      "ID": "9223ea70-d29f-43c9-bba1-7691b145b162",
       "name": "BACK_Back_High Cabinet_SwoodDesign_1_1",
       "programs": [],
       "stocks": [
-        "3b173794-2d56-459c-95e1-fc47c07e5e64.CORE"
+        "9223ea70-d29f-43c9-bba1-7691b145b162.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -3087,7 +3507,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-BACK_Back_High Cabinet_SwoodDesign_1_1_panel-10.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-BACK_Back_High Cabinet_SwoodDesign_1_1_Défaut.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3098,7 +3518,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/BACK_Back_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/BACK_Back_High Cabinet_SwoodDesign_1_1_Défaut.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3107,26 +3527,18 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+      "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
       "name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1",
       "programs": [
         "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "8ac1da9c-8243-406a-b6ed-bcfef2283844.CORE"
+        "5459dab5-a32f-4d40-9b0d-5c941d01846b.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -3185,11 +3597,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "585.000000000004"
+          "value": "585"
         },
         {
           "alias": "PAN_T",
@@ -3197,11 +3609,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -3209,11 +3621,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_WWEB",
-          "value": "585.000000000004"
+          "value": "585"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "585.000000000004"
+          "value": "585"
         }
       ],
       "serialNumbers": {
@@ -3237,7 +3649,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_panel-11.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3248,7 +3660,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3257,26 +3669,22 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
-      "name": "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
+      "name": "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1",
       "programs": [
-        "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+        "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da.CORE"
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.TOP",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.BOTTOM",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.CORE"
       ],
       "processZones": [],
-      "edgebands": [],
+      "edgebands": [
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.Edgeband1"
+      ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -3287,11 +3695,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "0"
+          "value": "1"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "0"
+          "value": "2"
         },
         {
           "alias": "PAN_EBC_RB",
@@ -3299,11 +3707,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "0"
+          "value": "1"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
+          "value": "000:::"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
@@ -3319,35 +3727,35 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "850.6"
+          "value": "904"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "850.6"
+          "value": "904"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "850.6"
+          "value": "904"
         },
         {
           "alias": "PAN_STL",
-          "value": "850.6"
+          "value": "904"
         },
         {
           "alias": "PAN_STT",
-          "value": "16"
+          "value": "20"
         },
         {
           "alias": "PAN_STW",
-          "value": "325.5"
+          "value": "555"
         },
         {
           "alias": "PAN_T",
-          "value": "16"
+          "value": "20"
         },
         {
           "alias": "PAN_TWL",
-          "value": "16"
+          "value": "20"
         },
         {
           "alias": "PAN_TWOL",
@@ -3355,15 +3763,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_W",
-          "value": "325.5"
+          "value": "555"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "325.5"
+          "value": "555"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "325.5"
+          "value": "554"
         }
       ],
       "serialNumbers": {
@@ -3387,7 +3795,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-12.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3398,7 +3806,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3407,29 +3815,21 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
-      "name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+      "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
+      "name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
-        "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+        "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "b185a4d2-7141-40d1-a375-a0c4b3076f9b.CORE"
+        "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -3457,7 +3857,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -3469,19 +3869,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "850.6"
+          "value": "325.5"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "850.6"
+          "value": "565"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "850.6"
+          "value": "565"
         },
         {
           "alias": "PAN_STL",
-          "value": "850.6"
+          "value": "565"
         },
         {
           "alias": "PAN_STT",
@@ -3489,7 +3889,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STW",
-          "value": "544.000000000006"
+          "value": "325.5"
         },
         {
           "alias": "PAN_T",
@@ -3505,15 +3905,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_W",
-          "value": "544"
+          "value": "565"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "544.000000000006"
+          "value": "325.5"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "544.000000000006"
+          "value": "325.5"
         }
       ],
       "serialNumbers": {
@@ -3537,7 +3937,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-13.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3548,7 +3948,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3557,29 +3957,21 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+      "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
       "name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
         "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "10dc18e6-f5c2-4fab-ad1c-d8ea40698239.CORE"
+        "2034bfab-93cd-47b0-a25b-05f36b0ef131.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -3607,7 +3999,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -3687,7 +4079,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-14.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3698,7 +4090,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3707,29 +4099,21 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
-      "name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+      "ID": "9780a1b6-c849-487c-b89c-3f96940443f5",
+      "name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
-        "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+        "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "aefca79b-d0a6-4696-bf94-59d50d8dc547.CORE"
+        "9780a1b6-c849-487c-b89c-3f96940443f5.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_BL",
@@ -3757,7 +4141,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -3769,19 +4153,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "325.5"
+          "value": "850.6"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "565"
+          "value": "850.6"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "565"
+          "value": "850.6"
         },
         {
           "alias": "PAN_STL",
-          "value": "565"
+          "value": "850.6"
         },
         {
           "alias": "PAN_STT",
@@ -3789,7 +4173,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STW",
-          "value": "325.5"
+          "value": "544"
         },
         {
           "alias": "PAN_T",
@@ -3805,15 +4189,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_W",
-          "value": "565"
+          "value": "544"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "325.5"
+          "value": "544"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "325.5"
+          "value": "544"
         }
       ],
       "serialNumbers": {
@@ -3837,7 +4221,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-15.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -3848,7 +4232,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -3857,31 +4241,23 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
         "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "df9d6b98-4dfc-4047-a964-18a983831671.CORE"
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.CORE"
       ],
       "processZones": [],
       "edgebands": [
-        "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband1",
-        "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband2",
-        "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband3",
-        "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband4"
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband1",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband2",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband3",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband4"
       ],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -3940,7 +4316,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
@@ -3952,11 +4328,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -3992,7 +4368,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_panel-16.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4003,7 +4379,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -4012,30 +4388,18 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
-      "name": "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1",
+      "ID": "6d1351c9-2155-4fff-b766-b913ee66497b",
+      "name": "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
       "programs": [
-        "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
+        "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.TOP",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.BOTTOM",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.CORE"
+        "6d1351c9-2155-4fff-b766-b913ee66497b.CORE"
       ],
       "processZones": [],
-      "edgebands": [
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.Edgeband1"
-      ],
+      "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -4046,11 +4410,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "1"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "2"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_RB",
@@ -4058,11 +4422,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "1"
+          "value": "0"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:::"
+          "value": ":::"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
@@ -4078,51 +4442,51 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "904"
+          "value": "850.6"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "904"
+          "value": "850.6"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "904"
+          "value": "850.6"
         },
         {
           "alias": "PAN_STL",
-          "value": "904"
+          "value": "850.6"
         },
         {
           "alias": "PAN_STT",
-          "value": "19.9999999999998"
+          "value": "16"
         },
         {
           "alias": "PAN_STW",
-          "value": "555.000000000005"
+          "value": "325.5"
         },
         {
           "alias": "PAN_T",
-          "value": "20"
+          "value": "16"
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.9999999999998"
+          "value": "16"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "15.9999999999998"
+          "value": "16"
         },
         {
           "alias": "PAN_W",
-          "value": "555"
+          "value": "325.5"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "555.000000000005"
+          "value": "325.5"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "554.000000000005"
+          "value": "325.5"
         }
       ],
       "serialNumbers": {
@@ -4146,7 +4510,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_panel-17.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4157,7 +4521,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -4166,24 +4530,21 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "5ae5fda4-c019-4499-aaae-619e560f0163",
-      "name": "Bottom_Doors_SwoodDesign_1",
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+      "name": "CounterTop_SwoodDesign",
       "programs": [],
       "stocks": [
-        "5ae5fda4-c019-4499-aaae-619e560f0163.CORE"
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.CORE",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER1",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER2",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER3"
       ],
-      "processZones": [],
+      "processZones": [
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.Top"
+      ],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -4222,55 +4583,55 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_ISSS",
-          "value": "True"
+          "value": "False"
         },
         {
           "alias": "PAN_L",
-          "value": "1158"
+          "value": "2650"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "1158"
+          "value": "2650"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "1158"
+          "value": "2650"
         },
         {
           "alias": "PAN_STL",
-          "value": "1158"
+          "value": "2650"
         },
         {
           "alias": "PAN_STT",
-          "value": "19"
+          "value": "34"
         },
         {
           "alias": "PAN_STW",
-          "value": "562"
+          "value": "650"
         },
         {
           "alias": "PAN_T",
-          "value": "19"
+          "value": "34"
         },
         {
           "alias": "PAN_TWL",
-          "value": "19"
+          "value": "34"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19"
+          "value": "34"
         },
         {
           "alias": "PAN_W",
-          "value": "562"
+          "value": "650"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "562"
+          "value": "650"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "562"
+          "value": "650"
         }
       ],
       "serialNumbers": {
@@ -4294,7 +4655,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Bottom_Doors_SwoodDesign_1_panel-18.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-CounterTop_SwoodDesign_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4305,7 +4666,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Bottom_Doors_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/CounterTop_SwoodDesign_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -4314,27 +4675,19 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "25429eca-2304-4cbd-9d56-740237482a1c",
-      "name": "Right_Doors_SwoodDesign_1",
+      "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365",
+      "name": "Left_Doors_SwoodDesign_1",
       "programs": [
-        "Machine not Configured - Right_Doors_SwoodDesign_1 - Milling"
+        "Left_Doors_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "25429eca-2304-4cbd-9d56-740237482a1c.BOTTOM",
-        "25429eca-2304-4cbd-9d56-740237482a1c.CORE"
+        "d8983e2f-c76c-4dfd-939b-97490cac5365.BOTTOM",
+        "d8983e2f-c76c-4dfd-939b-97490cac5365.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -4393,7 +4746,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STT",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PAN_STW",
@@ -4405,11 +4758,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
@@ -4445,7 +4798,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Right_Doors_SwoodDesign_1_panel-19.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Left_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4455,34 +4808,26 @@ const reportDataRaw ={
           "documentName": "PDF_PANEL",
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Right_Doors_SwoodDesign_1.pdf",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Left_Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
-          "exists": true,
+          "exists": false,
           "objType": "PANEL"
         }
       ]
     },
     {
-      "ID": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
-      "name": "Front_Doors_SwoodDesign_1",
+      "ID": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
+      "name": "Front Support_Doors_SwoodDesign_1",
       "programs": [],
       "stocks": [
-        "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78.CORE"
+        "722097d6-2987-442e-8f9f-f7e0d3f433e1.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -4545,7 +4890,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_STW",
-          "value": "50"
+          "value": "100"
         },
         {
           "alias": "PAN_T",
@@ -4561,15 +4906,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_W",
-          "value": "50"
+          "value": "100"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "50"
+          "value": "100"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "50"
+          "value": "100"
         }
       ],
       "serialNumbers": {
@@ -4593,7 +4938,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Doors_SwoodDesign_1_panel-20.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4604,7 +4949,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Doors_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front Support_Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -4613,60 +4958,47 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62",
-      "name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
+      "ID": "254901b3-89fd-4055-b1b5-6765136a8374",
+      "name": "Front_Doors_SwoodDesign_1",
       "programs": [],
       "stocks": [
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.CORE"
+        "254901b3-89fd-4055-b1b5-6765136a8374.CORE"
       ],
       "processZones": [],
-      "edgebands": [
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband1",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband2",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband3",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband4"
-      ],
+      "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_BL",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "3"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_RB",
-          "value": "3"
+          "value": "0"
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:000:011:011"
+          "value": ":::"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -4678,27 +5010,27 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "1190"
+          "value": "1158"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "819"
+          "value": "1158"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "817"
+          "value": "1158"
         },
         {
           "alias": "PAN_STL",
-          "value": "819"
+          "value": "1158"
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "593"
+          "value": "50"
         },
         {
           "alias": "PAN_T",
@@ -4706,23 +5038,23 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
-          "value": "819"
+          "value": "50"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "593"
+          "value": "50"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "591"
+          "value": "50"
         }
       ],
       "serialNumbers": {
@@ -4746,7 +5078,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_panel-21.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4757,7 +5089,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -4766,60 +5098,50 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f",
-      "name": "Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1",
-      "programs": [],
+      "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
+      "name": "Right_Doors_SwoodDesign_1",
+      "programs": [
+        "Machine not Configured - Right_Doors_SwoodDesign_1 - Milling"
+      ],
       "stocks": [
-        "793e6641-ced5-4a21-9631-66c2692bd70f.CORE"
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af.BOTTOM",
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af.CORE"
       ],
       "processZones": [],
-      "edgebands": [
-        "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband1",
-        "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband2",
-        "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband3",
-        "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband4"
-      ],
+      "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_BL",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "3"
+          "value": "0"
         },
         {
           "alias": "PAN_EBC_RB",
-          "value": "3"
+          "value": "0"
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "4"
+          "value": "0"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": "000:000:011:011"
+          "value": ":::"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "1.5707963267949"
+          "value": "0"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -4831,51 +5153,51 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_L",
-          "value": "1190"
+          "value": "950"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "819"
+          "value": "950"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "817"
+          "value": "950"
         },
         {
           "alias": "PAN_STL",
-          "value": "819"
+          "value": "950"
         },
         {
           "alias": "PAN_STT",
-          "value": "19.0000000000022"
+          "value": "21"
         },
         {
           "alias": "PAN_STW",
-          "value": "593"
+          "value": "600"
         },
         {
           "alias": "PAN_T",
-          "value": "19"
+          "value": "21"
         },
         {
           "alias": "PAN_TWL",
-          "value": "19.0000000000022"
+          "value": "21"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
-          "value": "819"
+          "value": "600"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "593"
+          "value": "600"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "591"
+          "value": "600"
         }
       ],
       "serialNumbers": {
@@ -4899,7 +5221,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_panel-22.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Right_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -4909,485 +5231,28 @@ const reportDataRaw ={
           "documentName": "PDF_PANEL",
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
-      "name": "Kickboard_Doors_SwoodDesign_1",
-      "programs": [
-        "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
-      ],
-      "stocks": [
-        "474a66fd-0b4c-4c76-80c7-1d2710f4d60f.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1200"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "100"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-23"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Kickboard_Doors_SwoodDesign_1_panel-23.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Right_Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": true,
-          "objType": "PANEL"
-        },
-        {
-          "documentName": "PDF_PANEL",
-          "type": "PDF_PANEL",
-          "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Kickboard_Doors_SwoodDesign_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
           "objType": "PANEL"
         }
       ]
     },
     {
-      "ID": "2d648832-e73c-482a-a726-9867744fd99a",
-      "name": "Left_Doors_SwoodDesign_1",
-      "programs": [
-        "Left_Doors_SwoodDesign_1_Milling_1_Default"
-      ],
-      "stocks": [
-        "2d648832-e73c-482a-a726-9867744fd99a.BOTTOM",
-        "2d648832-e73c-482a-a726-9867744fd99a.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "950"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "950"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "950"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "950"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "20.9999999999999"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "21"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "20.9999999999999"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "18.9999999999999"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "600"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "600"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-24"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Left_Doors_SwoodDesign_1_panel-24.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        },
-        {
-          "documentName": "PDF_PANEL",
-          "type": "PDF_PANEL",
-          "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Left_Doors_SwoodDesign_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
-      "name": "Front Support_Doors_SwoodDesign_1",
-      "programs": [],
-      "stocks": [
-        "0331973e-b8f3-4f76-bfb8-991d9e4530f0.CORE"
-      ],
-      "processZones": [],
-      "edgebands": [],
-      "messages": [],
-      "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_BL",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_FR",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_LF",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBC_RB",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
-        },
-        {
-          "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
-        },
-        {
-          "alias": "PAN_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "PAN_ISSS",
-          "value": "True"
-        },
-        {
-          "alias": "PAN_L",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_LWOEB",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STL",
-          "value": "1158"
-        },
-        {
-          "alias": "PAN_STT",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_STW",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_T",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_TWOL",
-          "value": "19"
-        },
-        {
-          "alias": "PAN_W",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWEB",
-          "value": "100"
-        },
-        {
-          "alias": "PAN_WWOEB",
-          "value": "100"
-        }
-      ],
-      "serialNumbers": {
-        "name": "PANEL_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PANEL",
-            "type": "S",
-            "value": "panel-25"
-          },
-          {
-            "alias": "NUM_PANEL_EXT",
-            "type": "S",
-            "value": ""
-          }
-        ]
-      },
-      "documents": [
-        {
-          "documentName": "IMG_PANEL",
-          "type": "IMG_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Front Support_Doors_SwoodDesign_1_panel-25.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "PANEL"
-        },
-        {
-          "documentName": "PDF_PANEL",
-          "type": "PDF_PANEL",
-          "docType": "DRAWING2PDF",
-          "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Front Support_Doors_SwoodDesign_1.pdf",
-          "hidden": true,
-          "storageType": 0,
-          "exists": false,
-          "objType": "PANEL"
-        }
-      ]
-    },
-    {
-      "ID": "e2cae512-9356-4099-bc28-f6154735a2d1",
+      "ID": "dea8ae02-f714-4d6a-9464-8930c96ff450",
       "name": "Back_Doors_SwoodDesign_1",
       "programs": [
         "Back_Doors_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "e2cae512-9356-4099-bc28-f6154735a2d1.CORE"
+        "dea8ae02-f714-4d6a-9464-8930c96ff450.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
-        {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -5434,19 +5299,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_LWEB",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_STL",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PAN_STT",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_STW",
@@ -5458,11 +5323,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_TWL",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PAN_W",
@@ -5483,7 +5348,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PANEL",
             "type": "S",
-            "value": "panel-26"
+            "value": "panel-23"
           },
           {
             "alias": "NUM_PANEL_EXT",
@@ -5498,7 +5363,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Back_Doors_SwoodDesign_1_panel-26.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Back_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5509,7 +5374,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Back_Doors_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Back_Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -5518,24 +5383,298 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
-      "name": "Back Support_Doors_SwoodDesign_1",
-      "programs": [],
+      "ID": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
+      "name": "Kickboard_Doors_SwoodDesign_1",
+      "programs": [
+        "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
+      ],
       "stocks": [
-        "2cb53445-25ed-4c50-ac38-3662aef3fa57.CORE"
+        "caaa45c5-3eb1-40f7-aae9-3f239c89fee7.CORE"
       ],
       "processZones": [],
       "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
           "value": "False"
         },
         {
-          "alias": "isDamaged",
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1200"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "100"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "100"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-24"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Kickboard_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        },
+        {
+          "documentName": "PDF_PANEL",
+          "type": "PDF_PANEL",
+          "docType": "DRAWING2PDF",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Kickboard_Doors_SwoodDesign_1_Default.pdf",
+          "hidden": true,
+          "storageType": 0,
+          "exists": false,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
+      "name": "Bottom_Doors_SwoodDesign_1",
+      "programs": [],
+      "stocks": [
+        "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": ":::"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "0"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
           "value": "False"
         },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "1158"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "562"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "562"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "562"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "562"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
+            "value": "panel-25"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Bottom_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        },
+        {
+          "documentName": "PDF_PANEL",
+          "type": "PDF_PANEL",
+          "docType": "DRAWING2PDF",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Bottom_Doors_SwoodDesign_1_Default.pdf",
+          "hidden": true,
+          "storageType": 0,
+          "exists": false,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "99778382-f929-429d-924c-1cd2f7881a43",
+      "name": "Back Support_Doors_SwoodDesign_1",
+      "programs": [],
+      "stocks": [
+        "99778382-f929-429d-924c-1cd2f7881a43.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [],
+      "messages": [],
+      "variables": [
         {
           "alias": "PAN_ANGLEINPART",
           "value": "0"
@@ -5631,6 +5770,151 @@ const reportDataRaw ={
           {
             "alias": "NUM_PANEL",
             "type": "S",
+            "value": "panel-26"
+          },
+          {
+            "alias": "NUM_PANEL_EXT",
+            "type": "S",
+            "value": ""
+          }
+        ]
+      },
+      "documents": [
+        {
+          "documentName": "IMG_PANEL",
+          "type": "IMG_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Back Support_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "PANEL"
+        },
+        {
+          "documentName": "PDF_PANEL",
+          "type": "PDF_PANEL",
+          "docType": "DRAWING2PDF",
+          "processingStatus": 0,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Back Support_Doors_SwoodDesign_1_Default.pdf",
+          "hidden": true,
+          "storageType": 0,
+          "exists": false,
+          "objType": "PANEL"
+        }
+      ]
+    },
+    {
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77",
+      "name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
+      "programs": [],
+      "stocks": [
+        "165f301a-151e-4061-a4d5-b40aeb725f77.CORE"
+      ],
+      "processZones": [],
+      "edgebands": [
+        "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband1",
+        "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband2",
+        "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband3",
+        "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband4"
+      ],
+      "messages": [],
+      "variables": [
+        {
+          "alias": "PAN_ANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_EBC_BL",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBC_FR",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBC_LF",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBC_RB",
+          "value": "3"
+        },
+        {
+          "alias": "PAN_EBCOUNT",
+          "value": "4"
+        },
+        {
+          "alias": "PAN_EBHOMAGDIAGRAM",
+          "value": "000:000:011:011"
+        },
+        {
+          "alias": "PAN_GRAINANGLEINPART",
+          "value": "1.571"
+        },
+        {
+          "alias": "PAN_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "PAN_ISSS",
+          "value": "True"
+        },
+        {
+          "alias": "PAN_L",
+          "value": "1190"
+        },
+        {
+          "alias": "PAN_LWEB",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_LWOEB",
+          "value": "817"
+        },
+        {
+          "alias": "PAN_STL",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_STT",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_STW",
+          "value": "593"
+        },
+        {
+          "alias": "PAN_T",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_TWOL",
+          "value": "19"
+        },
+        {
+          "alias": "PAN_W",
+          "value": "819"
+        },
+        {
+          "alias": "PAN_WWEB",
+          "value": "593"
+        },
+        {
+          "alias": "PAN_WWOEB",
+          "value": "591"
+        }
+      ],
+      "serialNumbers": {
+        "name": "PANEL_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PANEL",
+            "type": "S",
             "value": "panel-27"
           },
           {
@@ -5646,7 +5930,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-Back Support_Doors_SwoodDesign_1_panel-27.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5657,7 +5941,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/Back Support_Doors_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -5666,57 +5950,52 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "b6b7846e-c949-437d-a188-d604243c193c",
-      "name": "CounterTop_SwoodDesign",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
+      "name": "Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1",
       "programs": [],
       "stocks": [
-        "b6b7846e-c949-437d-a188-d604243c193c.CORE"
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.CORE"
       ],
-      "processZones": [
-        "b6b7846e-c949-437d-a188-d604243c193c.Top"
+      "processZones": [],
+      "edgebands": [
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband1",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband2",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband3",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband4"
       ],
-      "edgebands": [],
       "messages": [],
       "variables": [
         {
-          "alias": "isCompleted",
-          "value": "False"
-        },
-        {
-          "alias": "isDamaged",
-          "value": "False"
-        },
-        {
           "alias": "PAN_ANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_EBC_BL",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBC_FR",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBC_LF",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBC_RB",
-          "value": "0"
+          "value": "3"
         },
         {
           "alias": "PAN_EBCOUNT",
-          "value": "0"
+          "value": "4"
         },
         {
           "alias": "PAN_EBHOMAGDIAGRAM",
-          "value": ":::"
+          "value": "000:000:011:011"
         },
         {
           "alias": "PAN_GRAINANGLEINPART",
-          "value": "0"
+          "value": "1.571"
         },
         {
           "alias": "PAN_GRAINISVERTICAL",
@@ -5724,55 +6003,55 @@ const reportDataRaw ={
         },
         {
           "alias": "PAN_ISSS",
-          "value": "False"
+          "value": "True"
         },
         {
           "alias": "PAN_L",
-          "value": "2650"
+          "value": "1190"
         },
         {
           "alias": "PAN_LWEB",
-          "value": "2650"
+          "value": "819"
         },
         {
           "alias": "PAN_LWOEB",
-          "value": "2650"
+          "value": "817"
         },
         {
           "alias": "PAN_STL",
-          "value": "2650"
+          "value": "819"
         },
         {
           "alias": "PAN_STT",
-          "value": "25.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_STW",
-          "value": "650"
+          "value": "593"
         },
         {
           "alias": "PAN_T",
-          "value": "26"
+          "value": "19"
         },
         {
           "alias": "PAN_TWL",
-          "value": "25.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_TWOL",
-          "value": "25.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PAN_W",
-          "value": "650"
+          "value": "819"
         },
         {
           "alias": "PAN_WWEB",
-          "value": "650"
+          "value": "593"
         },
         {
           "alias": "PAN_WWOEB",
-          "value": "650"
+          "value": "591"
         }
       ],
       "serialNumbers": {
@@ -5796,7 +6075,7 @@ const reportDataRaw ={
           "type": "IMG_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/panels/panel-CounterTop_SwoodDesign_panel-28.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/panels/panel-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -5807,7 +6086,7 @@ const reportDataRaw ={
           "type": "PDF_PANEL",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/panels/CounterTop_SwoodDesign.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/panels/Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -5855,8 +6134,8 @@ const reportDataRaw ={
   ],
   "processZones": [
     {
-      "ID": "b6b7846e-c949-437d-a188-d604243c193c.Top",
-      "panel": "b6b7846e-c949-437d-a188-d604243c193c",
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.Top",
+      "panel": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
       "panelProcess": "Sanding",
       "variables": [
         {
@@ -5886,9 +6165,9 @@ const reportDataRaw ={
   ],
   "stocks": [
     {
-      "ID": "b6b7846e-c949-437d-a188-d604243c193c.CORE",
-      "part": "b6b7846e-c949-437d-a188-d604243c193c",
-      "material": "Oak 26mm",
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.CORE",
+      "part": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+      "material": "Compound Top",
       "messages": [],
       "variables": [
         {
@@ -5897,11 +6176,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "17.9139999999999"
+          "value": "0.0292825"
         },
         {
           "alias": "ST_CPID",
-          "value": "-1"
+          "value": "27"
         },
         {
           "alias": "ST_DESC",
@@ -5933,7 +6212,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "25.9999999999999"
+          "value": "34"
         },
         {
           "alias": "ST_W",
@@ -5944,11 +6223,198 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2cb53445-25ed-4c50-ac38-3662aef3fa57.CORE",
-      "part": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER1",
+      "part": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+      "material": "Oak 2mm",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.3445"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": "LAYER1"
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "2650"
+        },
+        {
+          "alias": "ST_N",
+          "value": "LAYER1"
+        },
+        {
+          "alias": "ST_T",
+          "value": "2"
+        },
+        {
+          "alias": "ST_W",
+          "value": "650"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": null,
+      "multiBodyStockVariables": null
+    },
+    {
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER2",
+      "part": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+      "material": "MDF 16mm",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "1.9292"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "21"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": "LAYER2"
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "2650"
+        },
+        {
+          "alias": "ST_N",
+          "value": "LAYER2"
+        },
+        {
+          "alias": "ST_T",
+          "value": "16"
+        },
+        {
+          "alias": "ST_W",
+          "value": "650"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": null,
+      "multiBodyStockVariables": null
+    },
+    {
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER3",
+      "part": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+      "material": "MDF 16mm",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "1.9292"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "22"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": "LAYER3"
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "2650"
+        },
+        {
+          "alias": "ST_N",
+          "value": "LAYER3"
+        },
+        {
+          "alias": "ST_T",
+          "value": "16"
+        },
+        {
+          "alias": "ST_W",
+          "value": "650"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": null,
+      "multiBodyStockVariables": null
+    },
+    {
+      "ID": "99778382-f929-429d-924c-1cd2f7881a43.CORE",
+      "part": "99778382-f929-429d-924c-1cd2f7881a43",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -5962,7 +6428,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "6"
+          "value": "17"
         },
         {
           "alias": "ST_DESC",
@@ -6005,11 +6471,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "e2cae512-9356-4099-bc28-f6154735a2d1.CORE",
-      "part": "e2cae512-9356-4099-bc28-f6154735a2d1",
+      "ID": "dea8ae02-f714-4d6a-9464-8930c96ff450.CORE",
+      "part": "dea8ae02-f714-4d6a-9464-8930c96ff450",
       "material": "MDF 5mm",
       "messages": [],
       "variables": [
@@ -6019,7 +6486,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.377334299999985"
+          "value": "0.3773343"
         },
         {
           "alias": "ST_CPID",
@@ -6047,7 +6514,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "ST_N",
@@ -6055,7 +6522,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "ST_W",
@@ -6066,11 +6533,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "5ae5fda4-c019-4499-aaae-619e560f0163.CORE",
-      "part": "5ae5fda4-c019-4499-aaae-619e560f0163",
+      "ID": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3.CORE",
+      "part": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6084,7 +6552,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "13"
+          "value": "8"
         },
         {
           "alias": "ST_DESC",
@@ -6127,11 +6595,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "0331973e-b8f3-4f76-bfb8-991d9e4530f0.CORE",
-      "part": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
+      "ID": "722097d6-2987-442e-8f9f-f7e0d3f433e1.CORE",
+      "part": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -6145,7 +6614,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "5"
+          "value": "15"
         },
         {
           "alias": "ST_DESC",
@@ -6188,11 +6657,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78.CORE",
-      "part": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
+      "ID": "254901b3-89fd-4055-b1b5-6765136a8374.CORE",
+      "part": "254901b3-89fd-4055-b1b5-6765136a8374",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6202,11 +6672,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.330030000000001"
+          "value": "0.33003"
         },
         {
           "alias": "ST_CPID",
-          "value": "14"
+          "value": "6"
         },
         {
           "alias": "ST_DESC",
@@ -6249,11 +6719,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f.CORE",
-      "part": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3.CORE",
+      "part": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6263,11 +6734,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.76830190000033"
+          "value": "2.7683019"
         },
         {
           "alias": "ST_CPID",
-          "value": "16"
+          "value": "10"
         },
         {
           "alias": "ST_DESC",
@@ -6299,7 +6770,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000022"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -6310,11 +6781,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62.CORE",
-      "part": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77.CORE",
+      "part": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6324,11 +6796,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.76830190000002"
+          "value": "2.7683019"
         },
         {
           "alias": "ST_CPID",
-          "value": "15"
+          "value": "9"
         },
         {
           "alias": "ST_DESC",
@@ -6360,7 +6832,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -6371,11 +6843,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f.CORE",
-      "part": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
+      "ID": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7.CORE",
+      "part": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6389,7 +6862,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "17"
+          "value": "7"
         },
         {
           "alias": "ST_DESC",
@@ -6432,11 +6905,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2d648832-e73c-482a-a726-9867744fd99a.BOTTOM",
-      "part": "2d648832-e73c-482a-a726-9867744fd99a",
+      "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365.BOTTOM",
+      "part": "d8983e2f-c76c-4dfd-939b-97490cac5365",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -6493,11 +6967,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "2d648832-e73c-482a-a726-9867744fd99a.CORE",
-      "part": "2d648832-e73c-482a-a726-9867744fd99a",
+      "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365.CORE",
+      "part": "d8983e2f-c76c-4dfd-939b-97490cac5365",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -6507,11 +6982,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.758099999999996"
+          "value": "0.7581"
         },
         {
           "alias": "ST_CPID",
-          "value": "4"
+          "value": "14"
         },
         {
           "alias": "ST_DESC",
@@ -6543,7 +7018,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -6554,11 +7029,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "25429eca-2304-4cbd-9d56-740237482a1c.BOTTOM",
-      "part": "25429eca-2304-4cbd-9d56-740237482a1c",
+      "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af.BOTTOM",
+      "part": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -6615,11 +7091,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "25429eca-2304-4cbd-9d56-740237482a1c.CORE",
-      "part": "25429eca-2304-4cbd-9d56-740237482a1c",
+      "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af.CORE",
+      "part": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -6629,11 +7106,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.758099999999996"
+          "value": "0.7581"
         },
         {
           "alias": "ST_CPID",
-          "value": "3"
+          "value": "16"
         },
         {
           "alias": "ST_DESC",
@@ -6665,7 +7142,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -6676,11 +7153,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64.CORE",
-      "part": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+      "ID": "9223ea70-d29f-43c9-bba1-7691b145b162.CORE",
+      "part": "9223ea70-d29f-43c9-bba1-7691b145b162",
       "material": "MDF 5mm",
       "messages": [],
       "variables": [
@@ -6690,7 +7168,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.729351000000001"
+          "value": "0.729351"
         },
         {
           "alias": "ST_CPID",
@@ -6737,11 +7215,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da.CORE",
-      "part": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+      "ID": "6d1351c9-2155-4fff-b766-b913ee66497b.CORE",
+      "part": "6d1351c9-2155-4fff-b766-b913ee66497b",
       "material": "Beech 16mm",
       "messages": [],
       "variables": [
@@ -6755,7 +7234,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "20"
+          "value": "26"
         },
         {
           "alias": "ST_DESC",
@@ -6798,11 +7277,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b.CORE",
-      "part": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+      "ID": "9780a1b6-c849-487c-b89c-3f96940443f5.CORE",
+      "part": "9780a1b6-c849-487c-b89c-3f96940443f5",
       "material": "Beech 16mm",
       "messages": [],
       "variables": [
@@ -6812,11 +7292,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.22108672000003"
+          "value": "2.22108672"
         },
         {
           "alias": "ST_CPID",
-          "value": "21"
+          "value": "25"
         },
         {
           "alias": "ST_DESC",
@@ -6852,18 +7332,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "544.000000000006"
+          "value": "544"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01.CORE",
-      "part": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+      "ID": "564568de-a0a9-4194-a2bf-444081f67ab8.CORE",
+      "part": "564568de-a0a9-4194-a2bf-444081f67ab8",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -6873,11 +7354,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.10536000000002"
+          "value": "3.10536"
         },
         {
           "alias": "ST_CPID",
-          "value": "8"
+          "value": "1"
         },
         {
           "alias": "ST_DESC",
@@ -6913,18 +7394,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000004"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4.BOTTOM",
-      "part": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3.BOTTOM",
+      "part": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -6934,7 +7416,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.103512000000001"
+          "value": "0.103512"
         },
         {
           "alias": "ST_CPID",
@@ -6974,18 +7456,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000003"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4.CORE",
-      "part": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3.CORE",
+      "part": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -6999,7 +7482,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_CPID",
-          "value": "2"
+          "value": "13"
         },
         {
           "alias": "ST_DESC",
@@ -7031,22 +7514,23 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000003"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671.CORE",
-      "part": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08.CORE",
+      "part": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -7056,11 +7540,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "2.05173209999999"
+          "value": "2.0517321"
         },
         {
           "alias": "ST_CPID",
-          "value": "12"
+          "value": "5"
         },
         {
           "alias": "ST_DESC",
@@ -7092,7 +7576,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -7103,11 +7587,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3.CORE",
-      "part": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668.CORE",
+      "part": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -7117,72 +7602,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.09799560000132"
+          "value": "3.097995600004"
         },
         {
           "alias": "ST_CPID",
-          "value": "10"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": "CORE"
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "4"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "1151.50000000002"
-        },
-        {
-          "alias": "ST_N",
-          "value": "CORE"
-        },
-        {
-          "alias": "ST_T",
-          "value": "19.0000000000077"
-        },
-        {
-          "alias": "ST_W",
-          "value": "472.000000000004"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": null
-    },
-    {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0.CORE",
-      "part": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
-      "material": "Beech 19mm",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "3.0979956000015"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "9"
+          "value": "2"
         },
         {
           "alias": "ST_DESC",
@@ -7214,22 +7638,23 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "ST_W",
-          "value": "472.000000000033"
+          "value": "472"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f.CORE",
-      "part": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b.CORE",
+      "part": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -7239,11 +7664,73 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.541500000000001"
+          "value": "3.097995600005"
         },
         {
           "alias": "ST_CPID",
-          "value": "7"
+          "value": "3"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": "CORE"
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "4"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "1151.5"
+        },
+        {
+          "alias": "ST_N",
+          "value": "CORE"
+        },
+        {
+          "alias": "ST_T",
+          "value": "19"
+        },
+        {
+          "alias": "ST_W",
+          "value": "472"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": null,
+      "multiBodyStockVariables": null
+    },
+    {
+      "ID": "47c1c360-aeb4-47a0-b93c-f78b524feb03.CORE",
+      "part": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
+      "material": "Beech 19mm",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.5415"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "0"
         },
         {
           "alias": "ST_DESC",
@@ -7267,7 +7754,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "950.000000000001"
+          "value": "950"
         },
         {
           "alias": "ST_N",
@@ -7286,11 +7773,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67.CORE",
-      "part": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+      "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e.CORE",
+      "part": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
       "material": "Glass 7mm",
       "messages": [],
       "variables": [
@@ -7336,7 +7824,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "7.00000000000001"
+          "value": "7"
         },
         {
           "alias": "ST_W",
@@ -7347,11 +7835,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239.CORE",
-      "part": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+      "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131.CORE",
+      "part": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
       "material": "Beech 16mm",
       "messages": [],
       "variables": [
@@ -7361,11 +7850,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.882756000000001"
+          "value": "0.882756"
         },
         {
           "alias": "ST_CPID",
-          "value": "22"
+          "value": "24"
         },
         {
           "alias": "ST_DESC",
@@ -7408,11 +7897,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599.BOTTOM",
-      "part": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+      "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2.BOTTOM",
+      "part": "1d64c626-749e-47fe-99d4-9e563270b7d2",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -7469,11 +7959,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599.CORE",
-      "part": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+      "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2.CORE",
+      "part": "1d64c626-749e-47fe-99d4-9e563270b7d2",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -7483,11 +7974,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "1.91520000000003"
+          "value": "1.9152"
         },
         {
           "alias": "ST_CPID",
-          "value": "0"
+          "value": "11"
         },
         {
           "alias": "ST_DESC",
@@ -7519,7 +8010,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000003"
+          "value": "19"
         },
         {
           "alias": "ST_W",
@@ -7530,11 +8021,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844.CORE",
-      "part": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+      "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b.CORE",
+      "part": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
       "material": "Beech 19mm",
       "messages": [],
       "variables": [
@@ -7544,11 +8036,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "3.02772600000004"
+          "value": "3.027726"
         },
         {
           "alias": "ST_CPID",
-          "value": "11"
+          "value": "4"
         },
         {
           "alias": "ST_DESC",
@@ -7580,22 +8072,23 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "ST_W",
-          "value": "585.000000000004"
+          "value": "585"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a.CORE",
-      "part": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+      "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824.CORE",
+      "part": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
       "material": "Glass 7mm",
       "messages": [],
       "variables": [
@@ -7633,7 +8126,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "321.999999999999"
+          "value": "322"
         },
         {
           "alias": "ST_N",
@@ -7641,7 +8134,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "7.00000000000003"
+          "value": "7"
         },
         {
           "alias": "ST_W",
@@ -7652,11 +8145,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547.CORE",
-      "part": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+      "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3.CORE",
+      "part": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
       "material": "Beech 16mm",
       "messages": [],
       "variables": [
@@ -7666,7 +8160,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.882756000000001"
+          "value": "0.882756"
         },
         {
           "alias": "ST_CPID",
@@ -7713,11 +8207,12 @@ const reportDataRaw ={
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "42eabf59-e148-4cc1-baa8-4112365b304e.BOTTOM",
-      "part": "42eabf59-e148-4cc1-baa8-4112365b304e",
+      "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.BOTTOM",
+      "part": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -7727,7 +8222,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.273600000000001"
+          "value": "0.2736"
         },
         {
           "alias": "ST_CPID",
@@ -7767,18 +8262,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000003"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "42eabf59-e148-4cc1-baa8-4112365b304e.CORE",
-      "part": "42eabf59-e148-4cc1-baa8-4112365b304e",
+      "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.CORE",
+      "part": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
       "material": "MDF 19mm",
       "messages": [],
       "variables": [
@@ -7788,11 +8284,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "1.91520000000001"
+          "value": "1.9152"
         },
         {
           "alias": "ST_CPID",
-          "value": "1"
+          "value": "12"
         },
         {
           "alias": "ST_DESC",
@@ -7828,18 +8324,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000003"
+          "value": "600"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.TOP",
-      "part": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.TOP",
+      "part": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -7849,7 +8346,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.0953268000000008"
+          "value": "0.0953268"
         },
         {
           "alias": "ST_CPID",
@@ -7889,18 +8386,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "555.000000000005"
+          "value": "555"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.BOTTOM",
-      "part": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.BOTTOM",
+      "part": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "material": "Beech 1mm",
       "messages": [],
       "variables": [
@@ -7910,7 +8408,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.0953268000000008"
+          "value": "0.0953268"
         },
         {
           "alias": "ST_CPID",
@@ -7950,18 +8448,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "555.000000000005"
+          "value": "555"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.CORE",
-      "part": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.CORE",
+      "part": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "material": "MDF 16mm",
       "messages": [],
       "variables": [
@@ -7971,11 +8470,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.561926399999997"
+          "value": "0.5619264"
         },
         {
           "alias": "ST_CPID",
-          "value": "-1"
+          "value": "20"
         },
         {
           "alias": "ST_DESC",
@@ -8007,264 +8506,23 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "15.9999999999998"
+          "value": "16"
         },
         {
           "alias": "ST_W",
-          "value": "555.000000000005"
+          "value": "555"
         }
       ],
       "serialNumbers": {
         "name": "STOCK_SERIALNUMBERS",
         "variables": []
       },
-      "documents": null
+      "documents": null,
+      "multiBodyStockVariables": null
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "MBS_Angle1",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_Angle2",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
-        },
-        {
-          "alias": "MBS_Length",
-          "value": "600"
-        },
-        {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "4"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "6200"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "0.412750000000002"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "82.5500000000004"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "44.4500000000004"
-        },
-        {
-          "alias": "ST_W",
-          "value": "600.000000000001"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
-        {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
-        }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "MBS_Angle1",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_Angle2",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
-        },
-        {
-          "alias": "MBS_Length",
-          "value": "600"
-        },
-        {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "4"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "6200"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "0.412750000000002"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "82.5500000000004"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "44.4500000000002"
-        },
-        {
-          "alias": "ST_W",
-          "value": "600"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
-        {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
-        }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
       "material": "Steel",
       "messages": [],
       "variables": [
@@ -8322,7 +8580,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_COST",
-          "value": "0.412750000000002"
+          "value": "0.41275"
         },
         {
           "alias": "ST_CPID",
@@ -8350,19 +8608,19 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "82.5500000000004"
+          "value": "82.55"
         },
         {
           "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]"
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]"
         },
         {
           "alias": "ST_T",
-          "value": "950.000000000002"
+          "value": "950"
         },
         {
           "alias": "ST_W",
-          "value": "44.4500000000007"
+          "value": "44.45"
         }
       ],
       "serialNumbers": {
@@ -8375,17 +8633,802 @@ const reportDataRaw ={
           "type": "IMG_MULTIBODY_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4].jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5].jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
           "objType": "STOCK"
         }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "950"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
       ]
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Trim/Extend1[2]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<2>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "950"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "4"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "6200"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.41275"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "82.55"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "950"
+        },
+        {
+          "alias": "ST_W",
+          "value": "44.45"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "950"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<2>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "950"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "4"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "6200"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.41275"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "82.55"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "950"
+        },
+        {
+          "alias": "ST_W",
+          "value": "44.45"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "950"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "0°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "0°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 2.25 x 1.5 RECT x 0.104 WALL<2>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 2.25 x 1.5 RECT x 0.104 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "523.8"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "1"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "2993.6"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.1905"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "38.1"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "57.15"
+        },
+        {
+          "alias": "ST_W",
+          "value": "523.8"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "38.1"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "57.15"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "523.8"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "600"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "4"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "6200"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.41275"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "82.55"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "44.45"
+        },
+        {
+          "alias": "ST_W",
+          "value": "600"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "600"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "600"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "4"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "6200"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.41275"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "82.55"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "44.45"
+        },
+        {
+          "alias": "ST_W",
+          "value": "600"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "600"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Trim/Extend1[2]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
       "material": "Steel",
       "messages": [],
       "variables": [
@@ -8483,7 +9526,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "38.1000000000007"
+          "value": "38.1"
         }
       ],
       "serialNumbers": {
@@ -8496,17 +9539,47 @@ const reportDataRaw ={
           "type": "IMG_MULTIBODY_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Trim/Extend1[2].jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Trim/Extend1[2].jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
           "objType": "STOCK"
         }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "1234.9"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "57.15"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "38.1"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
       ]
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
       "material": "Steel",
       "messages": [],
       "variables": [
@@ -8536,7 +9609,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<2>"
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
         },
         {
           "alias": "MBS_Description",
@@ -8544,7 +9617,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MBS_Length",
-          "value": "950"
+          "value": "600"
         },
         {
           "alias": "MBS_Material",
@@ -8592,132 +9665,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "82.5499999999999"
+          "value": "82.55"
         },
         {
           "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "950"
-        },
-        {
-          "alias": "ST_W",
-          "value": "44.4500000000002"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
-        {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
-        }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "MBS_Angle1",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_Angle2",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
-        },
-        {
-          "alias": "MBS_Length",
-          "value": "600"
-        },
-        {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "4"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "6200"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "0.412750000000002"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "82.5500000000004"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]"
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]"
         },
         {
           "alias": "ST_T",
@@ -8725,7 +9677,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "600.000000000001"
+          "value": "600"
         }
       ],
       "serialNumbers": {
@@ -8738,259 +9690,47 @@ const reportDataRaw ={
           "type": "IMG_MULTIBODY_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7].jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1].jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
           "objType": "STOCK"
         }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
+      ],
+      "multiBodyStockVariables": [
         {
-          "alias": "MBS_Angle1",
-          "value": "45°"
+          "alias": "MBST_BODYL",
+          "value": "82.55"
         },
         {
-          "alias": "MBS_Angle2",
-          "value": "45°"
+          "alias": "MBST_BODYT",
+          "value": "44.45"
         },
         {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
-        },
-        {
-          "alias": "MBS_Length",
+          "alias": "MBST_BODYW",
           "value": "600"
         },
         {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "4"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "6200"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
+          "alias": "MBST_EXT_B",
           "value": "0"
         },
         {
-          "alias": "ST_COST",
-          "value": "0.412750000000002"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
+          "alias": "MBST_EXT_F",
           "value": "0"
         },
         {
-          "alias": "ST_EBCOUNT",
+          "alias": "MBST_EXT_L",
           "value": "0"
         },
         {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "82.5500000000004"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "44.4500000000007"
-        },
-        {
-          "alias": "ST_W",
-          "value": "600.000000000001"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
-        {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
+          "alias": "MBST_EXT_R",
+          "value": "0"
         }
       ]
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "MBS_Angle1",
-          "value": "0°"
-        },
-        {
-          "alias": "MBS_Angle2",
-          "value": "0°"
-        },
-        {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 2.25 x 1.5 RECT x 0.104 WALL<2>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 2.25 x 1.5 RECT x 0.104 WALL"
-        },
-        {
-          "alias": "MBS_Length",
-          "value": "523.8"
-        },
-        {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "1"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "2993.6"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "0.190500000000005"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "38.1000000000009"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "57.15"
-        },
-        {
-          "alias": "ST_W",
-          "value": "523.8"
-        }
-      ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
-        {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
-        }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Trim/Extend1[1]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Trim/Extend1[1]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
       "material": "Steel",
       "messages": [],
       "variables": [
@@ -9084,11 +9824,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_T",
-          "value": "57.1499999999999"
+          "value": "57.15"
         },
         {
           "alias": "ST_W",
-          "value": "38.1000000000002"
+          "value": "38.1"
         }
       ],
       "serialNumbers": {
@@ -9101,138 +9841,47 @@ const reportDataRaw ={
           "type": "IMG_MULTIBODY_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Trim/Extend1[1].jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Trim/Extend1[1].jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
           "objType": "STOCK"
-        }
-      ]
-    },
-    {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-      "material": "Steel",
-      "messages": [],
-      "variables": [
-        {
-          "alias": "MBS_Angle1",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_Angle2",
-          "value": "45°"
-        },
-        {
-          "alias": "MBS_BB_Length",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Thickness",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Volume",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_BB_Width",
-          "value": "0"
-        },
-        {
-          "alias": "MBS_Cutlist",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<2>"
-        },
-        {
-          "alias": "MBS_Description",
-          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
-        },
-        {
-          "alias": "MBS_Length",
-          "value": "950"
-        },
-        {
-          "alias": "MBS_Material",
-          "value": "Steel"
-        },
-        {
-          "alias": "MBS_Quantity",
-          "value": "4"
-        },
-        {
-          "alias": "MBS_TotalLength",
-          "value": "6200"
-        },
-        {
-          "alias": "ST_ANGLEINPANEL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_COST",
-          "value": "0.412750000000002"
-        },
-        {
-          "alias": "ST_CPID",
-          "value": "-1"
-        },
-        {
-          "alias": "ST_DESC",
-          "value": ""
-        },
-        {
-          "alias": "ST_DFIL",
-          "value": "0"
-        },
-        {
-          "alias": "ST_EBCOUNT",
-          "value": "0"
-        },
-        {
-          "alias": "ST_GRAINISVERTICAL",
-          "value": "False"
-        },
-        {
-          "alias": "ST_ISCURVED",
-          "value": "False"
-        },
-        {
-          "alias": "ST_L",
-          "value": "82.5500000000004"
-        },
-        {
-          "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]"
-        },
-        {
-          "alias": "ST_T",
-          "value": "950"
-        },
-        {
-          "alias": "ST_W",
-          "value": "44.45"
         }
       ],
-      "serialNumbers": {
-        "name": "STOCK_SERIALNUMBERS",
-        "variables": []
-      },
-      "documents": [
+      "multiBodyStockVariables": [
         {
-          "documentName": "IMG_MULTIBODY_PANEL",
-          "type": "IMG_MULTIBODY_PANEL",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5].jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "STOCK"
+          "alias": "MBST_BODYL",
+          "value": "1234.9"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "57.15"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "38.1"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
         }
       ]
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]",
-      "part": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
       "material": "Steel",
       "messages": [],
       "variables": [
@@ -9318,11 +9967,11 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_L",
-          "value": "82.5499999999999"
+          "value": "82.55"
         },
         {
           "alias": "ST_N",
-          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]"
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]"
         },
         {
           "alias": "ST_T",
@@ -9330,7 +9979,7 @@ const reportDataRaw ={
         },
         {
           "alias": "ST_W",
-          "value": "44.4500000000003"
+          "value": "44.45"
         }
       ],
       "serialNumbers": {
@@ -9343,23 +9992,207 @@ const reportDataRaw ={
           "type": "IMG_MULTIBODY_PANEL",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3].jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4].jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
           "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "950"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]",
+      "part": "709d75d7-ba96-4054-8ee5-40498b002326",
+      "material": "Steel",
+      "messages": [],
+      "variables": [
+        {
+          "alias": "MBS_Angle1",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_Angle2",
+          "value": "45°"
+        },
+        {
+          "alias": "MBS_BB_Length",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Thickness",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Volume",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_BB_Width",
+          "value": "0"
+        },
+        {
+          "alias": "MBS_Cutlist",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL<1>"
+        },
+        {
+          "alias": "MBS_Description",
+          "value": "AL TUBE 3.25 x 1.75 RECT x 0.08 WALL"
+        },
+        {
+          "alias": "MBS_Length",
+          "value": "600"
+        },
+        {
+          "alias": "MBS_Material",
+          "value": "Steel"
+        },
+        {
+          "alias": "MBS_Quantity",
+          "value": "4"
+        },
+        {
+          "alias": "MBS_TotalLength",
+          "value": "6200"
+        },
+        {
+          "alias": "ST_ANGLEINPANEL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_COST",
+          "value": "0.41275"
+        },
+        {
+          "alias": "ST_CPID",
+          "value": "-1"
+        },
+        {
+          "alias": "ST_DESC",
+          "value": ""
+        },
+        {
+          "alias": "ST_DFIL",
+          "value": "0"
+        },
+        {
+          "alias": "ST_EBCOUNT",
+          "value": "0"
+        },
+        {
+          "alias": "ST_GRAINISVERTICAL",
+          "value": "False"
+        },
+        {
+          "alias": "ST_ISCURVED",
+          "value": "False"
+        },
+        {
+          "alias": "ST_L",
+          "value": "82.55"
+        },
+        {
+          "alias": "ST_N",
+          "value": "Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]"
+        },
+        {
+          "alias": "ST_T",
+          "value": "44.45"
+        },
+        {
+          "alias": "ST_W",
+          "value": "600"
+        }
+      ],
+      "serialNumbers": {
+        "name": "STOCK_SERIALNUMBERS",
+        "variables": []
+      },
+      "documents": [
+        {
+          "documentName": "IMG_MULTIBODY_PANEL",
+          "type": "IMG_MULTIBODY_PANEL",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/multibody-panels/multibody panel-Metal Frame_Table_SwoodDesign_1_Default_Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2].jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "STOCK"
+        }
+      ],
+      "multiBodyStockVariables": [
+        {
+          "alias": "MBST_BODYL",
+          "value": "82.55"
+        },
+        {
+          "alias": "MBST_BODYT",
+          "value": "44.45"
+        },
+        {
+          "alias": "MBST_BODYW",
+          "value": "600"
+        },
+        {
+          "alias": "MBST_EXT_B",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_F",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_L",
+          "value": "0"
+        },
+        {
+          "alias": "MBST_EXT_R",
+          "value": "0"
         }
       ]
     }
   ],
   "parts": [
     {
-      "ID": "b6b7846e-c949-437d-a188-d604243c193c",
+      "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
       "programs": [],
       "stocks": [
-        "b6b7846e-c949-437d-a188-d604243c193c.CORE"
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.CORE",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER1",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER2",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9.LAYER3"
       ],
-      "panel": "b6b7846e-c949-437d-a188-d604243c193c",
+      "panel": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -9401,7 +10234,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "b6b7846e-c949-437d-a188-d604243c193c"
+          "value": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9"
         },
         {
           "alias": "Hardware",
@@ -9421,11 +10254,11 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "44.6961707639578"
+          "value": "58.476168893169"
         },
         {
           "alias": "MAT",
-          "value": "Oak 26mm"
+          "value": "Compound Top"
         },
         {
           "alias": "NAME",
@@ -9478,7 +10311,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-36"
+            "value": "part-25"
           }
         ]
       },
@@ -9490,7 +10323,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-CounterTop_SwoodDesign.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-CounterTop_SwoodDesign_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -9521,7 +10354,7 @@ const reportDataRaw ={
         {
           "name": "Material",
           "type": "Text",
-          "value": "Oak 26mm"
+          "value": "Compound Top"
         },
         {
           "name": "PanelID",
@@ -9531,12 +10364,12 @@ const reportDataRaw ={
         {
           "name": "Thickness",
           "type": "Text",
-          "value": "26"
+          "value": "34"
         },
         {
           "name": "Weight",
           "type": "Text",
-          "value": "44696.17"
+          "value": "58476.17"
         },
         {
           "name": "Width",
@@ -9546,12 +10379,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
+      "ID": "99778382-f929-429d-924c-1cd2f7881a43",
       "programs": [],
       "stocks": [
-        "2cb53445-25ed-4c50-ac38-3662aef3fa57.CORE"
+        "99778382-f929-429d-924c-1cd2f7881a43.CORE"
       ],
-      "panel": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
+      "panel": "99778382-f929-429d-924c-1cd2f7881a43",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -9593,7 +10426,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2cb53445-25ed-4c50-ac38-3662aef3fa57"
+          "value": "99778382-f929-429d-924c-1cd2f7881a43"
         },
         {
           "alias": "Hardware",
@@ -9670,7 +10503,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-35"
+            "value": "part-34"
           }
         ]
       },
@@ -9693,7 +10526,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Back Support_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Back Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -9774,14 +10607,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "e2cae512-9356-4099-bc28-f6154735a2d1",
+      "ID": "dea8ae02-f714-4d6a-9464-8930c96ff450",
       "programs": [
         "Back_Doors_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "e2cae512-9356-4099-bc28-f6154735a2d1.CORE"
+        "dea8ae02-f714-4d6a-9464-8930c96ff450.CORE"
       ],
-      "panel": "e2cae512-9356-4099-bc28-f6154735a2d1",
+      "panel": "dea8ae02-f714-4d6a-9464-8930c96ff450",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -9823,7 +10656,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "e2cae512-9356-4099-bc28-f6154735a2d1"
+          "value": "dea8ae02-f714-4d6a-9464-8930c96ff450"
         },
         {
           "alias": "Hardware",
@@ -9900,7 +10733,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-34"
+            "value": "part-31"
           }
         ]
       },
@@ -9923,7 +10756,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Back_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Back_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -9989,12 +10822,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "5ae5fda4-c019-4499-aaae-619e560f0163",
+      "ID": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
       "programs": [],
       "stocks": [
-        "5ae5fda4-c019-4499-aaae-619e560f0163.CORE"
+        "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3.CORE"
       ],
-      "panel": "5ae5fda4-c019-4499-aaae-619e560f0163",
+      "panel": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -10036,7 +10869,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "5ae5fda4-c019-4499-aaae-619e560f0163"
+          "value": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3"
         },
         {
           "alias": "Hardware",
@@ -10113,7 +10946,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-26"
+            "value": "part-33"
           }
         ]
       },
@@ -10136,7 +10969,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Bottom_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Bottom_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -10202,12 +11035,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
+      "ID": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
       "programs": [],
       "stocks": [
-        "0331973e-b8f3-4f76-bfb8-991d9e4530f0.CORE"
+        "722097d6-2987-442e-8f9f-f7e0d3f433e1.CORE"
       ],
-      "panel": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
+      "panel": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -10249,7 +11082,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "0331973e-b8f3-4f76-bfb8-991d9e4530f0"
+          "value": "722097d6-2987-442e-8f9f-f7e0d3f433e1"
         },
         {
           "alias": "Hardware",
@@ -10326,7 +11159,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-33"
+            "value": "part-28"
           }
         ]
       },
@@ -10349,7 +11182,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front Support_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front Support_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -10430,12 +11263,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
+      "ID": "254901b3-89fd-4055-b1b5-6765136a8374",
       "programs": [],
       "stocks": [
-        "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78.CORE"
+        "254901b3-89fd-4055-b1b5-6765136a8374.CORE"
       ],
-      "panel": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
+      "panel": "254901b3-89fd-4055-b1b5-6765136a8374",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -10477,7 +11310,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78"
+          "value": "254901b3-89fd-4055-b1b5-6765136a8374"
         },
         {
           "alias": "Hardware",
@@ -10554,7 +11387,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-28"
+            "value": "part-29"
           }
         ]
       },
@@ -10577,7 +11410,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -10653,12 +11486,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "programs": [],
       "stocks": [
-        "793e6641-ced5-4a21-9631-66c2692bd70f.CORE"
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3.CORE"
       ],
-      "panel": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "panel": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -10700,7 +11533,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "793e6641-ced5-4a21-9631-66c2692bd70f"
+          "value": "4ecd98e1-e964-4faa-a060-6257eaa269f3"
         },
         {
           "alias": "Hardware",
@@ -10720,7 +11553,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "7.72132817462246"
+          "value": "7.721328174622"
         },
         {
           "alias": "MAT",
@@ -10777,7 +11610,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-30"
+            "value": "part-36"
           }
         ]
       },
@@ -10810,7 +11643,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -10876,12 +11709,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "programs": [],
       "stocks": [
-        "167808eb-e210-4ab8-a937-4a9df8b14e62.CORE"
+        "165f301a-151e-4061-a4d5-b40aeb725f77.CORE"
       ],
-      "panel": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "panel": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -10923,7 +11756,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "167808eb-e210-4ab8-a937-4a9df8b14e62"
+          "value": "165f301a-151e-4061-a4d5-b40aeb725f77"
         },
         {
           "alias": "Hardware",
@@ -10943,7 +11776,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "7.72132817462246"
+          "value": "7.721328174622"
         },
         {
           "alias": "MAT",
@@ -11000,7 +11833,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-29"
+            "value": "part-35"
           }
         ]
       },
@@ -11033,7 +11866,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -11099,14 +11932,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
+      "ID": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
       "programs": [
         "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling"
       ],
       "stocks": [
-        "474a66fd-0b4c-4c76-80c7-1d2710f4d60f.CORE"
+        "caaa45c5-3eb1-40f7-aae9-3f239c89fee7.CORE"
       ],
-      "panel": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
+      "panel": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -11148,7 +11981,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f"
+          "value": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7"
         },
         {
           "alias": "Hardware",
@@ -11225,7 +12058,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-31"
+            "value": "part-32"
           }
         ]
       },
@@ -11248,7 +12081,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Kickboard_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Kickboard_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -11314,15 +12147,15 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "2d648832-e73c-482a-a726-9867744fd99a",
+      "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365",
       "programs": [
         "Left_Doors_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "2d648832-e73c-482a-a726-9867744fd99a.BOTTOM",
-        "2d648832-e73c-482a-a726-9867744fd99a.CORE"
+        "d8983e2f-c76c-4dfd-939b-97490cac5365.BOTTOM",
+        "d8983e2f-c76c-4dfd-939b-97490cac5365.CORE"
       ],
-      "panel": "2d648832-e73c-482a-a726-9867744fd99a",
+      "panel": "d8983e2f-c76c-4dfd-939b-97490cac5365",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -11364,7 +12197,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "2d648832-e73c-482a-a726-9867744fd99a"
+          "value": "d8983e2f-c76c-4dfd-939b-97490cac5365"
         },
         {
           "alias": "Hardware",
@@ -11384,7 +12217,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "11.7613146018366"
+          "value": "11.761314601837"
         },
         {
           "alias": "MAT",
@@ -11401,257 +12234,6 @@ const reportDataRaw ={
         {
           "alias": "PATH",
           "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\Doors_SwoodDesign_1\\Left_Doors_SwoodDesign_1.SLDPRT"
-        },
-        {
-          "alias": "PLM_ID",
-          "value": ""
-        },
-        {
-          "alias": "PROGCOUNT",
-          "value": "1"
-        },
-        {
-          "alias": "SENSORS",
-          "value": ""
-        },
-        {
-          "alias": "SubFrame",
-          "value": "False"
-        },
-        {
-          "alias": "SWMODELTYPE",
-          "value": "1"
-        },
-        {
-          "alias": "TOTYPE",
-          "value": ""
-        },
-        {
-          "alias": "TOTYPES",
-          "value": ""
-        },
-        {
-          "alias": "TYPED",
-          "value": "False"
-        }
-      ],
-      "serialNumbers": {
-        "name": "CONFIGURATION_SERIALNUMBERS",
-        "variables": [
-          {
-            "alias": "NUM_PART",
-            "type": "S",
-            "value": "part-32"
-          }
-        ]
-      },
-      "heritedVariables": [
-        {
-          "name": "FRAME",
-          "variables": [
-            {
-              "alias": "NUM_FRAME",
-              "type": "S",
-              "value": "frame-03"
-            }
-          ]
-        }
-      ],
-      "typedObjectVariables": null,
-      "documents": [
-        {
-          "documentName": "IMG_PART",
-          "type": "IMG_PART",
-          "docType": "IMAGE",
-          "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Left_Doors_SwoodDesign_1.jpg",
-          "hidden": true,
-          "storageType": 0,
-          "exists": true,
-          "objType": "CONFIGURATION"
-        }
-      ],
-      "swcps": [
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": "Left"
-        },
-        {
-          "name": "CombineID",
-          "type": "Text",
-          "value": "4"
-        },
-        {
-          "name": "Description",
-          "type": "Text",
-          "value": "Left"
-        },
-        {
-          "name": "FrameID",
-          "type": "Text",
-          "value": "B"
-        },
-        {
-          "name": "ID",
-          "type": "Text",
-          "value": "B.03"
-        },
-        {
-          "name": "Length",
-          "type": "Text",
-          "value": "950"
-        },
-        {
-          "name": "Material",
-          "type": "Text",
-          "value": "MDF 19mm"
-        },
-        {
-          "name": "PanelID",
-          "type": "Text",
-          "value": "B.03"
-        },
-        {
-          "name": "ParentID",
-          "type": "Text",
-          "value": "B"
-        },
-        {
-          "name": "SWOODLAMINATEBOTTOM_GrainDirection",
-          "type": "Text",
-          "value": "0.0"
-        },
-        {
-          "name": "SWOODLAMINATEBOTTOM_Material",
-          "type": "Text",
-          "value": "Beech 1mm"
-        },
-        {
-          "name": "SWOODLAMINATEBOTTOM_StockOffset",
-          "type": "Text",
-          "value": "0.0"
-        },
-        {
-          "name": "SWOODLAMINATETOP_GrainDirection",
-          "type": "Text",
-          "value": "0.0"
-        },
-        {
-          "name": "SWOODLAMINATETOP_Material",
-          "type": "Text",
-          "value": ""
-        },
-        {
-          "name": "SWOODLAMINATETOP_StockOffset",
-          "type": "Text",
-          "value": "0.0"
-        },
-        {
-          "name": "Thickness",
-          "type": "Text",
-          "value": "21"
-        },
-        {
-          "name": "Width",
-          "type": "Text",
-          "value": "600"
-        },
-        {
-          "name": "Width Panel",
-          "type": "Text",
-          "value": "600"
-        }
-      ]
-    },
-    {
-      "ID": "25429eca-2304-4cbd-9d56-740237482a1c",
-      "programs": [
-        "Machine not Configured - Right_Doors_SwoodDesign_1 - Milling"
-      ],
-      "stocks": [
-        "25429eca-2304-4cbd-9d56-740237482a1c.BOTTOM",
-        "25429eca-2304-4cbd-9d56-740237482a1c.CORE"
-      ],
-      "panel": "25429eca-2304-4cbd-9d56-740237482a1c",
-      "bodyCount": 0,
-      "messages": [],
-      "variables": [
-        {
-          "alias": "BOMQTY",
-          "value": "1"
-        },
-        {
-          "alias": "CONF",
-          "value": "Default"
-        },
-        {
-          "alias": "DESC",
-          "value": "Default"
-        },
-        {
-          "alias": "EPDMFILEID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMFOLDERID",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMLOCALVERSION",
-          "value": "-1"
-        },
-        {
-          "alias": "EPDMVAULT",
-          "value": ""
-        },
-        {
-          "alias": "Exclude",
-          "value": "False"
-        },
-        {
-          "alias": "Frame",
-          "value": "False"
-        },
-        {
-          "alias": "GUID",
-          "value": "25429eca-2304-4cbd-9d56-740237482a1c"
-        },
-        {
-          "alias": "Hardware",
-          "value": ""
-        },
-        {
-          "alias": "ISDS",
-          "value": "False"
-        },
-        {
-          "alias": "ISEPDMFILE",
-          "value": "False"
-        },
-        {
-          "alias": "MACCOSTFACTOR",
-          "value": "1"
-        },
-        {
-          "alias": "MASS",
-          "value": "11.7613146018366"
-        },
-        {
-          "alias": "MAT",
-          "value": "MDF 19mm"
-        },
-        {
-          "alias": "NAME",
-          "value": "Right_Doors_SwoodDesign_1"
-        },
-        {
-          "alias": "NB",
-          "value": "1"
-        },
-        {
-          "alias": "PATH",
-          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\Doors_SwoodDesign_1\\Right_Doors_SwoodDesign_1.SLDPRT"
         },
         {
           "alias": "PLM_ID",
@@ -11715,7 +12297,258 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Right_Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Left_Doors_SwoodDesign_1_Default.jpg",
+          "hidden": true,
+          "storageType": 0,
+          "exists": true,
+          "objType": "CONFIGURATION"
+        }
+      ],
+      "swcps": [
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": "Left"
+        },
+        {
+          "name": "CombineID",
+          "type": "Text",
+          "value": "4"
+        },
+        {
+          "name": "Description",
+          "type": "Text",
+          "value": "Left"
+        },
+        {
+          "name": "FrameID",
+          "type": "Text",
+          "value": "B"
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": "B.03"
+        },
+        {
+          "name": "Length",
+          "type": "Text",
+          "value": "950"
+        },
+        {
+          "name": "Material",
+          "type": "Text",
+          "value": "MDF 19mm"
+        },
+        {
+          "name": "PanelID",
+          "type": "Text",
+          "value": "B.03"
+        },
+        {
+          "name": "ParentID",
+          "type": "Text",
+          "value": "B"
+        },
+        {
+          "name": "SWOODLAMINATEBOTTOM_GrainDirection",
+          "type": "Text",
+          "value": "0.0"
+        },
+        {
+          "name": "SWOODLAMINATEBOTTOM_Material",
+          "type": "Text",
+          "value": "Beech 1mm"
+        },
+        {
+          "name": "SWOODLAMINATEBOTTOM_StockOffset",
+          "type": "Text",
+          "value": "0.0"
+        },
+        {
+          "name": "SWOODLAMINATETOP_GrainDirection",
+          "type": "Text",
+          "value": "0.0"
+        },
+        {
+          "name": "SWOODLAMINATETOP_Material",
+          "type": "Text",
+          "value": ""
+        },
+        {
+          "name": "SWOODLAMINATETOP_StockOffset",
+          "type": "Text",
+          "value": "0.0"
+        },
+        {
+          "name": "Thickness",
+          "type": "Text",
+          "value": "21"
+        },
+        {
+          "name": "Width",
+          "type": "Text",
+          "value": "600"
+        },
+        {
+          "name": "Width Panel",
+          "type": "Text",
+          "value": "600"
+        }
+      ]
+    },
+    {
+      "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
+      "programs": [
+        "Machine not Configured - Right_Doors_SwoodDesign_1 - Milling"
+      ],
+      "stocks": [
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af.BOTTOM",
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af.CORE"
+      ],
+      "panel": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
+      "bodyCount": 0,
+      "messages": [],
+      "variables": [
+        {
+          "alias": "BOMQTY",
+          "value": "1"
+        },
+        {
+          "alias": "CONF",
+          "value": "Default"
+        },
+        {
+          "alias": "DESC",
+          "value": "Default"
+        },
+        {
+          "alias": "EPDMFILEID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMFOLDERID",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMLOCALVERSION",
+          "value": "-1"
+        },
+        {
+          "alias": "EPDMVAULT",
+          "value": ""
+        },
+        {
+          "alias": "Exclude",
+          "value": "False"
+        },
+        {
+          "alias": "Frame",
+          "value": "False"
+        },
+        {
+          "alias": "GUID",
+          "value": "0e787ca6-54d5-4c58-930d-358e3fc2b3af"
+        },
+        {
+          "alias": "Hardware",
+          "value": ""
+        },
+        {
+          "alias": "ISDS",
+          "value": "False"
+        },
+        {
+          "alias": "ISEPDMFILE",
+          "value": "False"
+        },
+        {
+          "alias": "MACCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MASS",
+          "value": "11.761314601837"
+        },
+        {
+          "alias": "MAT",
+          "value": "MDF 19mm"
+        },
+        {
+          "alias": "NAME",
+          "value": "Right_Doors_SwoodDesign_1"
+        },
+        {
+          "alias": "NB",
+          "value": "1"
+        },
+        {
+          "alias": "PATH",
+          "value": "C:\\Swood Data Directory\\SWOODDesign\\Frames\\Report Example\\SwoodDesign\\Doors_SwoodDesign_1\\Right_Doors_SwoodDesign_1.SLDPRT"
+        },
+        {
+          "alias": "PLM_ID",
+          "value": ""
+        },
+        {
+          "alias": "PROGCOUNT",
+          "value": "1"
+        },
+        {
+          "alias": "SENSORS",
+          "value": ""
+        },
+        {
+          "alias": "SubFrame",
+          "value": "False"
+        },
+        {
+          "alias": "SWMODELTYPE",
+          "value": "1"
+        },
+        {
+          "alias": "TOTYPE",
+          "value": ""
+        },
+        {
+          "alias": "TOTYPES",
+          "value": ""
+        },
+        {
+          "alias": "TYPED",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "CONFIGURATION_SERIALNUMBERS",
+        "variables": [
+          {
+            "alias": "NUM_PART",
+            "type": "S",
+            "value": "part-30"
+          }
+        ]
+      },
+      "heritedVariables": [
+        {
+          "name": "FRAME",
+          "variables": [
+            {
+              "alias": "NUM_FRAME",
+              "type": "S",
+              "value": "frame-03"
+            }
+          ]
+        }
+      ],
+      "typedObjectVariables": null,
+      "documents": [
+        {
+          "documentName": "IMG_PART",
+          "type": "IMG_PART",
+          "docType": "IMAGE",
+          "processingStatus": 2,
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Right_Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -11816,12 +12649,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+      "ID": "9223ea70-d29f-43c9-bba1-7691b145b162",
       "programs": [],
       "stocks": [
-        "3b173794-2d56-459c-95e1-fc47c07e5e64.CORE"
+        "9223ea70-d29f-43c9-bba1-7691b145b162.CORE"
       ],
-      "panel": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+      "panel": "9223ea70-d29f-43c9-bba1-7691b145b162",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -11863,7 +12696,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "3b173794-2d56-459c-95e1-fc47c07e5e64"
+          "value": "9223ea70-d29f-43c9-bba1-7691b145b162"
         },
         {
           "alias": "Hardware",
@@ -11940,7 +12773,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-15"
+            "value": "part-13"
           }
         ]
       },
@@ -11951,7 +12784,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -11963,7 +12796,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-BACK_Back_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-BACK_Back_High Cabinet_SwoodDesign_1_1_Défaut.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12019,14 +12852,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+      "ID": "6d1351c9-2155-4fff-b766-b913ee66497b",
       "programs": [
         "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da.CORE"
+        "6d1351c9-2155-4fff-b766-b913ee66497b.CORE"
       ],
-      "panel": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+      "panel": "6d1351c9-2155-4fff-b766-b913ee66497b",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -12068,7 +12901,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da"
+          "value": "6d1351c9-2155-4fff-b766-b913ee66497b"
         },
         {
           "alias": "Hardware",
@@ -12145,7 +12978,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-17"
+            "value": "part-21"
           }
         ]
       },
@@ -12156,7 +12989,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -12178,7 +13011,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12244,14 +13077,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+      "ID": "9780a1b6-c849-487c-b89c-3f96940443f5",
       "programs": [
         "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "b185a4d2-7141-40d1-a375-a0c4b3076f9b.CORE"
+        "9780a1b6-c849-487c-b89c-3f96940443f5.CORE"
       ],
-      "panel": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+      "panel": "9780a1b6-c849-487c-b89c-3f96940443f5",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -12293,7 +13126,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "b185a4d2-7141-40d1-a375-a0c4b3076f9b"
+          "value": "9780a1b6-c849-487c-b89c-3f96940443f5"
         },
         {
           "alias": "Hardware",
@@ -12370,7 +13203,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-18"
+            "value": "part-19"
           }
         ]
       },
@@ -12381,7 +13214,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -12403,7 +13236,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12469,14 +13302,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+      "ID": "564568de-a0a9-4194-a2bf-444081f67ab8",
       "programs": [
         "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "9df51ea9-eb4b-4f43-a77d-b86996009a01.CORE"
+        "564568de-a0a9-4194-a2bf-444081f67ab8.CORE"
       ],
-      "panel": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+      "panel": "564568de-a0a9-4194-a2bf-444081f67ab8",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -12518,7 +13351,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "9df51ea9-eb4b-4f43-a77d-b86996009a01"
+          "value": "564568de-a0a9-4194-a2bf-444081f67ab8"
         },
         {
           "alias": "Hardware",
@@ -12595,7 +13428,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-6"
+            "value": "part-3"
           }
         ]
       },
@@ -12606,7 +13439,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -12618,7 +13451,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Bottom_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Bottom_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12689,15 +13522,15 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "programs": [
         "Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4.BOTTOM",
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4.CORE"
+        "74726bc3-896c-4a21-844b-42a87b5d09e3.BOTTOM",
+        "74726bc3-896c-4a21-844b-42a87b5d09e3.CORE"
       ],
-      "panel": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "panel": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -12739,7 +13572,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "17943b91-77d5-4e79-8885-4b0ed71bb6a4"
+          "value": "74726bc3-896c-4a21-844b-42a87b5d09e3"
         },
         {
           "alias": "Hardware",
@@ -12759,7 +13592,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "11.3881972747031"
+          "value": "11.388197274703"
         },
         {
           "alias": "MAT",
@@ -12827,7 +13660,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -12839,7 +13672,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front Support_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front Support_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -12950,14 +13783,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "programs": [
         "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "df9d6b98-4dfc-4047-a964-18a983831671.CORE"
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08.CORE"
       ],
-      "panel": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "panel": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -12999,7 +13832,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "df9d6b98-4dfc-4047-a964-18a983831671"
+          "value": "c70a4d1b-f4ed-4142-89db-abb928be2b08"
         },
         {
           "alias": "Hardware",
@@ -13019,7 +13852,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "5.87950722128562"
+          "value": "5.879507221286"
         },
         {
           "alias": "MAT",
@@ -13076,7 +13909,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-23"
+            "value": "part-20"
           }
         ]
       },
@@ -13087,7 +13920,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -13109,7 +13942,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13175,14 +14008,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "programs": [
         "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "94644e69-7ec8-4784-9f06-c58254304cb3.CORE"
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668.CORE"
       ],
-      "panel": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "panel": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -13224,7 +14057,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "94644e69-7ec8-4784-9f06-c58254304cb3"
+          "value": "b5f94db0-593c-413d-98fc-88dcfc5ad668"
         },
         {
           "alias": "Hardware",
@@ -13244,7 +14077,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "4.53994517462246"
+          "value": "4.539945174622"
         },
         {
           "alias": "MAT",
@@ -13301,7 +14134,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-11"
+            "value": "part-8"
           }
         ]
       },
@@ -13312,7 +14145,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -13334,7 +14167,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13410,14 +14243,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "programs": [
         "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0.CORE"
+        "b92e5cf3-7c70-4218-876d-fa714c31314b.CORE"
       ],
-      "panel": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "panel": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -13459,7 +14292,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "181db841-f6ab-4a66-8069-7ea652b3f0a0"
+          "value": "b92e5cf3-7c70-4218-876d-fa714c31314b"
         },
         {
           "alias": "Hardware",
@@ -13479,7 +14312,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "4.53994517462246"
+          "value": "4.539945174622"
         },
         {
           "alias": "MAT",
@@ -13547,7 +14380,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -13569,7 +14402,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13645,12 +14478,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+      "ID": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
       "programs": [],
       "stocks": [
-        "794c6ecf-e2fb-4398-9bae-a9ca84a6994f.CORE"
+        "47c1c360-aeb4-47a0-b93c-f78b524feb03.CORE"
       ],
-      "panel": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+      "panel": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -13692,7 +14525,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f"
+          "value": "47c1c360-aeb4-47a0-b93c-f78b524feb03"
         },
         {
           "alias": "Hardware",
@@ -13769,7 +14602,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-4"
+            "value": "part-1"
           }
         ]
       },
@@ -13780,7 +14613,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -13792,7 +14625,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Kickboard_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Kickboard_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -13863,12 +14696,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+      "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
       "programs": [],
       "stocks": [
-        "3b8a4394-5c89-482b-80b4-b6de4e392d67.CORE"
+        "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e.CORE"
       ],
-      "panel": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+      "panel": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -13910,7 +14743,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "3b8a4394-5c89-482b-80b4-b6de4e392d67"
+          "value": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e"
         },
         {
           "alias": "Hardware",
@@ -13930,7 +14763,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "2.22770031071337"
+          "value": "2.227700310713"
         },
         {
           "alias": "MAT",
@@ -13987,7 +14820,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-14"
+            "value": "part-12"
           }
         ]
       },
@@ -13998,7 +14831,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -14020,7 +14853,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Left Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14094,21 +14927,21 @@ const reportDataRaw ={
           "value": "2228"
         },
         {
-          "name": "Width Panel",
+          "name": "Width",
           "type": "Text",
           "value": "322"
         }
       ]
     },
     {
-      "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+      "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
       "programs": [
         "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "10dc18e6-f5c2-4fab-ad1c-d8ea40698239.CORE"
+        "2034bfab-93cd-47b0-a25b-05f36b0ef131.CORE"
       ],
-      "panel": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+      "panel": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -14150,7 +14983,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239"
+          "value": "2034bfab-93cd-47b0-a25b-05f36b0ef131"
         },
         {
           "alias": "Hardware",
@@ -14170,7 +15003,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "2.94230794249588"
+          "value": "2.942307942496"
         },
         {
           "alias": "MAT",
@@ -14227,7 +15060,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-19"
+            "value": "part-18"
           }
         ]
       },
@@ -14238,7 +15071,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -14260,7 +15093,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14331,15 +15164,15 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+      "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2",
       "programs": [
         "Left_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599.BOTTOM",
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599.CORE"
+        "1d64c626-749e-47fe-99d4-9e563270b7d2.BOTTOM",
+        "1d64c626-749e-47fe-99d4-9e563270b7d2.CORE"
       ],
-      "panel": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+      "panel": "1d64c626-749e-47fe-99d4-9e563270b7d2",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -14381,7 +15214,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "1b34fc51-f1f4-4421-abf6-6f23264d8599"
+          "value": "1d64c626-749e-47fe-99d4-9e563270b7d2"
         },
         {
           "alias": "Hardware",
@@ -14401,7 +15234,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "29.8931519901298"
+          "value": "29.89315199013"
         },
         {
           "alias": "MAT",
@@ -14458,7 +15291,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-3"
+            "value": "part-2"
           }
         ]
       },
@@ -14469,7 +15302,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -14481,7 +15314,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Left_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Left_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14582,14 +15415,14 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+      "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
       "programs": [
         "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "8ac1da9c-8243-406a-b6ed-bcfef2283844.CORE"
+        "5459dab5-a32f-4d40-9b0d-5c941d01846b.CORE"
       ],
-      "panel": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+      "panel": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -14631,7 +15464,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "8ac1da9c-8243-406a-b6ed-bcfef2283844"
+          "value": "5459dab5-a32f-4d40-9b0d-5c941d01846b"
         },
         {
           "alias": "Hardware",
@@ -14708,7 +15541,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-16"
+            "value": "part-14"
           }
         ]
       },
@@ -14719,7 +15552,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -14731,7 +15564,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -14787,12 +15620,12 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+      "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
       "programs": [],
       "stocks": [
-        "91479fab-19fb-4905-a925-0b99b53fcb2a.CORE"
+        "cf92d41d-5a1b-456a-8577-9b5bdcfd0824.CORE"
       ],
-      "panel": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+      "panel": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -14834,7 +15667,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "91479fab-19fb-4905-a925-0b99b53fcb2a"
+          "value": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824"
         },
         {
           "alias": "Hardware",
@@ -14854,7 +15687,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "2.22770031071337"
+          "value": "2.227700310713"
         },
         {
           "alias": "MAT",
@@ -14911,7 +15744,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-13"
+            "value": "part-9"
           }
         ]
       },
@@ -14922,7 +15755,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -14944,7 +15777,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Right Glass_Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15018,21 +15851,21 @@ const reportDataRaw ={
           "value": "2228"
         },
         {
-          "name": "Width Panel",
+          "name": "Width",
           "type": "Text",
           "value": "322"
         }
       ]
     },
     {
-      "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+      "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
       "programs": [
         "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "aefca79b-d0a6-4696-bf94-59d50d8dc547.CORE"
+        "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3.CORE"
       ],
-      "panel": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+      "panel": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -15074,7 +15907,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "aefca79b-d0a6-4696-bf94-59d50d8dc547"
+          "value": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3"
         },
         {
           "alias": "Hardware",
@@ -15094,7 +15927,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "2.94230794249588"
+          "value": "2.942307942496"
         },
         {
           "alias": "MAT",
@@ -15151,7 +15984,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-20"
+            "value": "part-17"
           }
         ]
       },
@@ -15162,7 +15995,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -15184,7 +16017,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15255,15 +16088,15 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "42eabf59-e148-4cc1-baa8-4112365b304e",
+      "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
       "programs": [
         "Right_High Cabinet_SwoodDesign_1_Milling_1_Default"
       ],
       "stocks": [
-        "42eabf59-e148-4cc1-baa8-4112365b304e.BOTTOM",
-        "42eabf59-e148-4cc1-baa8-4112365b304e.CORE"
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.BOTTOM",
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.CORE"
       ],
-      "panel": "42eabf59-e148-4cc1-baa8-4112365b304e",
+      "panel": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -15305,7 +16138,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "42eabf59-e148-4cc1-baa8-4112365b304e"
+          "value": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69"
         },
         {
           "alias": "Hardware",
@@ -15325,7 +16158,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "29.8925990698228"
+          "value": "29.892599069823"
         },
         {
           "alias": "MAT",
@@ -15382,7 +16215,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-5"
+            "value": "part-4"
           }
         ]
       },
@@ -15393,7 +16226,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -15405,7 +16238,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Right_High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Right_High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15506,16 +16339,16 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "programs": [
         "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default"
       ],
       "stocks": [
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.TOP",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.BOTTOM",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.CORE"
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.TOP",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.BOTTOM",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.CORE"
       ],
-      "panel": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "panel": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "bodyCount": 0,
       "messages": [],
       "variables": [
@@ -15557,7 +16390,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2"
+          "value": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e"
         },
         {
           "alias": "Hardware",
@@ -15634,7 +16467,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-25"
+            "value": "part-16"
           }
         ]
       },
@@ -15645,7 +16478,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -15657,7 +16490,7 @@ const reportDataRaw ={
           "type": "IMG_PART",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/part/part-Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/parts/part-Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -15758,7 +16591,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "4f5c2214-7246-4ad4-a579-00b1fa7b7ef3",
+      "ID": "2c62cf8b-4149-42d1-bc4c-4b0b85cff479",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -15803,7 +16636,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "4f5c2214-7246-4ad4-a579-00b1fa7b7ef3"
+          "value": "2c62cf8b-4149-42d1-bc4c-4b0b85cff479"
         },
         {
           "alias": "Hardware",
@@ -15880,7 +16713,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-1"
+            "value": "part-24"
           }
         ]
       },
@@ -15899,20 +16732,20 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+      "ID": "709d75d7-ba96-4054-8ee5-40498b002326",
       "programs": [],
       "stocks": [
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Trim/Extend1[2]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Trim/Extend1[1]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]"
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[5]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[3]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[6]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 2.25 X 1.5 RECT X 0.104 WALL(1)[3]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[7]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[8]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Trim/Extend1[2]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[1]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Trim/Extend1[1]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[4]",
+        "709d75d7-ba96-4054-8ee5-40498b002326.Al tube rectangular AL TUBE 3.25 X 1.75 RECT X 0.08 WALL(1)[2]"
       ],
       "panel": null,
       "bodyCount": 11,
@@ -15956,7 +16789,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d"
+          "value": "709d75d7-ba96-4054-8ee5-40498b002326"
         },
         {
           "alias": "Hardware",
@@ -15976,7 +16809,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "4.34282760439185"
+          "value": "4.342827604392"
         },
         {
           "alias": "MAT",
@@ -16033,7 +16866,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-2"
+            "value": "part-26"
           }
         ]
       },
@@ -16044,7 +16877,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-01"
+              "value": "frame-02"
             }
           ]
         }
@@ -16090,7 +16923,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
+      "ID": "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -16135,7 +16968,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "e0cb135c-5fc2-4b19-84e4-e232ccda1062"
+          "value": "8be3701c-dc66-4f13-b39b-35ebcebf7c15"
         },
         {
           "alias": "Hardware",
@@ -16155,7 +16988,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.0135782751338944"
+          "value": "0.013578275134"
         },
         {
           "alias": "MAT",
@@ -16217,7 +17050,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-9"
+            "value": "part-6"
           }
         ]
       },
@@ -16228,7 +17061,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -16243,7 +17076,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-CamBolt_15_14.2_24_8_11_8_9.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-CamBolt_15_14.2_24_8_11_8_9.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16294,7 +17127,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "db920f7e-a088-4641-ba11-3c5d332a720b",
+      "ID": "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -16339,7 +17172,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "db920f7e-a088-4641-ba11-3c5d332a720b"
+          "value": "8e12ee25-679d-4a64-8b02-78f367f6dd0f"
         },
         {
           "alias": "Hardware",
@@ -16359,7 +17192,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.00148492612759678"
+          "value": "0.001484926128"
         },
         {
           "alias": "MAT",
@@ -16421,7 +17254,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-8"
+            "value": "part-5"
           }
         ]
       },
@@ -16432,7 +17265,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -16447,7 +17280,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Dowel_8_30.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Dowel_8_30.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16493,7 +17326,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+      "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -16538,7 +17371,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340"
+          "value": "bfc88ceb-0159-4c01-94ad-464a56d19000"
         },
         {
           "alias": "Hardware",
@@ -16558,7 +17391,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.0260761480954134"
+          "value": "0.026076148095"
         },
         {
           "alias": "MAT",
@@ -16620,7 +17453,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-12"
+            "value": "part-11"
           }
         ]
       },
@@ -16631,7 +17464,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -16656,7 +17489,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Bar Handle_Default.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Bar Handle_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16717,7 +17550,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "770d5304-a2d8-4852-a9b7-107c4f892f80",
+      "ID": "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -16762,7 +17595,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "770d5304-a2d8-4852-a9b7-107c4f892f80"
+          "value": "852b4ff8-4ebd-460c-9067-3f65d75df7e4"
         },
         {
           "alias": "Hardware",
@@ -16782,7 +17615,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.0313364526445998"
+          "value": "0.031336452645"
         },
         {
           "alias": "MAT",
@@ -16855,7 +17688,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -16880,7 +17713,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Drawer Runner 350mm_Drawer Runner 350mm (Left).jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Drawer Runner 350mm_Drawer Runner 350mm (Left).jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -16931,7 +17764,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
+      "ID": "197a56e1-66f3-4ef8-870e-bf3a7230172b",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -16976,7 +17809,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781"
+          "value": "197a56e1-66f3-4ef8-870e-bf3a7230172b"
         },
         {
           "alias": "Hardware",
@@ -16996,7 +17829,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.0313364467779274"
+          "value": "0.031336446778"
         },
         {
           "alias": "MAT",
@@ -17058,7 +17891,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-21"
+            "value": "part-23"
           }
         ]
       },
@@ -17069,7 +17902,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -17094,7 +17927,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Drawer Runner 350mm_Drawer Runner 350mm (Right).jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Drawer Runner 350mm_Drawer Runner 350mm (Right).jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -17145,7 +17978,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
+      "ID": "55e2a4b3-8a05-489c-a9b2-adc972308b65",
       "programs": [],
       "stocks": null,
       "panel": null,
@@ -17190,7 +18023,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "043afc0f-430d-4933-8a5f-a3db5bf11e2c"
+          "value": "55e2a4b3-8a05-489c-a9b2-adc972308b65"
         },
         {
           "alias": "Hardware",
@@ -17210,7 +18043,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MASS",
-          "value": "0.00460911409173344"
+          "value": "0.004609114092"
         },
         {
           "alias": "MAT",
@@ -17272,7 +18105,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PART",
             "type": "S",
-            "value": "part-24"
+            "value": "part-15"
           }
         ]
       },
@@ -17283,7 +18116,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -17298,7 +18131,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Shelf Pin_Default.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Shelf Pin_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -17341,7 +18174,7 @@ const reportDataRaw ={
   ],
   "assemblies": [
     {
-      "ID": "e3a08d07-ebff-45c4-b6af-7c516ccd5419",
+      "ID": "4e1eb51b-a422-4691-af68-c1d212e395e4",
       "messages": [],
       "variables": [
         {
@@ -17382,7 +18215,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "e3a08d07-ebff-45c4-b6af-7c516ccd5419"
+          "value": "4e1eb51b-a422-4691-af68-c1d212e395e4"
         },
         {
           "alias": "Hardware",
@@ -17395,6 +18228,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "3254.86988615367"
         },
         {
           "alias": "NAME",
@@ -17449,240 +18286,240 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "2cb53445-25ed-4c50-ac38-3662aef3fa57",
-        "3b173794-2d56-459c-95e1-fc47c07e5e64",
-        "e2cae512-9356-4099-bc28-f6154735a2d1",
-        "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "5ae5fda4-c019-4499-aaae-619e560f0163",
-        "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
-        "9df51ea9-eb4b-4f43-a77d-b86996009a01",
-        "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
-        "b6b7846e-c949-437d-a188-d604243c193c",
-        "db920f7e-a088-4641-ba11-3c5d332a720b",
-        "770d5304-a2d8-4852-a9b7-107c4f892f80",
-        "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
-        "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
-        "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
-        "df9d6b98-4dfc-4047-a964-18a983831671",
-        "793e6641-ced5-4a21-9631-66c2692bd70f",
-        "94644e69-7ec8-4784-9f06-c58254304cb3",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0",
-        "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
-        "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
-        "3b8a4394-5c89-482b-80b4-b6de4e392d67",
-        "2d648832-e73c-482a-a726-9867744fd99a",
-        "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599",
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
-        "8ac1da9c-8243-406a-b6ed-bcfef2283844",
-        "91479fab-19fb-4905-a925-0b99b53fcb2a",
-        "25429eca-2304-4cbd-9d56-740237482a1c",
-        "aefca79b-d0a6-4696-bf94-59d50d8dc547",
-        "42eabf59-e148-4cc1-baa8-4112365b304e",
-        "4f5c2214-7246-4ad4-a579-00b1fa7b7ef3",
-        "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2"
+        "99778382-f929-429d-924c-1cd2f7881a43",
+        "9223ea70-d29f-43c9-bba1-7691b145b162",
+        "dea8ae02-f714-4d6a-9464-8930c96ff450",
+        "6d1351c9-2155-4fff-b766-b913ee66497b",
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
+        "9780a1b6-c849-487c-b89c-3f96940443f5",
+        "564568de-a0a9-4194-a2bf-444081f67ab8",
+        "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
+        "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
+        "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
+        "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
+        "197a56e1-66f3-4ef8-870e-bf3a7230172b",
+        "722097d6-2987-442e-8f9f-f7e0d3f433e1",
+        "74726bc3-896c-4a21-844b-42a87b5d09e3",
+        "254901b3-89fd-4055-b1b5-6765136a8374",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668",
+        "165f301a-151e-4061-a4d5-b40aeb725f77",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b",
+        "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
+        "47c1c360-aeb4-47a0-b93c-f78b524feb03",
+        "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
+        "d8983e2f-c76c-4dfd-939b-97490cac5365",
+        "2034bfab-93cd-47b0-a25b-05f36b0ef131",
+        "1d64c626-749e-47fe-99d4-9e563270b7d2",
+        "709d75d7-ba96-4054-8ee5-40498b002326",
+        "5459dab5-a32f-4d40-9b0d-5c941d01846b",
+        "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
+        "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
+        "2c62cf8b-4149-42d1-bc4c-4b0b85cff479",
+        "55e2a4b3-8a05-489c-a9b2-adc972308b65",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e"
       ],
       "partsRefs": [
         {
-          "ID": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
+          "ID": "99778382-f929-429d-924c-1cd2f7881a43",
           "count": 1
         },
         {
-          "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+          "ID": "9223ea70-d29f-43c9-bba1-7691b145b162",
           "count": 1
         },
         {
-          "ID": "e2cae512-9356-4099-bc28-f6154735a2d1",
+          "ID": "dea8ae02-f714-4d6a-9464-8930c96ff450",
           "count": 1
         },
         {
-          "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+          "ID": "6d1351c9-2155-4fff-b766-b913ee66497b",
           "count": 3
         },
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 7
         },
         {
-          "ID": "5ae5fda4-c019-4499-aaae-619e560f0163",
+          "ID": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
           "count": 1
         },
         {
-          "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+          "ID": "9780a1b6-c849-487c-b89c-3f96940443f5",
           "count": 3
         },
         {
-          "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+          "ID": "564568de-a0a9-4194-a2bf-444081f67ab8",
           "count": 1
         },
         {
-          "ID": "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
+          "ID": "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
           "count": 5
         },
         {
-          "ID": "b6b7846e-c949-437d-a188-d604243c193c",
+          "ID": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
           "count": 1
         },
         {
-          "ID": "db920f7e-a088-4641-ba11-3c5d332a720b",
+          "ID": "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
           "count": 12
         },
         {
-          "ID": "770d5304-a2d8-4852-a9b7-107c4f892f80",
+          "ID": "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
           "count": 3
         },
         {
-          "ID": "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
+          "ID": "197a56e1-66f3-4ef8-870e-bf3a7230172b",
           "count": 3
         },
         {
-          "ID": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
+          "ID": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
           "count": 1
         },
         {
-          "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+          "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3",
           "count": 1
         },
         {
-          "ID": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
+          "ID": "254901b3-89fd-4055-b1b5-6765136a8374",
           "count": 1
         },
         {
-          "ID": "df9d6b98-4dfc-4047-a964-18a983831671",
+          "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
           "count": 3
         },
         {
-          "ID": "793e6641-ced5-4a21-9631-66c2692bd70f",
+          "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
           "count": 1
         },
         {
-          "ID": "94644e69-7ec8-4784-9f06-c58254304cb3",
+          "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
           "count": 1
         },
         {
-          "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+          "ID": "165f301a-151e-4061-a4d5-b40aeb725f77",
           "count": 1
         },
         {
-          "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+          "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b",
           "count": 1
         },
         {
-          "ID": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
+          "ID": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
           "count": 1
         },
         {
-          "ID": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+          "ID": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
           "count": 1
         },
         {
-          "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+          "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
           "count": 1
         },
         {
-          "ID": "2d648832-e73c-482a-a726-9867744fd99a",
+          "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365",
           "count": 1
         },
         {
-          "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+          "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
           "count": 3
         },
         {
-          "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+          "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2",
           "count": 1
         },
         {
-          "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+          "ID": "709d75d7-ba96-4054-8ee5-40498b002326",
           "count": 1
         },
         {
-          "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+          "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
           "count": 1
         },
         {
-          "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+          "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
           "count": 1
         },
         {
-          "ID": "25429eca-2304-4cbd-9d56-740237482a1c",
+          "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
           "count": 1
         },
         {
-          "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+          "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
           "count": 3
         },
         {
-          "ID": "42eabf59-e148-4cc1-baa8-4112365b304e",
+          "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
           "count": 1
         },
         {
-          "ID": "4f5c2214-7246-4ad4-a579-00b1fa7b7ef3",
+          "ID": "2c62cf8b-4149-42d1-bc4c-4b0b85cff479",
           "count": 1
         },
         {
-          "ID": "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
+          "ID": "55e2a4b3-8a05-489c-a9b2-adc972308b65",
           "count": 8
         },
         {
-          "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+          "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
           "count": 2
         }
       ],
       "assemblies": [
-        "128c8edb-5230-4228-b145-d562f92cfb44",
-        "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
-        "8c8a1577-d337-46a9-9686-8b1db7577a3d",
-        "3db981de-4677-4202-a688-b9af5aeede08",
-        "fba0b006-c4ea-4082-b3ef-72759380bf52",
-        "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
-        "aa5daadd-b5c0-47de-860a-e51cef7d8b1b",
-        "7cb35bed-9475-417c-8ce1-a0cd422c8adb",
-        "506cc00b-8829-4da7-8763-33d60f2aced3",
-        "ecdf1519-406c-40f4-9a76-dd73ab97775f"
+        "f0e67c14-130f-4523-b97f-d3cf148307df",
+        "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
+        "5215bb30-d089-42ed-8521-8ff9988f0340",
+        "d68a348c-6771-4457-92b3-2e9921eb3eb0",
+        "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
+        "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
+        "e0c6c69f-b8de-4e08-90cb-8fa12c1fccf0",
+        "b05aee3c-e243-4a14-a71f-fb9daebcfb3f",
+        "f8ab347d-6732-4789-b5df-90bba625a063",
+        "9f088aa2-b831-4ec6-bb48-fd5399ae87e0"
       ],
       "assembliesRefs": [
         {
-          "ID": "128c8edb-5230-4228-b145-d562f92cfb44",
+          "ID": "f0e67c14-130f-4523-b97f-d3cf148307df",
           "count": 1
         },
         {
-          "ID": "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
+          "ID": "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
           "count": 1
         },
         {
-          "ID": "8c8a1577-d337-46a9-9686-8b1db7577a3d",
+          "ID": "5215bb30-d089-42ed-8521-8ff9988f0340",
           "count": 1
         },
         {
-          "ID": "3db981de-4677-4202-a688-b9af5aeede08",
+          "ID": "d68a348c-6771-4457-92b3-2e9921eb3eb0",
           "count": 1
         },
         {
-          "ID": "fba0b006-c4ea-4082-b3ef-72759380bf52",
+          "ID": "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
           "count": 1
         },
         {
-          "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+          "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
           "count": 8
         },
         {
-          "ID": "aa5daadd-b5c0-47de-860a-e51cef7d8b1b",
+          "ID": "e0c6c69f-b8de-4e08-90cb-8fa12c1fccf0",
           "count": 1
         },
         {
-          "ID": "7cb35bed-9475-417c-8ce1-a0cd422c8adb",
+          "ID": "b05aee3c-e243-4a14-a71f-fb9daebcfb3f",
           "count": 1
         },
         {
-          "ID": "506cc00b-8829-4da7-8763-33d60f2aced3",
+          "ID": "f8ab347d-6732-4789-b5df-90bba625a063",
           "count": 1
         },
         {
-          "ID": "ecdf1519-406c-40f4-9a76-dd73ab97775f",
+          "ID": "9f088aa2-b831-4ec6-bb48-fd5399ae87e0",
           "count": 1
         }
       ],
@@ -17731,7 +18568,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "3db981de-4677-4202-a688-b9af5aeede08",
+      "ID": "d68a348c-6771-4457-92b3-2e9921eb3eb0",
       "messages": [],
       "variables": [
         {
@@ -17772,7 +18609,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "3db981de-4677-4202-a688-b9af5aeede08"
+          "value": "d68a348c-6771-4457-92b3-2e9921eb3eb0"
         },
         {
           "alias": "Hardware",
@@ -17785,6 +18622,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "64.583556054757"
         },
         {
           "alias": "NAME",
@@ -17850,75 +18691,75 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "2cb53445-25ed-4c50-ac38-3662aef3fa57",
-        "e2cae512-9356-4099-bc28-f6154735a2d1",
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "5ae5fda4-c019-4499-aaae-619e560f0163",
-        "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
-        "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
-        "793e6641-ced5-4a21-9631-66c2692bd70f",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62",
-        "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
-        "2d648832-e73c-482a-a726-9867744fd99a",
-        "25429eca-2304-4cbd-9d56-740237482a1c"
+        "99778382-f929-429d-924c-1cd2f7881a43",
+        "dea8ae02-f714-4d6a-9464-8930c96ff450",
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
+        "722097d6-2987-442e-8f9f-f7e0d3f433e1",
+        "254901b3-89fd-4055-b1b5-6765136a8374",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3",
+        "165f301a-151e-4061-a4d5-b40aeb725f77",
+        "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
+        "d8983e2f-c76c-4dfd-939b-97490cac5365",
+        "0e787ca6-54d5-4c58-930d-358e3fc2b3af"
       ],
       "partsRefs": [
         {
-          "ID": "2cb53445-25ed-4c50-ac38-3662aef3fa57",
+          "ID": "99778382-f929-429d-924c-1cd2f7881a43",
           "count": 1
         },
         {
-          "ID": "e2cae512-9356-4099-bc28-f6154735a2d1",
+          "ID": "dea8ae02-f714-4d6a-9464-8930c96ff450",
           "count": 1
         },
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 2
         },
         {
-          "ID": "5ae5fda4-c019-4499-aaae-619e560f0163",
+          "ID": "35c5dc63-07f9-415a-9ce0-e46e3a6eebe3",
           "count": 1
         },
         {
-          "ID": "0331973e-b8f3-4f76-bfb8-991d9e4530f0",
+          "ID": "722097d6-2987-442e-8f9f-f7e0d3f433e1",
           "count": 1
         },
         {
-          "ID": "2d3ebe6e-0cc6-48cb-ae5c-5d237dff3e78",
+          "ID": "254901b3-89fd-4055-b1b5-6765136a8374",
           "count": 1
         },
         {
-          "ID": "793e6641-ced5-4a21-9631-66c2692bd70f",
+          "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
           "count": 1
         },
         {
-          "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+          "ID": "165f301a-151e-4061-a4d5-b40aeb725f77",
           "count": 1
         },
         {
-          "ID": "474a66fd-0b4c-4c76-80c7-1d2710f4d60f",
+          "ID": "caaa45c5-3eb1-40f7-aae9-3f239c89fee7",
           "count": 1
         },
         {
-          "ID": "2d648832-e73c-482a-a726-9867744fd99a",
+          "ID": "d8983e2f-c76c-4dfd-939b-97490cac5365",
           "count": 1
         },
         {
-          "ID": "25429eca-2304-4cbd-9d56-740237482a1c",
+          "ID": "0e787ca6-54d5-4c58-930d-358e3fc2b3af",
           "count": 1
         }
       ],
       "assemblies": [
-        "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
-        "d4488d4a-0b9e-436a-abf7-e7391d3c6525"
+        "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
+        "dc6845c8-b8ba-4819-9d49-b81da0d3e204"
       ],
       "assembliesRefs": [
         {
-          "ID": "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
+          "ID": "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
           "count": 1
         },
         {
-          "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+          "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
           "count": 4
         }
       ],
@@ -17928,7 +18769,7 @@ const reportDataRaw ={
           "type": "IMG_FRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/frames/frame-Doors_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/frames/frame-Doors_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -17939,7 +18780,7 @@ const reportDataRaw ={
           "type": "PDF_FRAME",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/frames/Doors_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/frames/Doors_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -18010,7 +18851,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
+      "ID": "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
       "messages": [],
       "variables": [
         {
@@ -18051,7 +18892,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7"
+          "value": "e65a842e-cfa1-4326-8fd9-82a2fceef4f2"
         },
         {
           "alias": "Hardware",
@@ -18064,6 +18905,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "15.524812851084"
         },
         {
           "alias": "NAME",
@@ -18139,30 +18984,30 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "793e6641-ced5-4a21-9631-66c2692bd70f",
-        "167808eb-e210-4ab8-a937-4a9df8b14e62"
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "4ecd98e1-e964-4faa-a060-6257eaa269f3",
+        "165f301a-151e-4061-a4d5-b40aeb725f77"
       ],
       "partsRefs": [
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 2
         },
         {
-          "ID": "793e6641-ced5-4a21-9631-66c2692bd70f",
+          "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
           "count": 1
         },
         {
-          "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+          "ID": "165f301a-151e-4061-a4d5-b40aeb725f77",
           "count": 1
         }
       ],
       "assemblies": [
-        "d4488d4a-0b9e-436a-abf7-e7391d3c6525"
+        "dc6845c8-b8ba-4819-9d49-b81da0d3e204"
       ],
       "assembliesRefs": [
         {
-          "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+          "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
           "count": 4
         }
       ],
@@ -18172,7 +19017,7 @@ const reportDataRaw ={
           "type": "IMG_SUBFRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/sub-frames/subframe-Door Overlay_Doors_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/sub-frames/subframe-Door Overlay_Doors_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -18223,7 +19068,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "aa5daadd-b5c0-47de-860a-e51cef7d8b1b",
+      "ID": "e0c6c69f-b8de-4e08-90cb-8fa12c1fccf0",
       "messages": [],
       "variables": [
         {
@@ -18264,7 +19109,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "aa5daadd-b5c0-47de-860a-e51cef7d8b1b"
+          "value": "e0c6c69f-b8de-4e08-90cb-8fa12c1fccf0"
         },
         {
           "alias": "Hardware",
@@ -18277,6 +19122,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "208.684987270491"
         },
         {
           "alias": "NAME",
@@ -18334,7 +19183,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -18342,155 +19191,155 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "3b173794-2d56-459c-95e1-fc47c07e5e64",
-        "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
-        "9df51ea9-eb4b-4f43-a77d-b86996009a01",
-        "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
-        "db920f7e-a088-4641-ba11-3c5d332a720b",
-        "770d5304-a2d8-4852-a9b7-107c4f892f80",
-        "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
-        "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
-        "df9d6b98-4dfc-4047-a964-18a983831671",
-        "94644e69-7ec8-4784-9f06-c58254304cb3",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0",
-        "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
-        "3b8a4394-5c89-482b-80b4-b6de4e392d67",
-        "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
-        "1b34fc51-f1f4-4421-abf6-6f23264d8599",
-        "8ac1da9c-8243-406a-b6ed-bcfef2283844",
-        "91479fab-19fb-4905-a925-0b99b53fcb2a",
-        "aefca79b-d0a6-4696-bf94-59d50d8dc547",
-        "42eabf59-e148-4cc1-baa8-4112365b304e",
-        "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2"
+        "9223ea70-d29f-43c9-bba1-7691b145b162",
+        "6d1351c9-2155-4fff-b766-b913ee66497b",
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "9780a1b6-c849-487c-b89c-3f96940443f5",
+        "564568de-a0a9-4194-a2bf-444081f67ab8",
+        "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
+        "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
+        "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
+        "197a56e1-66f3-4ef8-870e-bf3a7230172b",
+        "74726bc3-896c-4a21-844b-42a87b5d09e3",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b",
+        "47c1c360-aeb4-47a0-b93c-f78b524feb03",
+        "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
+        "2034bfab-93cd-47b0-a25b-05f36b0ef131",
+        "1d64c626-749e-47fe-99d4-9e563270b7d2",
+        "5459dab5-a32f-4d40-9b0d-5c941d01846b",
+        "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
+        "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
+        "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
+        "55e2a4b3-8a05-489c-a9b2-adc972308b65",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e"
       ],
       "partsRefs": [
         {
-          "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+          "ID": "9223ea70-d29f-43c9-bba1-7691b145b162",
           "count": 1
         },
         {
-          "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+          "ID": "6d1351c9-2155-4fff-b766-b913ee66497b",
           "count": 3
         },
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 5
         },
         {
-          "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+          "ID": "9780a1b6-c849-487c-b89c-3f96940443f5",
           "count": 3
         },
         {
-          "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+          "ID": "564568de-a0a9-4194-a2bf-444081f67ab8",
           "count": 1
         },
         {
-          "ID": "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
+          "ID": "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
           "count": 5
         },
         {
-          "ID": "db920f7e-a088-4641-ba11-3c5d332a720b",
+          "ID": "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
           "count": 12
         },
         {
-          "ID": "770d5304-a2d8-4852-a9b7-107c4f892f80",
+          "ID": "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
           "count": 3
         },
         {
-          "ID": "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
+          "ID": "197a56e1-66f3-4ef8-870e-bf3a7230172b",
           "count": 3
         },
         {
-          "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+          "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3",
           "count": 1
         },
         {
-          "ID": "df9d6b98-4dfc-4047-a964-18a983831671",
+          "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
           "count": 3
         },
         {
-          "ID": "94644e69-7ec8-4784-9f06-c58254304cb3",
+          "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
           "count": 1
         },
         {
-          "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+          "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b",
           "count": 1
         },
         {
-          "ID": "794c6ecf-e2fb-4398-9bae-a9ca84a6994f",
+          "ID": "47c1c360-aeb4-47a0-b93c-f78b524feb03",
           "count": 1
         },
         {
-          "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+          "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
           "count": 1
         },
         {
-          "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+          "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
           "count": 3
         },
         {
-          "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+          "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2",
           "count": 1
         },
         {
-          "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+          "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
           "count": 1
         },
         {
-          "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+          "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
           "count": 1
         },
         {
-          "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+          "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
           "count": 3
         },
         {
-          "ID": "42eabf59-e148-4cc1-baa8-4112365b304e",
+          "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
           "count": 1
         },
         {
-          "ID": "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
+          "ID": "55e2a4b3-8a05-489c-a9b2-adc972308b65",
           "count": 8
         },
         {
-          "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+          "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
           "count": 2
         }
       ],
       "assemblies": [
-        "128c8edb-5230-4228-b145-d562f92cfb44",
-        "8c8a1577-d337-46a9-9686-8b1db7577a3d",
-        "fba0b006-c4ea-4082-b3ef-72759380bf52",
-        "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
-        "7cb35bed-9475-417c-8ce1-a0cd422c8adb",
-        "506cc00b-8829-4da7-8763-33d60f2aced3"
+        "f0e67c14-130f-4523-b97f-d3cf148307df",
+        "5215bb30-d089-42ed-8521-8ff9988f0340",
+        "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
+        "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
+        "b05aee3c-e243-4a14-a71f-fb9daebcfb3f",
+        "f8ab347d-6732-4789-b5df-90bba625a063"
       ],
       "assembliesRefs": [
         {
-          "ID": "128c8edb-5230-4228-b145-d562f92cfb44",
+          "ID": "f0e67c14-130f-4523-b97f-d3cf148307df",
           "count": 1
         },
         {
-          "ID": "8c8a1577-d337-46a9-9686-8b1db7577a3d",
+          "ID": "5215bb30-d089-42ed-8521-8ff9988f0340",
           "count": 1
         },
         {
-          "ID": "fba0b006-c4ea-4082-b3ef-72759380bf52",
+          "ID": "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
           "count": 1
         },
         {
-          "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+          "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
           "count": 4
         },
         {
-          "ID": "7cb35bed-9475-417c-8ce1-a0cd422c8adb",
+          "ID": "b05aee3c-e243-4a14-a71f-fb9daebcfb3f",
           "count": 1
         },
         {
-          "ID": "506cc00b-8829-4da7-8763-33d60f2aced3",
+          "ID": "f8ab347d-6732-4789-b5df-90bba625a063",
           "count": 1
         }
       ],
@@ -18500,7 +19349,7 @@ const reportDataRaw ={
           "type": "IMG_FRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/frames/frame-High Cabinet_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/frames/frame-High Cabinet_SwoodDesign_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -18511,7 +19360,7 @@ const reportDataRaw ={
           "type": "PDF_FRAME",
           "docType": "DRAWING2PDF",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/frames/High Cabinet_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/frames/High Cabinet_SwoodDesign_1_Default.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -18580,6 +19429,26 @@ const reportDataRaw ={
           "value": "54321"
         },
         {
+          "name": "PDFFrames",
+          "type": "YesOrNo",
+          "value": "Yes"
+        },
+        {
+          "name": "PDFHardware",
+          "type": "YesOrNo",
+          "value": "No"
+        },
+        {
+          "name": "PDFPanels",
+          "type": "YesOrNo",
+          "value": "Yes"
+        },
+        {
+          "name": "PDFProject",
+          "type": "YesOrNo",
+          "value": "Yes"
+        },
+        {
           "name": "Weight",
           "type": "Text",
           "value": "208685g"
@@ -18597,7 +19466,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "128c8edb-5230-4228-b145-d562f92cfb44",
+      "ID": "f0e67c14-130f-4523-b97f-d3cf148307df",
       "messages": [],
       "variables": [
         {
@@ -18638,7 +19507,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "128c8edb-5230-4228-b145-d562f92cfb44"
+          "value": "f0e67c14-130f-4523-b97f-d3cf148307df"
         },
         {
           "alias": "Hardware",
@@ -18651,6 +19520,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "10.4193"
         },
         {
           "alias": "NAME",
@@ -18708,7 +19581,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -18716,11 +19589,11 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "3b173794-2d56-459c-95e1-fc47c07e5e64"
+        "9223ea70-d29f-43c9-bba1-7691b145b162"
       ],
       "partsRefs": [
         {
-          "ID": "3b173794-2d56-459c-95e1-fc47c07e5e64",
+          "ID": "9223ea70-d29f-43c9-bba1-7691b145b162",
           "count": 1
         }
       ],
@@ -18751,7 +19624,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "8c8a1577-d337-46a9-9686-8b1db7577a3d",
+      "ID": "5215bb30-d089-42ed-8521-8ff9988f0340",
       "messages": [],
       "variables": [
         {
@@ -18792,7 +19665,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "8c8a1577-d337-46a9-9686-8b1db7577a3d"
+          "value": "5215bb30-d089-42ed-8521-8ff9988f0340"
         },
         {
           "alias": "Hardware",
@@ -18805,6 +19678,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "13.617447472514"
         },
         {
           "alias": "NAME",
@@ -18862,7 +19739,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -18880,40 +19757,40 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "94644e69-7ec8-4784-9f06-c58254304cb3",
-        "181db841-f6ab-4a66-8069-7ea652b3f0a0",
-        "3b8a4394-5c89-482b-80b4-b6de4e392d67",
-        "91479fab-19fb-4905-a925-0b99b53fcb2a"
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "b5f94db0-593c-413d-98fc-88dcfc5ad668",
+        "b92e5cf3-7c70-4218-876d-fa714c31314b",
+        "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
+        "cf92d41d-5a1b-456a-8577-9b5bdcfd0824"
       ],
       "partsRefs": [
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 2
         },
         {
-          "ID": "94644e69-7ec8-4784-9f06-c58254304cb3",
+          "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
           "count": 1
         },
         {
-          "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+          "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b",
           "count": 1
         },
         {
-          "ID": "3b8a4394-5c89-482b-80b4-b6de4e392d67",
+          "ID": "bc7de4fe-ec33-411d-9eec-d9ce4a48c04e",
           "count": 1
         },
         {
-          "ID": "91479fab-19fb-4905-a925-0b99b53fcb2a",
+          "ID": "cf92d41d-5a1b-456a-8577-9b5bdcfd0824",
           "count": 1
         }
       ],
       "assemblies": [
-        "d4488d4a-0b9e-436a-abf7-e7391d3c6525"
+        "dc6845c8-b8ba-4819-9d49-b81da0d3e204"
       ],
       "assembliesRefs": [
         {
-          "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+          "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
           "count": 4
         }
       ],
@@ -18923,7 +19800,7 @@ const reportDataRaw ={
           "type": "IMG_SUBFRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/sub-frames/subframe-Door Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/sub-frames/subframe-Door Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -18974,7 +19851,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "fba0b006-c4ea-4082-b3ef-72759380bf52",
+      "ID": "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
       "messages": [],
       "variables": [
         {
@@ -19015,7 +19892,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "fba0b006-c4ea-4082-b3ef-72759380bf52"
+          "value": "963fd4fd-3811-4238-8a70-bf4c3ff60bb2"
         },
         {
           "alias": "Hardware",
@@ -19028,6 +19905,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "71.059258061393"
         },
         {
           "alias": "NAME",
@@ -19085,7 +19966,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -19103,46 +19984,46 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
-        "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-        "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
-        "770d5304-a2d8-4852-a9b7-107c4f892f80",
-        "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
-        "df9d6b98-4dfc-4047-a964-18a983831671",
-        "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
-        "aefca79b-d0a6-4696-bf94-59d50d8dc547"
+        "6d1351c9-2155-4fff-b766-b913ee66497b",
+        "bfc88ceb-0159-4c01-94ad-464a56d19000",
+        "9780a1b6-c849-487c-b89c-3f96940443f5",
+        "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
+        "197a56e1-66f3-4ef8-870e-bf3a7230172b",
+        "c70a4d1b-f4ed-4142-89db-abb928be2b08",
+        "2034bfab-93cd-47b0-a25b-05f36b0ef131",
+        "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3"
       ],
       "partsRefs": [
         {
-          "ID": "bdf442d5-ea5e-4ce1-bab6-d0d43bb2a0da",
+          "ID": "6d1351c9-2155-4fff-b766-b913ee66497b",
           "count": 3
         },
         {
-          "ID": "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
+          "ID": "bfc88ceb-0159-4c01-94ad-464a56d19000",
           "count": 3
         },
         {
-          "ID": "b185a4d2-7141-40d1-a375-a0c4b3076f9b",
+          "ID": "9780a1b6-c849-487c-b89c-3f96940443f5",
           "count": 3
         },
         {
-          "ID": "770d5304-a2d8-4852-a9b7-107c4f892f80",
+          "ID": "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
           "count": 3
         },
         {
-          "ID": "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
+          "ID": "197a56e1-66f3-4ef8-870e-bf3a7230172b",
           "count": 3
         },
         {
-          "ID": "df9d6b98-4dfc-4047-a964-18a983831671",
+          "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
           "count": 3
         },
         {
-          "ID": "10dc18e6-f5c2-4fab-ad1c-d8ea40698239",
+          "ID": "2034bfab-93cd-47b0-a25b-05f36b0ef131",
           "count": 3
         },
         {
-          "ID": "aefca79b-d0a6-4696-bf94-59d50d8dc547",
+          "ID": "9725af8a-ac3d-4d0d-ac5c-c45be3da33f3",
           "count": 3
         }
       ],
@@ -19154,7 +20035,7 @@ const reportDataRaw ={
           "type": "IMG_SUBFRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/sub-frames/subframe-Drawers Overlay_High Cabinet_SwoodDesign_1_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/sub-frames/subframe-Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -19200,7 +20081,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "7cb35bed-9475-417c-8ce1-a0cd422c8adb",
+      "ID": "b05aee3c-e243-4a14-a71f-fb9daebcfb3f",
       "messages": [],
       "variables": [
         {
@@ -19241,7 +20122,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "7cb35bed-9475-417c-8ce1-a0cd422c8adb"
+          "value": "b05aee3c-e243-4a14-a71f-fb9daebcfb3f"
         },
         {
           "alias": "Hardware",
@@ -19254,6 +20135,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "10.09242"
         },
         {
           "alias": "NAME",
@@ -19311,7 +20196,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -19319,11 +20204,11 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "8ac1da9c-8243-406a-b6ed-bcfef2283844"
+        "5459dab5-a32f-4d40-9b0d-5c941d01846b"
       ],
       "partsRefs": [
         {
-          "ID": "8ac1da9c-8243-406a-b6ed-bcfef2283844",
+          "ID": "5459dab5-a32f-4d40-9b0d-5c941d01846b",
           "count": 1
         }
       ],
@@ -19354,7 +20239,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "506cc00b-8829-4da7-8763-33d60f2aced3",
+      "ID": "f8ab347d-6732-4789-b5df-90bba625a063",
       "messages": [],
       "variables": [
         {
@@ -19395,7 +20280,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "506cc00b-8829-4da7-8763-33d60f2aced3"
+          "value": "f8ab347d-6732-4789-b5df-90bba625a063"
         },
         {
           "alias": "Hardware",
@@ -19408,6 +20293,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "20.105672912734"
         },
         {
           "alias": "NAME",
@@ -19465,7 +20354,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         }
@@ -19473,16 +20362,16 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
-        "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2"
+        "55e2a4b3-8a05-489c-a9b2-adc972308b65",
+        "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e"
       ],
       "partsRefs": [
         {
-          "ID": "043afc0f-430d-4933-8a5f-a3db5bf11e2c",
+          "ID": "55e2a4b3-8a05-489c-a9b2-adc972308b65",
           "count": 8
         },
         {
-          "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+          "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
           "count": 2
         }
       ],
@@ -19513,7 +20402,7 @@ const reportDataRaw ={
       ]
     },
     {
-      "ID": "ecdf1519-406c-40f4-9a76-dd73ab97775f",
+      "ID": "9f088aa2-b831-4ec6-bb48-fd5399ae87e0",
       "messages": [],
       "variables": [
         {
@@ -19554,7 +20443,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "ecdf1519-406c-40f4-9a76-dd73ab97775f"
+          "value": "9f088aa2-b831-4ec6-bb48-fd5399ae87e0"
         },
         {
           "alias": "Hardware",
@@ -19567,6 +20456,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "4.342827604392"
         },
         {
           "alias": "NAME",
@@ -19624,7 +20517,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-01"
+              "value": "frame-02"
             }
           ]
         }
@@ -19632,11 +20525,11 @@ const reportDataRaw ={
       "typedObjectVariables": null,
       "programs": [],
       "parts": [
-        "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d"
+        "709d75d7-ba96-4054-8ee5-40498b002326"
       ],
       "partsRefs": [
         {
-          "ID": "00739cd8-dbfc-4406-b7b2-a0c5a9f13e5d",
+          "ID": "709d75d7-ba96-4054-8ee5-40498b002326",
           "count": 1
         }
       ],
@@ -19648,7 +20541,7 @@ const reportDataRaw ={
           "type": "IMG_FRAME",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/frames/frame-Table_SwoodDesign_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/frames/frame-Table_SwoodDesign_1_Assem1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -19659,7 +20552,7 @@ const reportDataRaw ={
           "type": "PDF_FRAME",
           "docType": "DRAWING2PDF",
           "processingStatus": 0,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/frames/Table_SwoodDesign_1.pdf",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/frames/Table_SwoodDesign_1_Assem1.pdf",
           "hidden": true,
           "storageType": 0,
           "exists": false,
@@ -19668,9 +20561,14 @@ const reportDataRaw ={
       ],
       "swcps": [
         {
+          "name": "Depth",
+          "type": "Text",
+          "value": "600"
+        },
+        {
           "name": "Description",
           "type": "Text",
-          "value": "Metal structure"
+          "value": "Metal Structure"
         },
         {
           "name": "Frame",
@@ -19681,11 +20579,31 @@ const reportDataRaw ={
           "name": "Frame Type",
           "type": "Text",
           "value": "Structural"
+        },
+        {
+          "name": "FrameID",
+          "type": "Text",
+          "value": "C"
+        },
+        {
+          "name": "Height",
+          "type": "Text",
+          "value": "950"
+        },
+        {
+          "name": "ID",
+          "type": "Text",
+          "value": "C"
+        },
+        {
+          "name": "Width",
+          "type": "Text",
+          "value": "1400"
         }
       ]
     },
     {
-      "ID": "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
+      "ID": "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
       "messages": [],
       "variables": [
         {
@@ -19726,7 +20644,7 @@ const reportDataRaw ={
         },
         {
           "alias": "GUID",
-          "value": "d4488d4a-0b9e-436a-abf7-e7391d3c6525"
+          "value": "dc6845c8-b8ba-4819-9d49-b81da0d3e204"
         },
         {
           "alias": "Hardware",
@@ -19739,6 +20657,10 @@ const reportDataRaw ={
         {
           "alias": "Location",
           "value": "False"
+        },
+        {
+          "alias": "MASS",
+          "value": "0.007501051412"
         },
         {
           "alias": "NAME",
@@ -19796,7 +20718,7 @@ const reportDataRaw ={
             {
               "alias": "NUM_FRAME",
               "type": "S",
-              "value": "frame-02"
+              "value": "frame-01"
             }
           ]
         },
@@ -19832,7 +20754,7 @@ const reportDataRaw ={
           "type": "IMG_HARDWARE",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/hardware/hardware-Halafe 31160500_Closed.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/hardware/hardware-Halafe 31160500_Closed.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -19865,8 +20787,8 @@ const reportDataRaw ={
   ],
   "edgebands": [
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband1",
-      "panel": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband1",
+      "panel": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -19927,11 +20849,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband2",
-      "panel": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband2",
+      "panel": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -19992,11 +20918,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband3",
-      "panel": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband3",
+      "panel": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20057,11 +20987,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "793e6641-ced5-4a21-9631-66c2692bd70f.Edgeband4",
-      "panel": "793e6641-ced5-4a21-9631-66c2692bd70f",
+      "ID": "4ecd98e1-e964-4faa-a060-6257eaa269f3.Edgeband4",
+      "panel": "4ecd98e1-e964-4faa-a060-6257eaa269f3",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20122,11 +21056,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband1",
-      "panel": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband1",
+      "panel": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20187,11 +21125,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband2",
-      "panel": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband2",
+      "panel": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20252,11 +21194,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband3",
-      "panel": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband3",
+      "panel": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20317,11 +21263,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "167808eb-e210-4ab8-a937-4a9df8b14e62.Edgeband4",
-      "panel": "167808eb-e210-4ab8-a937-4a9df8b14e62",
+      "ID": "165f301a-151e-4061-a4d5-b40aeb725f77.Edgeband4",
+      "panel": "165f301a-151e-4061-a4d5-b40aeb725f77",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20382,11 +21332,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "9df51ea9-eb4b-4f43-a77d-b86996009a01.Edge Band1",
-      "panel": "9df51ea9-eb4b-4f43-a77d-b86996009a01",
+      "ID": "564568de-a0a9-4194-a2bf-444081f67ab8.Edge Band1",
+      "panel": "564568de-a0a9-4194-a2bf-444081f67ab8",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20447,11 +21401,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "17943b91-77d5-4e79-8885-4b0ed71bb6a4.Edgeband1",
-      "panel": "17943b91-77d5-4e79-8885-4b0ed71bb6a4",
+      "ID": "74726bc3-896c-4a21-844b-42a87b5d09e3.Edgeband1",
+      "panel": "74726bc3-896c-4a21-844b-42a87b5d09e3",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20512,11 +21470,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband1",
-      "panel": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband1",
+      "panel": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20577,11 +21539,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband2",
-      "panel": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband2",
+      "panel": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20642,11 +21608,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband3",
-      "panel": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband3",
+      "panel": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20707,11 +21677,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "df9d6b98-4dfc-4047-a964-18a983831671.Edgeband4",
-      "panel": "df9d6b98-4dfc-4047-a964-18a983831671",
+      "ID": "c70a4d1b-f4ed-4142-89db-abb928be2b08.Edgeband4",
+      "panel": "c70a4d1b-f4ed-4142-89db-abb928be2b08",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20772,11 +21746,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband1",
-      "panel": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband1",
+      "panel": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20805,7 +21783,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -20837,11 +21815,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband2",
-      "panel": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband2",
+      "panel": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20870,7 +21852,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "EB_N",
@@ -20902,11 +21884,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband3",
-      "panel": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband3",
+      "panel": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -20935,7 +21921,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -20967,11 +21953,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "94644e69-7ec8-4784-9f06-c58254304cb3.Edgeband4",
-      "panel": "94644e69-7ec8-4784-9f06-c58254304cb3",
+      "ID": "b5f94db0-593c-413d-98fc-88dcfc5ad668.Edgeband4",
+      "panel": "b5f94db0-593c-413d-98fc-88dcfc5ad668",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21000,7 +21990,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "EB_N",
@@ -21032,11 +22022,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband1",
-      "panel": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband1",
+      "panel": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21065,7 +22059,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -21097,11 +22091,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband2",
-      "panel": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband2",
+      "panel": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21162,11 +22160,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband3",
-      "panel": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband3",
+      "panel": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21195,7 +22197,7 @@ const reportDataRaw ={
         },
         {
           "alias": "EB_LSTOCK",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "EB_N",
@@ -21227,11 +22229,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "181db841-f6ab-4a66-8069-7ea652b3f0a0.Edgeband4",
-      "panel": "181db841-f6ab-4a66-8069-7ea652b3f0a0",
+      "ID": "b92e5cf3-7c70-4218-876d-fa714c31314b.Edgeband4",
+      "panel": "b92e5cf3-7c70-4218-876d-fa714c31314b",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21292,11 +22298,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "1b34fc51-f1f4-4421-abf6-6f23264d8599.Edge Band1",
-      "panel": "1b34fc51-f1f4-4421-abf6-6f23264d8599",
+      "ID": "1d64c626-749e-47fe-99d4-9e563270b7d2.Edge Band1",
+      "panel": "1d64c626-749e-47fe-99d4-9e563270b7d2",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21357,11 +22367,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "42eabf59-e148-4cc1-baa8-4112365b304e.Edgeband1",
-      "panel": "42eabf59-e148-4cc1-baa8-4112365b304e",
+      "ID": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69.Edgeband1",
+      "panel": "837fec2a-4c5e-45ee-9c5b-f77fbe636b69",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21422,11 +22436,15 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     },
     {
-      "ID": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2.Edgeband1",
-      "panel": "d11ef95b-0079-4a4f-9fc5-51f1accbe1f2",
+      "ID": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e.Edgeband1",
+      "panel": "db8a6bc4-ff64-445f-8d9f-e88dbe3ac73e",
       "edgebandMaterial": "Mahogany B.MA1",
       "variables": [
         {
@@ -21487,7 +22505,11 @@ const reportDataRaw ={
         "variables": []
       },
       "documents": null,
-      "messages": []
+      "messages": [],
+      "shapeVariables": null,
+      "leftEndShapeVariables": null,
+      "rightEndShapeVariables": null,
+      "additionalShapeVariables": null
     }
   ],
   "edgebandMaterials": [
@@ -21497,6 +22519,10 @@ const reportDataRaw ={
         {
           "alias": "BAND_WIDTH",
           "value": "111"
+        },
+        {
+          "alias": "EBMAT_ALPHA_IDX",
+          "value": "A"
         },
         {
           "alias": "EBMAT_C",
@@ -21572,7 +22598,7 @@ const reportDataRaw ={
   "profilings": [
     {
       "ID": "CounterTop_SwoodDesign.Profiling 1",
-      "part": "b6b7846e-c949-437d-a188-d604243c193c",
+      "part": "95de1ae1-be3a-48b1-90e1-e0e4bae27ed9",
       "shape": {
         "ID": "25",
         "name": "1/4 Ø 8",
@@ -21648,16 +22674,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -21693,7 +22731,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "3.32223510000002"
+          "value": "3.3222351"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -21705,7 +22743,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0531557616000003"
+          "value": "0.0531557616"
         },
         {
           "alias": "MAT_T",
@@ -21722,14 +22760,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "True"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -21767,16 +22797,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -21812,7 +22854,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "5.13788500000006"
+          "value": "5.137885"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -21824,7 +22866,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0976198150000107"
+          "value": "0.097619815"
         },
         {
           "alias": "MAT_T",
@@ -21841,14 +22883,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "True"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -21886,16 +22920,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -21931,7 +22977,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "6.57168000000003"
+          "value": "6.57168"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -21943,7 +22989,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0131433600000001"
+          "value": "0.01314336"
         },
         {
           "alias": "MAT_T",
@@ -21962,12 +23008,127 @@ const reportDataRaw ={
           "value": "True"
         },
         {
-          "alias": "MATERIAL_TYPE",
+          "alias": "PAINT",
+          "value": "False"
+        },
+        {
+          "alias": "WELDMENT",
+          "value": "False"
+        }
+      ],
+      "serialNumbers": {
+        "name": "MATERIAL_SERIALNUMBERS",
+        "variables": []
+      },
+      "messages": [],
+      "documents": null
+    },
+    {
+      "ID": "Compound Top",
+      "variables": [
+        {
+          "alias": "BEAM_SAW",
+          "value": "False"
+        },
+        {
+          "alias": "BOARD_LENGTH",
+          "value": "2440"
+        },
+        {
+          "alias": "BOARD_WIDTH",
+          "value": "1220"
+        },
+        {
+          "alias": "CATEGORY",
           "value": "Core"
         },
         {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
+          "alias": "EXCLUDE",
+          "value": "False"
+        },
+        {
+          "alias": "EXCLUDEID",
+          "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
+        },
+        {
+          "alias": "MAT_COSTTYPE",
+          "value": "0"
+        },
+        {
+          "alias": "MAT_CUTREF",
+          "value": ""
+        },
+        {
+          "alias": "MAT_DENSITY",
+          "value": "0"
+        },
+        {
+          "alias": "MAT_DESC",
+          "value": "Compound Material"
+        },
+        {
+          "alias": "MAT_ISFORSAW",
+          "value": "False"
+        },
+        {
+          "alias": "MAT_LAYERSCOUNT",
+          "value": "3"
+        },
+        {
+          "alias": "MAT_MACHININGCOSTFACTOR",
+          "value": "1"
+        },
+        {
+          "alias": "MAT_NAME",
+          "value": "Compound Top"
+        },
+        {
+          "alias": "MAT_STOCKS_AREA",
+          "value": "1.7225"
+        },
+        {
+          "alias": "MAT_STOCKS_COUNT",
+          "value": "1"
+        },
+        {
+          "alias": "MAT_STOCKS_LENGTH",
+          "value": "2650"
+        },
+        {
+          "alias": "MAT_STOCKS_VOLUME",
+          "value": "0.058565"
+        },
+        {
+          "alias": "MAT_T",
+          "value": "34"
+        },
+        {
+          "alias": "MAT_TYPE",
+          "value": "2"
+        },
+        {
+          "alias": "MAT_UCOST",
+          "value": "0.5"
+        },
+        {
+          "alias": "MAT_WITHGRAIN",
+          "value": "False"
         },
         {
           "alias": "PAINT",
@@ -22005,16 +23166,28 @@ const reportDataRaw ={
           "value": "Glass"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -22050,7 +23223,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "0.644965999999999"
+          "value": "0.644966"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -22058,7 +23231,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_LENGTH",
-          "value": "643.999999999998"
+          "value": "644"
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
@@ -22079,14 +23252,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Glass"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -22124,16 +23289,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -22169,19 +23346,19 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "1.00344000000001"
+          "value": "4.44844"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
-          "value": "2"
+          "value": "4"
         },
         {
           "alias": "MAT_STOCKS_LENGTH",
-          "value": "1808"
+          "value": "7108"
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0160550399999999"
+          "value": "0.07117504"
         },
         {
           "alias": "MAT_T",
@@ -22198,14 +23375,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -22243,16 +23412,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -22288,7 +23469,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "4.79640000000001"
+          "value": "4.7964"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -22300,7 +23481,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0911316000000006"
+          "value": "0.0911316"
         },
         {
           "alias": "MAT_T",
@@ -22317,14 +23498,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -22362,16 +23535,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "False"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -22407,7 +23592,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_AREA",
-          "value": "3.16195799999998"
+          "value": "3.161958"
         },
         {
           "alias": "MAT_STOCKS_COUNT",
@@ -22415,11 +23600,11 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_LENGTH",
-          "value": "1848.99999999998"
+          "value": "1849"
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0158097899999998"
+          "value": "0.01580979"
         },
         {
           "alias": "MAT_T",
@@ -22438,14 +23623,6 @@ const reportDataRaw ={
           "value": "False"
         },
         {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
-        },
-        {
           "alias": "PAINT",
           "value": "False"
         },
@@ -22462,7 +23639,7 @@ const reportDataRaw ={
       "documents": null
     },
     {
-      "ID": "Oak 26mm",
+      "ID": "Oak 2mm",
       "variables": [
         {
           "alias": "BEAM_SAW",
@@ -22481,10 +23658,6 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
@@ -22493,16 +23666,32 @@ const reportDataRaw ={
           "value": "False"
         },
         {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "0"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "0"
+        },
+        {
           "alias": "MAT_COSTTYPE",
           "value": "0"
         },
         {
           "alias": "MAT_CUTREF",
-          "value": ""
+          "value": "LAMOA2"
         },
         {
           "alias": "MAT_DENSITY",
-          "value": "0"
+          "value": "100"
         },
         {
           "alias": "MAT_DESC",
@@ -22510,7 +23699,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_ISFORSAW",
-          "value": "False"
+          "value": "True"
         },
         {
           "alias": "MAT_LAYERSCOUNT",
@@ -22522,7 +23711,7 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_NAME",
-          "value": "Oak 26mm"
+          "value": "Oak 2mm"
         },
         {
           "alias": "MAT_STOCKS_AREA",
@@ -22538,31 +23727,23 @@ const reportDataRaw ={
         },
         {
           "alias": "MAT_STOCKS_VOLUME",
-          "value": "0.0447849999999998"
+          "value": "0.003445"
         },
         {
           "alias": "MAT_T",
-          "value": "26"
+          "value": "2"
         },
         {
           "alias": "MAT_TYPE",
-          "value": "0"
+          "value": "1"
         },
         {
           "alias": "MAT_UCOST",
-          "value": "400"
+          "value": "100"
         },
         {
           "alias": "MAT_WITHGRAIN",
-          "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Hardwood"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
+          "value": "True"
         },
         {
           "alias": "PAINT",
@@ -22600,16 +23781,28 @@ const reportDataRaw ={
           "value": "Core"
         },
         {
-          "alias": "DRAWING_LAYER",
-          "value": ""
-        },
-        {
           "alias": "EXCLUDE",
           "value": "False"
         },
         {
           "alias": "EXCLUDEID",
           "value": "True"
+        },
+        {
+          "alias": "LINEAR_PATTERN_CUTTER_THICKNESS",
+          "value": "5"
+        },
+        {
+          "alias": "LINEAR_PATTERN_LENGTH",
+          "value": "2000"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_LEFT",
+          "value": "10"
+        },
+        {
+          "alias": "LINEAR_PATTERN_PADDING_RIGHT",
+          "value": "10"
         },
         {
           "alias": "MAT_COSTTYPE",
@@ -22674,14 +23867,6 @@ const reportDataRaw ={
         {
           "alias": "MAT_WITHGRAIN",
           "value": "False"
-        },
-        {
-          "alias": "MATERIAL_TYPE",
-          "value": "Core"
-        },
-        {
-          "alias": "MYCUSTOMPROP",
-          "value": "123"
         },
         {
           "alias": "PAINT",
@@ -22827,7 +24012,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "930.999999999984"
+          "value": "931"
         },
         {
           "alias": "PROGBY",
@@ -22835,7 +24020,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "4.99999999999988"
+          "value": "5"
         },
         {
           "alias": "PROGCB",
@@ -22847,11 +24032,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -22867,11 +24052,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Back_Doors_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Back_Doors_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "129.212189704947"
+          "value": "129.212"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -22879,7 +24064,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "129.038189704947"
+          "value": "129.038"
         },
         {
           "alias": "PROGTYPE",
@@ -22896,7 +24081,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-17"
+            "value": "program-16"
           },
           {
             "alias": "NUM_SHEET",
@@ -22911,7 +24096,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Back_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Back_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -22922,7 +24107,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Back_Doors_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Back_Doors_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -23077,11 +24262,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -23097,19 +24282,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp"
         },
         {
           "alias": "PROGTPS",
-          "value": "82.2737228209488"
+          "value": "82.274"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0506666666666667"
+          "value": "0.051"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "82.2230561542821"
+          "value": "82.223"
         },
         {
           "alias": "PROGTYPE",
@@ -23126,7 +24311,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-15"
+            "value": "program-17"
           },
           {
             "alias": "NUM_SHEET",
@@ -23141,7 +24326,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Kickboard_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Kickboard_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -23152,7 +24337,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling.bpp",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -23295,7 +24480,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PROGCB",
@@ -23307,11 +24492,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -23327,11 +24512,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Left_Doors_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Left_Doors_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "49.5547724811902"
+          "value": "49.555"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -23339,7 +24524,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "49.4647724811902"
+          "value": "49.465"
         },
         {
           "alias": "PROGTYPE",
@@ -23356,7 +24541,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-16"
+            "value": "program-14"
           },
           {
             "alias": "NUM_SHEET",
@@ -23371,7 +24556,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Left_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Left_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -23382,7 +24567,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Left_Doors_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Left_Doors_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -23525,7 +24710,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PROGCB",
@@ -23537,11 +24722,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -23557,19 +24742,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Machine not Configured - Right_Doors_SwoodDesign_1 - Milling.bpp"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Machine not Configured - Right_Doors_SwoodDesign_1 - Milling.bpp"
         },
         {
           "alias": "PROGTPS",
-          "value": "97.3567444315818"
+          "value": "49.515"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0506666666666664"
+          "value": "0.051"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "97.3060777649152"
+          "value": "49.465"
         },
         {
           "alias": "PROGTYPE",
@@ -23586,7 +24771,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-14"
+            "value": "program-15"
           },
           {
             "alias": "NUM_SHEET",
@@ -23601,7 +24786,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Right_Doors_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Right_Doors_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -23612,7 +24797,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Machine not Configured - Right_Doors_SwoodDesign_1 - Milling.bpp",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Machine not Configured - Right_Doors_SwoodDesign_1 - Milling.bpp",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -23767,11 +24952,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -23787,19 +24972,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "38.1504159309336"
+          "value": "38.15"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "38.0424159309336"
+          "value": "38.042"
         },
         {
           "alias": "PROGTYPE",
@@ -23816,7 +25001,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-8"
+            "value": "program-13"
           },
           {
             "alias": "NUM_SHEET",
@@ -23831,7 +25016,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -23842,7 +25027,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -23981,7 +25166,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "544.000000000006"
+          "value": "544"
         },
         {
           "alias": "PROGBZ",
@@ -23997,11 +25182,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -24017,19 +25202,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "44.7054159309338"
+          "value": "44.705"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "44.5974159309337"
+          "value": "44.597"
         },
         {
           "alias": "PROGTYPE",
@@ -24046,7 +25231,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-9"
+            "value": "program-11"
           },
           {
             "alias": "NUM_SHEET",
@@ -24061,7 +25246,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -24072,7 +25257,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -24211,7 +25396,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "600.000000000004"
+          "value": "600"
         },
         {
           "alias": "PROGBZ",
@@ -24227,11 +25412,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -24247,11 +25432,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "94.7330561542821"
+          "value": "94.733"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -24259,7 +25444,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "94.6430561542821"
+          "value": "94.643"
         },
         {
           "alias": "PROGTYPE",
@@ -24276,7 +25461,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-3"
+            "value": "program-2"
           },
           {
             "alias": "NUM_SHEET",
@@ -24291,7 +25476,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Bottom_High Cabinet_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -24302,7 +25487,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -24445,11 +25630,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PROGBZ",
-          "value": "20.9999999999999"
+          "value": "21"
         },
         {
           "alias": "PROGCB",
@@ -24461,11 +25646,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -24481,11 +25666,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "422.719077764915"
+          "value": "422.719"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -24493,7 +25678,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "422.449077764915"
+          "value": "422.449"
         },
         {
           "alias": "PROGTYPE",
@@ -24525,7 +25710,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Front Support_High Cabinet_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Front Support_High Cabinet_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -24536,7 +25721,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -24680,7 +25865,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "18.9999999999999"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -24692,11 +25877,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -24712,19 +25897,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "83.6630561542821"
+          "value": "83.663"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0900000000000004"
+          "value": "0.09"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "83.5730561542821"
+          "value": "83.573"
         },
         {
           "alias": "PROGTYPE",
@@ -24756,7 +25941,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -24767,7 +25952,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -24794,7 +25979,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -24902,15 +26087,15 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "472.000000000004"
+          "value": "472"
         },
         {
           "alias": "PROGBY",
-          "value": "1151.50000000002"
+          "value": "1151.5"
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000077"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -24922,11 +26107,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -24942,19 +26127,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "180.888606360551"
+          "value": "180.889"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "2.28317446507121"
+          "value": "2.283"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "178.60543189548"
+          "value": "178.605"
         },
         {
           "alias": "PROGTYPE",
@@ -24971,7 +26156,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-6"
+            "value": "program-5"
           },
           {
             "alias": "NUM_SHEET",
@@ -24986,7 +26171,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -24997,7 +26182,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -25024,7 +26209,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -25132,7 +26317,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBX",
-          "value": "472.000000000033"
+          "value": "472"
         },
         {
           "alias": "PROGBY",
@@ -25140,7 +26325,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000079"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -25152,11 +26337,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -25172,19 +26357,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "181.966339757609"
+          "value": "181.966"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "3.36090786212835"
+          "value": "3.361"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "178.605431895481"
+          "value": "178.605"
         },
         {
           "alias": "PROGTYPE",
@@ -25201,7 +26386,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-5"
+            "value": "program-6"
           },
           {
             "alias": "NUM_SHEET",
@@ -25216,7 +26401,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -25227,7 +26412,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -25254,7 +26439,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -25382,11 +26567,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -25402,19 +26587,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "59.2081910546524"
+          "value": "59.208"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.259359192785242"
+          "value": "0.259"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "58.9488318618671"
+          "value": "58.949"
         },
         {
           "alias": "PROGTYPE",
@@ -25446,7 +26631,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -25457,7 +26642,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -25601,7 +26786,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBZ",
-          "value": "21.0000000000004"
+          "value": "21"
         },
         {
           "alias": "PROGCB",
@@ -25613,11 +26798,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -25633,19 +26818,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Left_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Left_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "93.0247724811902"
+          "value": "93.025"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.0900000000000001"
+          "value": "0.09"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "92.9347724811902"
+          "value": "92.935"
         },
         {
           "alias": "PROGTYPE",
@@ -25677,7 +26862,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Left_High Cabinet_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Left_High Cabinet_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -25688,7 +26873,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Left_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Left_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -25827,11 +27012,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "585.000000000004"
+          "value": "585"
         },
         {
           "alias": "PROGBZ",
-          "value": "19.0000000000001"
+          "value": "19"
         },
         {
           "alias": "PROGCB",
@@ -25843,11 +27028,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -25863,11 +27048,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "93.8930561542821"
+          "value": "93.893"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -25875,7 +27060,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "93.8030561542821"
+          "value": "93.803"
         },
         {
           "alias": "PROGTYPE",
@@ -25907,7 +27092,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -25918,7 +27103,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -25945,7 +27130,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROG_ANGLE_OP0X_PANELX",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "PROG_FILENAME",
@@ -26073,11 +27258,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -26093,19 +27278,19 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "29.5824159309336"
+          "value": "29.582"
         },
         {
           "alias": "PROGTPSIMPRO",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "29.4744159309336"
+          "value": "29.474"
         },
         {
           "alias": "PROGTYPE",
@@ -26122,7 +27307,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-11"
+            "value": "program-9"
           },
           {
             "alias": "NUM_SHEET",
@@ -26137,7 +27322,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -26148,7 +27333,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -26289,7 +27474,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "600.000000000003"
+          "value": "600"
         },
         {
           "alias": "PROGBZ",
@@ -26305,11 +27490,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -26325,7 +27510,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Right_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Right_High Cabinet_SwoodDesign_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
@@ -26354,7 +27539,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-2"
+            "value": "program-3"
           },
           {
             "alias": "NUM_SHEET",
@@ -26369,7 +27554,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Right_High Cabinet_SwoodDesign_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Right_High Cabinet_SwoodDesign_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -26380,7 +27565,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Right_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Right_High Cabinet_SwoodDesign_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -26519,11 +27704,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGBY",
-          "value": "555.000000000005"
+          "value": "555"
         },
         {
           "alias": "PROGBZ",
-          "value": "19.9999999999998"
+          "value": "20"
         },
         {
           "alias": "PROGCB",
@@ -26535,11 +27720,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGCFGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGDIR",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs"
         },
         {
           "alias": "PROGID",
@@ -26555,11 +27740,11 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGPATH",
-          "value": "C:\\Swood Reports\\2025_12\\SwoodDesign\\programs\\Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
+          "value": "C:\\Swood Reports\\2026_05\\SwoodDesign\\programs\\Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN"
         },
         {
           "alias": "PROGTPS",
-          "value": "91.8344406726257"
+          "value": "91.834"
         },
         {
           "alias": "PROGTPSIMPRO",
@@ -26567,7 +27752,7 @@ const reportDataRaw ={
         },
         {
           "alias": "PROGTPSPRO",
-          "value": "91.7444406726257"
+          "value": "91.744"
         },
         {
           "alias": "PROGTYPE",
@@ -26584,7 +27769,7 @@ const reportDataRaw ={
           {
             "alias": "NUM_PROG",
             "type": "S",
-            "value": "program-13"
+            "value": "program-8"
           },
           {
             "alias": "NUM_SHEET",
@@ -26599,7 +27784,7 @@ const reportDataRaw ={
           "type": "IMG_PROGRAM",
           "docType": "IMAGE",
           "processingStatus": 2,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/programs/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_Default_1.jpg",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/programs/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Default_Milling_1.jpg",
           "hidden": true,
           "storageType": 0,
           "exists": true,
@@ -26610,7 +27795,7 @@ const reportDataRaw ={
           "type": null,
           "docType": null,
           "processingStatus": 1,
-          "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/programs/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
+          "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/programs/Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default.CN",
           "hidden": false,
           "storageType": 0,
           "exists": true,
@@ -26623,20 +27808,20 @@ const reportDataRaw ={
   "programParts": [],
   "boards": null,
   "typedObjects": [
-    "3db981de-4677-4202-a688-b9af5aeede08",
-    "b2ebea6e-6e80-4bd0-ab10-a28c96dd4fa7",
-    "aa5daadd-b5c0-47de-860a-e51cef7d8b1b",
-    "8c8a1577-d337-46a9-9686-8b1db7577a3d",
-    "fba0b006-c4ea-4082-b3ef-72759380bf52",
-    "4f5c2214-7246-4ad4-a579-00b1fa7b7ef3",
-    "ecdf1519-406c-40f4-9a76-dd73ab97775f",
-    "e0cb135c-5fc2-4b19-84e4-e232ccda1062",
-    "db920f7e-a088-4641-ba11-3c5d332a720b",
-    "1b71baaa-10dd-41fa-8fab-25d1a1ad3340",
-    "d4488d4a-0b9e-436a-abf7-e7391d3c6525",
-    "770d5304-a2d8-4852-a9b7-107c4f892f80",
-    "cfa3ef6d-7cc7-48e0-8ab9-d94b2bffe781",
-    "043afc0f-430d-4933-8a5f-a3db5bf11e2c"
+    "d68a348c-6771-4457-92b3-2e9921eb3eb0",
+    "e65a842e-cfa1-4326-8fd9-82a2fceef4f2",
+    "e0c6c69f-b8de-4e08-90cb-8fa12c1fccf0",
+    "5215bb30-d089-42ed-8521-8ff9988f0340",
+    "963fd4fd-3811-4238-8a70-bf4c3ff60bb2",
+    "2c62cf8b-4149-42d1-bc4c-4b0b85cff479",
+    "9f088aa2-b831-4ec6-bb48-fd5399ae87e0",
+    "8be3701c-dc66-4f13-b39b-35ebcebf7c15",
+    "8e12ee25-679d-4a64-8b02-78f367f6dd0f",
+    "bfc88ceb-0159-4c01-94ad-464a56d19000",
+    "dc6845c8-b8ba-4819-9d49-b81da0d3e204",
+    "852b4ff8-4ebd-460c-9067-3f65d75df7e4",
+    "197a56e1-66f3-4ef8-870e-bf3a7230172b",
+    "55e2a4b3-8a05-489c-a9b2-adc972308b65"
   ],
   "documents": [
     {
@@ -26644,18 +27829,30 @@ const reportDataRaw ={
       "type": "IMG_REPORT",
       "docType": "IMAGE",
       "processingStatus": 2,
-      "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/images/report-SwoodDesign.jpg",
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/images/report-SwoodDesign_Default.jpg",
       "hidden": true,
       "storageType": 0,
       "exists": true,
       "objType": "REPORT"
     },
     {
+      "documentName": "OFFCUT_CONDITION_DOC",
+      "type": "OFFCUT_CONDITION_DOC",
+      "docType": "TEMPLATE",
+      "processingStatus": 2,
+      "absoluteURI": "",
+      "hidden": true,
+      "storageType": 1,
+      "exists": false,
+      "objType": "REPORT",
+      "textContent": ""
+    },
+    {
       "documentName": "PDF_PROJECT",
       "type": "PDF_PROJECT",
       "docType": "DRAWING2PDF",
       "processingStatus": 2,
-      "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/pdfs/SwoodDesign.pdf",
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/pdfs/SwoodDesign_Default.pdf",
       "hidden": true,
       "storageType": 0,
       "exists": true,
@@ -26666,7 +27863,7 @@ const reportDataRaw ={
       "type": "Report",
       "docType": "TEMPLATE",
       "processingStatus": 2,
-      "absoluteURI": "file:///C:/Swood Reports/2025_12/SwoodDesign/index.html",
+      "absoluteURI": "file:///C:/Swood Reports/2026_05/SwoodDesign/index.html",
       "hidden": false,
       "storageType": 0,
       "exists": true,
@@ -26683,18 +27880,18 @@ const reportDataRaw ={
           "template-stock-id": 0,
           "item": null,
           "quantity": 1,
-          "length": 3,
-          "width": 2,
+          "length": 2.44,
+          "width": 1.22,
           "panel-name": "",
-          "cut": "V",
+          "cut": "H",
           "cut-coordinate": 0.015,
           "cut-half-thickness": 0.0025,
           "left-stock": {
             "type": "padding",
             "item": null,
             "quantity": 1,
-            "length": 0.015,
-            "width": 2,
+            "length": 2.44,
+            "width": 0.015,
             "panel-name": "",
             "cut": null,
             "cut-coordinate": 0,
@@ -26712,28 +27909,28 @@ const reportDataRaw ={
             "type": null,
             "item": null,
             "quantity": 1,
-            "length": 2.98,
-            "width": 2,
+            "length": 2.44,
+            "width": 1.2,
             "panel-name": "",
-            "cut": "V",
-            "cut-coordinate": 0.6,
+            "cut": "H",
+            "cut-coordinate": 0.562,
             "cut-half-thickness": 0.0025,
             "left-stock": {
               "type": null,
               "item": null,
               "quantity": 1,
-              "length": 0.6,
-              "width": 2,
+              "length": 2.44,
+              "width": 0.562,
               "panel-name": "",
-              "cut": "H",
+              "cut": "V",
               "cut-coordinate": 0.015,
               "cut-half-thickness": 0.0025,
               "left-stock": {
                 "type": "padding",
                 "item": null,
                 "quantity": 1,
-                "length": 0.6,
-                "width": 0.015,
+                "length": 0.015,
+                "width": 0.562,
                 "panel-name": "",
                 "cut": null,
                 "cut-coordinate": 0,
@@ -26751,28 +27948,28 @@ const reportDataRaw ={
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 0.6,
-                "width": 1.98,
+                "length": 2.42,
+                "width": 0.562,
                 "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.95,
+                "cut": "V",
+                "cut-coordinate": 1.158,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
                   "type": "item",
                   "item": {
-                    "template-item-id": 3,
-                    "rotation": "HWT"
+                    "template-item-id": 8,
+                    "rotation": null
                   },
                   "quantity": 1,
-                  "length": 0.6,
-                  "width": 0.95,
-                  "panel-name": "Right_Doors_SwoodDesign_1",
+                  "length": 1.158,
+                  "width": 0.562,
+                  "panel-name": "Bottom_Doors_SwoodDesign_1",
                   "cut": null,
                   "cut-coordinate": 0,
                   "cut-half-thickness": 0,
                   "left-stock": null,
                   "right-stock": null,
-                  "grain-direction": 0,
+                  "grain-direction": 1,
                   "Description": null,
                   "ProcessOn": null,
                   "ProcessOnTypedObject": null,
@@ -26783,27 +27980,63 @@ const reportDataRaw ={
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 0.6,
-                  "width": 1.025,
+                  "length": 1.257,
+                  "width": 0.562,
                   "panel-name": "",
                   "cut": "H",
-                  "cut-coordinate": 0.95,
+                  "cut-coordinate": 0.472,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 4,
-                      "rotation": "HWT"
-                    },
+                    "type": null,
+                    "item": null,
                     "quantity": 1,
-                    "length": 0.6,
-                    "width": 0.95,
-                    "panel-name": "Left_Doors_SwoodDesign_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
+                    "length": 1.257,
+                    "width": 0.472,
+                    "panel-name": "",
+                    "cut": "V",
+                    "cut-coordinate": 1.1515,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": "item",
+                      "item": {
+                        "template-item-id": 3,
+                        "rotation": null
+                      },
+                      "quantity": 1,
+                      "length": 1.1515,
+                      "width": 0.472,
+                      "panel-name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 1,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": "waste",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 0.1005,
+                      "width": 0.472,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
                     "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
@@ -26812,17 +28045,92 @@ const reportDataRaw ={
                     "ForceExposeToEndUser": true
                   },
                   "right-stock": {
-                    "type": "waste",
+                    "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 0.6,
-                    "width": 0.07,
+                    "length": 1.257,
+                    "width": 0.085,
                     "panel-name": "",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
+                    "cut": "H",
+                    "cut-coordinate": 0.05,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": null,
+                      "item": null,
+                      "quantity": 1,
+                      "length": 1.257,
+                      "width": 0.05,
+                      "panel-name": "",
+                      "cut": "V",
+                      "cut-coordinate": 1.158,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 6,
+                          "rotation": null
+                        },
+                        "quantity": 1,
+                        "length": 1.158,
+                        "width": 0.05,
+                        "panel-name": "Front_Doors_SwoodDesign_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 1,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": "waste",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 0.094,
+                        "width": 0.05,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": "waste",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 1.257,
+                      "width": 0.03,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
                     "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
@@ -26855,67 +28163,67 @@ const reportDataRaw ={
               "type": null,
               "item": null,
               "quantity": 1,
-              "length": 2.375,
-              "width": 2,
+              "length": 2.44,
+              "width": 0.633,
               "panel-name": "",
               "cut": "H",
-              "cut-coordinate": 0.015,
+              "cut-coordinate": 0.6,
               "cut-half-thickness": 0.0025,
               "left-stock": {
-                "type": "padding",
-                "item": null,
-                "quantity": 1,
-                "length": 2.375,
-                "width": 0.015,
-                "panel-name": "",
-                "cut": null,
-                "cut-coordinate": 0,
-                "cut-half-thickness": 0,
-                "left-stock": null,
-                "right-stock": null,
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "right-stock": {
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 2.375,
-                "width": 1.98,
+                "length": 2.44,
+                "width": 0.6,
                 "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.1,
+                "cut": "V",
+                "cut-coordinate": 0.015,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
+                  "type": "padding",
+                  "item": null,
+                  "quantity": 1,
+                  "length": 0.015,
+                  "width": 0.6,
+                  "panel-name": "",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "right-stock": {
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 2.375,
-                  "width": 0.1,
+                  "length": 2.42,
+                  "width": 0.6,
                   "panel-name": "",
                   "cut": "V",
-                  "cut-coordinate": 1.158,
+                  "cut-coordinate": 0.908,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
                     "type": "item",
                     "item": {
-                      "template-item-id": 5,
+                      "template-item-id": 1,
                       "rotation": null
                     },
                     "quantity": 1,
-                    "length": 1.158,
-                    "width": 0.1,
-                    "panel-name": "Front Support_Doors_SwoodDesign_1",
+                    "length": 0.908,
+                    "width": 0.6,
+                    "panel-name": "Bottom_High Cabinet_SwoodDesign_1",
                     "cut": null,
                     "cut-coordinate": 0,
                     "cut-half-thickness": 0,
                     "left-stock": null,
                     "right-stock": null,
-                    "grain-direction": 0,
+                    "grain-direction": 1,
                     "Description": null,
                     "ProcessOn": null,
                     "ProcessOnTypedObject": null,
@@ -26926,27 +28234,63 @@ const reportDataRaw ={
                     "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 1.212,
-                    "width": 0.1,
+                    "length": 1.507,
+                    "width": 0.6,
                     "panel-name": "",
-                    "cut": "V",
-                    "cut-coordinate": 1.158,
+                    "cut": "H",
+                    "cut-coordinate": 0.472,
                     "cut-half-thickness": 0.0025,
                     "left-stock": {
-                      "type": "item",
-                      "item": {
-                        "template-item-id": 6,
-                        "rotation": null
-                      },
+                      "type": null,
+                      "item": null,
                       "quantity": 1,
-                      "length": 1.158,
-                      "width": 0.1,
-                      "panel-name": "Back Support_Doors_SwoodDesign_1",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
+                      "length": 1.507,
+                      "width": 0.472,
+                      "panel-name": "",
+                      "cut": "V",
+                      "cut-coordinate": 1.1515,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 2,
+                          "rotation": null
+                        },
+                        "quantity": 1,
+                        "length": 1.1515,
+                        "width": 0.472,
+                        "panel-name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 1,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": "waste",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 0.3505,
+                        "width": 0.472,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
                       "grain-direction": 0,
                       "Description": null,
                       "ProcessOn": null,
@@ -26955,17 +28299,92 @@ const reportDataRaw ={
                       "ForceExposeToEndUser": true
                     },
                     "right-stock": {
-                      "type": "waste",
+                      "type": null,
                       "item": null,
                       "quantity": 1,
-                      "length": 0.049,
-                      "width": 0.1,
+                      "length": 1.507,
+                      "width": 0.123,
                       "panel-name": "",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
+                      "cut": "H",
+                      "cut-coordinate": 0.1,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": null,
+                        "item": null,
+                        "quantity": 1,
+                        "length": 1.507,
+                        "width": 0.1,
+                        "panel-name": "",
+                        "cut": "V",
+                        "cut-coordinate": 1.2,
+                        "cut-half-thickness": 0.0025,
+                        "left-stock": {
+                          "type": "item",
+                          "item": {
+                            "template-item-id": 7,
+                            "rotation": null
+                          },
+                          "quantity": 1,
+                          "length": 1.2,
+                          "width": 0.1,
+                          "panel-name": "Kickboard_Doors_SwoodDesign_1",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 1,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "right-stock": {
+                          "type": "waste",
+                          "item": null,
+                          "quantity": 1,
+                          "length": 0.302,
+                          "width": 0.1,
+                          "panel-name": "",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": "waste",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 1.507,
+                        "width": 0.018,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
                       "grain-direction": 0,
                       "Description": null,
                       "ProcessOn": null,
@@ -26987,42 +28406,190 @@ const reportDataRaw ={
                   "UserDefined": false,
                   "ForceExposeToEndUser": true
                 },
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "right-stock": {
+                "type": "waste",
+                "item": null,
+                "quantity": 1,
+                "length": 2.44,
+                "width": 0.028,
+                "panel-name": "",
+                "cut": null,
+                "cut-coordinate": 0,
+                "cut-half-thickness": 0,
+                "left-stock": null,
+                "right-stock": null,
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "grain-direction": 0,
+              "Description": null,
+              "ProcessOn": null,
+              "ProcessOnTypedObject": null,
+              "UserDefined": false,
+              "ForceExposeToEndUser": true
+            },
+            "grain-direction": 0,
+            "Description": null,
+            "ProcessOn": null,
+            "ProcessOnTypedObject": null,
+            "UserDefined": false,
+            "ForceExposeToEndUser": true
+          },
+          "grain-direction": 1,
+          "Description": null,
+          "ProcessOn": null,
+          "ProcessOnTypedObject": null,
+          "UserDefined": false,
+          "ForceExposeToEndUser": true
+        },
+        {
+          "type": null,
+          "template-stock-id": 0,
+          "item": null,
+          "quantity": 1,
+          "length": 2.44,
+          "width": 1.22,
+          "panel-name": "",
+          "cut": "H",
+          "cut-coordinate": 0.015,
+          "cut-half-thickness": 0.0025,
+          "left-stock": {
+            "type": "padding",
+            "item": null,
+            "quantity": 1,
+            "length": 2.44,
+            "width": 0.015,
+            "panel-name": "",
+            "cut": null,
+            "cut-coordinate": 0,
+            "cut-half-thickness": 0,
+            "left-stock": null,
+            "right-stock": null,
+            "grain-direction": 0,
+            "Description": null,
+            "ProcessOn": null,
+            "ProcessOnTypedObject": null,
+            "UserDefined": false,
+            "ForceExposeToEndUser": true
+          },
+          "right-stock": {
+            "type": null,
+            "item": null,
+            "quantity": 1,
+            "length": 2.44,
+            "width": 1.2,
+            "panel-name": "",
+            "cut": "H",
+            "cut-coordinate": 0.585,
+            "cut-half-thickness": 0.0025,
+            "left-stock": {
+              "type": null,
+              "item": null,
+              "quantity": 1,
+              "length": 2.44,
+              "width": 0.585,
+              "panel-name": "",
+              "cut": "V",
+              "cut-coordinate": 0.015,
+              "cut-half-thickness": 0.0025,
+              "left-stock": {
+                "type": "padding",
+                "item": null,
+                "quantity": 1,
+                "length": 0.015,
+                "width": 0.585,
+                "panel-name": "",
+                "cut": null,
+                "cut-coordinate": 0,
+                "cut-half-thickness": 0,
+                "left-stock": null,
+                "right-stock": null,
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "right-stock": {
+                "type": null,
+                "item": null,
+                "quantity": 1,
+                "length": 2.42,
+                "width": 0.585,
+                "panel-name": "",
+                "cut": "V",
+                "cut-coordinate": 0.908,
+                "cut-half-thickness": 0.0025,
+                "left-stock": {
+                  "type": "item",
+                  "item": {
+                    "template-item-id": 4,
+                    "rotation": null
+                  },
+                  "quantity": 1,
+                  "length": 0.908,
+                  "width": 0.585,
+                  "panel-name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 1,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
                 "right-stock": {
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 2.375,
-                  "width": 1.875,
+                  "length": 1.507,
+                  "width": 0.585,
                   "panel-name": "",
                   "cut": "H",
-                  "cut-coordinate": 0.908,
+                  "cut-coordinate": 0.3805,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
                     "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 2.375,
-                    "width": 0.908,
+                    "length": 1.507,
+                    "width": 0.3805,
                     "panel-name": "",
                     "cut": "V",
-                    "cut-coordinate": 0.6,
+                    "cut-coordinate": 0.946,
                     "cut-half-thickness": 0.0025,
                     "left-stock": {
                       "type": "item",
                       "item": {
-                        "template-item-id": 2,
-                        "rotation": "HWT"
+                        "template-item-id": 5,
+                        "rotation": null
                       },
                       "quantity": 1,
-                      "length": 0.6,
-                      "width": 0.908,
-                      "panel-name": "Front Support_High Cabinet_SwoodDesign_1",
+                      "length": 0.946,
+                      "width": 0.3805,
+                      "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
                       "cut": null,
                       "cut-coordinate": 0,
                       "cut-half-thickness": 0,
                       "left-stock": null,
                       "right-stock": null,
-                      "grain-direction": 0,
+                      "grain-direction": 1,
                       "Description": null,
                       "ProcessOn": null,
                       "ProcessOnTypedObject": null,
@@ -27033,8 +28600,8 @@ const reportDataRaw ={
                       "type": "waste",
                       "item": null,
                       "quantity": 1,
-                      "length": 1.77,
-                      "width": 0.908,
+                      "length": 0.556,
+                      "width": 0.3805,
                       "panel-name": "",
                       "cut": null,
                       "cut-coordinate": 0,
@@ -27056,17 +28623,92 @@ const reportDataRaw ={
                     "ForceExposeToEndUser": true
                   },
                   "right-stock": {
-                    "type": "waste",
+                    "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 2.375,
-                    "width": 0.962,
+                    "length": 1.507,
+                    "width": 0.1995,
                     "panel-name": "",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
+                    "cut": "H",
+                    "cut-coordinate": 0.1,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": null,
+                      "item": null,
+                      "quantity": 1,
+                      "length": 1.507,
+                      "width": 0.1,
+                      "panel-name": "",
+                      "cut": "V",
+                      "cut-coordinate": 0.95,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 0,
+                          "rotation": null
+                        },
+                        "quantity": 1,
+                        "length": 0.95,
+                        "width": 0.1,
+                        "panel-name": "Kickboard_High Cabinet_SwoodDesign_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 1,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": "waste",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 0.552,
+                        "width": 0.1,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": "waste",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 1.507,
+                      "width": 0.0945,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
                     "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
@@ -27095,6 +28737,175 @@ const reportDataRaw ={
               "UserDefined": false,
               "ForceExposeToEndUser": true
             },
+            "right-stock": {
+              "type": null,
+              "item": null,
+              "quantity": 1,
+              "length": 2.44,
+              "width": 0.61,
+              "panel-name": "",
+              "cut": "H",
+              "cut-coordinate": 0.3805,
+              "cut-half-thickness": 0.0025,
+              "left-stock": {
+                "type": null,
+                "item": null,
+                "quantity": 1,
+                "length": 2.44,
+                "width": 0.3805,
+                "panel-name": "",
+                "cut": "V",
+                "cut-coordinate": 0.015,
+                "cut-half-thickness": 0.0025,
+                "left-stock": {
+                  "type": "padding",
+                  "item": null,
+                  "quantity": 1,
+                  "length": 0.015,
+                  "width": 0.3805,
+                  "panel-name": "",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "right-stock": {
+                  "type": null,
+                  "item": null,
+                  "quantity": 1,
+                  "length": 2.42,
+                  "width": 0.3805,
+                  "panel-name": "",
+                  "cut": "V",
+                  "cut-coordinate": 0.946,
+                  "cut-half-thickness": 0.0025,
+                  "left-stock": {
+                    "type": "item",
+                    "item": {
+                      "template-item-id": 5,
+                      "rotation": null
+                    },
+                    "quantity": 1,
+                    "length": 0.946,
+                    "width": 0.3805,
+                    "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
+                    "grain-direction": 1,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": null,
+                    "item": null,
+                    "quantity": 1,
+                    "length": 1.469,
+                    "width": 0.3805,
+                    "panel-name": "",
+                    "cut": "V",
+                    "cut-coordinate": 0.946,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": "item",
+                      "item": {
+                        "template-item-id": 5,
+                        "rotation": null
+                      },
+                      "quantity": 1,
+                      "length": 0.946,
+                      "width": 0.3805,
+                      "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 1,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": "waste",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 0.518,
+                      "width": 0.3805,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "right-stock": {
+                "type": "waste",
+                "item": null,
+                "quantity": 1,
+                "length": 2.44,
+                "width": 0.2245,
+                "panel-name": "",
+                "cut": null,
+                "cut-coordinate": 0,
+                "cut-half-thickness": 0,
+                "left-stock": null,
+                "right-stock": null,
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "grain-direction": 0,
+              "Description": null,
+              "ProcessOn": null,
+              "ProcessOnTypedObject": null,
+              "UserDefined": false,
+              "ForceExposeToEndUser": true
+            },
             "grain-direction": 0,
             "Description": null,
             "ProcessOn": null,
@@ -27102,7 +28913,7 @@ const reportDataRaw ={
             "UserDefined": false,
             "ForceExposeToEndUser": true
           },
-          "grain-direction": 0,
+          "grain-direction": 1,
           "Description": null,
           "ProcessOn": null,
           "ProcessOnTypedObject": null,
@@ -27114,18 +28925,18 @@ const reportDataRaw ={
           "template-stock-id": 0,
           "item": null,
           "quantity": 1,
-          "length": 3,
-          "width": 2,
+          "length": 2.44,
+          "width": 1.22,
           "panel-name": "",
-          "cut": "V",
+          "cut": "H",
           "cut-coordinate": 0.015,
           "cut-half-thickness": 0.0025,
           "left-stock": {
             "type": "padding",
             "item": null,
             "quantity": 1,
-            "length": 0.015,
-            "width": 2,
+            "length": 2.44,
+            "width": 0.015,
             "panel-name": "",
             "cut": null,
             "cut-coordinate": 0,
@@ -27143,28 +28954,28 @@ const reportDataRaw ={
             "type": null,
             "item": null,
             "quantity": 1,
-            "length": 2.98,
-            "width": 2,
+            "length": 2.44,
+            "width": 1.2,
             "panel-name": "",
-            "cut": "V",
-            "cut-coordinate": 2.4,
+            "cut": "H",
+            "cut-coordinate": 0.593,
             "cut-half-thickness": 0.0025,
             "left-stock": {
               "type": null,
               "item": null,
               "quantity": 1,
-              "length": 2.4,
-              "width": 2,
+              "length": 2.44,
+              "width": 0.593,
               "panel-name": "",
-              "cut": "H",
+              "cut": "V",
               "cut-coordinate": 0.015,
               "cut-half-thickness": 0.0025,
               "left-stock": {
                 "type": "padding",
                 "item": null,
                 "quantity": 1,
-                "length": 2.4,
-                "width": 0.015,
+                "length": 0.015,
+                "width": 0.593,
                 "panel-name": "",
                 "cut": null,
                 "cut-coordinate": 0,
@@ -27182,28 +28993,28 @@ const reportDataRaw ={
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 2.4,
-                "width": 1.98,
+                "length": 2.42,
+                "width": 0.593,
                 "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.6,
+                "cut": "V",
+                "cut-coordinate": 0.819,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
                   "type": "item",
                   "item": {
-                    "template-item-id": 0,
+                    "template-item-id": 10,
                     "rotation": null
                   },
                   "quantity": 1,
-                  "length": 2.4,
-                  "width": 0.6,
-                  "panel-name": "Left_High Cabinet_SwoodDesign_1",
+                  "length": 0.819,
+                  "width": 0.593,
+                  "panel-name": "Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1",
                   "cut": null,
                   "cut-coordinate": 0,
                   "cut-half-thickness": 0,
                   "left-stock": null,
                   "right-stock": null,
-                  "grain-direction": 0,
+                  "grain-direction": 1,
                   "Description": null,
                   "ProcessOn": null,
                   "ProcessOnTypedObject": null,
@@ -27214,28 +29025,28 @@ const reportDataRaw ={
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 2.4,
-                  "width": 1.375,
+                  "length": 1.596,
+                  "width": 0.593,
                   "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.6,
+                  "cut": "V",
+                  "cut-coordinate": 0.819,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
                     "type": "item",
                     "item": {
-                      "template-item-id": 1,
+                      "template-item-id": 9,
                       "rotation": null
                     },
                     "quantity": 1,
-                    "length": 2.4,
-                    "width": 0.6,
-                    "panel-name": "Right_High Cabinet_SwoodDesign_1",
+                    "length": 0.819,
+                    "width": 0.593,
+                    "panel-name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
                     "cut": null,
                     "cut-coordinate": 0,
                     "cut-half-thickness": 0,
                     "left-stock": null,
                     "right-stock": null,
-                    "grain-direction": 0,
+                    "grain-direction": 1,
                     "Description": null,
                     "ProcessOn": null,
                     "ProcessOnTypedObject": null,
@@ -27246,8 +29057,8 @@ const reportDataRaw ={
                     "type": "waste",
                     "item": null,
                     "quantity": 1,
-                    "length": 2.4,
-                    "width": 0.77,
+                    "length": 0.772,
+                    "width": 0.593,
                     "panel-name": "",
                     "cut": null,
                     "cut-coordinate": 0,
@@ -27286,8 +29097,8 @@ const reportDataRaw ={
               "type": "waste",
               "item": null,
               "quantity": 1,
-              "length": 0.575,
-              "width": 2,
+              "length": 2.44,
+              "width": 0.602,
               "panel-name": "",
               "cut": null,
               "cut-coordinate": 0,
@@ -27308,7 +29119,7 @@ const reportDataRaw ={
             "UserDefined": false,
             "ForceExposeToEndUser": true
           },
-          "grain-direction": 0,
+          "grain-direction": 1,
           "Description": null,
           "ProcessOn": null,
           "ProcessOnTypedObject": null,
@@ -27316,9 +29127,9 @@ const reportDataRaw ={
           "ForceExposeToEndUser": true
         }
       ],
-      "material": "MDF 19mm",
-      "name": "MDF Board 19mm",
-      "db-board-id": 48,
+      "material": "Beech 19mm",
+      "name": "Beech 19mm",
+      "db-board-id": 1132,
       "thickness": 0.019,
       "Description": null,
       "ProcessOn": null,
@@ -27335,7 +29146,7 @@ const reportDataRaw ={
           "item": null,
           "quantity": 1,
           "length": 3,
-          "width": 1.5,
+          "width": 2,
           "panel-name": "",
           "cut": "H",
           "cut-coordinate": 0.015,
@@ -27364,17 +29175,17 @@ const reportDataRaw ={
             "item": null,
             "quantity": 1,
             "length": 3,
-            "width": 1.48,
+            "width": 1.98,
             "panel-name": "",
             "cut": "H",
-            "cut-coordinate": 0.3805,
+            "cut-coordinate": 0.6,
             "cut-half-thickness": 0.0025,
             "left-stock": {
               "type": null,
               "item": null,
               "quantity": 1,
               "length": 3,
-              "width": 0.3805,
+              "width": 0.6,
               "panel-name": "",
               "cut": "V",
               "cut-coordinate": 0.015,
@@ -27384,7 +29195,7 @@ const reportDataRaw ={
                 "item": null,
                 "quantity": 1,
                 "length": 0.015,
-                "width": 0.3805,
+                "width": 0.6,
                 "panel-name": "",
                 "cut": null,
                 "cut-coordinate": 0,
@@ -27403,10 +29214,10 @@ const reportDataRaw ={
                 "item": null,
                 "quantity": 1,
                 "length": 2.98,
-                "width": 0.3805,
+                "width": 0.6,
                 "panel-name": "",
                 "cut": "V",
-                "cut-coordinate": 0.946,
+                "cut-coordinate": 2.4,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
                   "type": "item",
@@ -27415,917 +29226,14 @@ const reportDataRaw ={
                     "rotation": null
                   },
                   "quantity": 1,
-                  "length": 0.946,
-                  "width": 0.3805,
-                  "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                  "cut": null,
-                  "cut-coordinate": 0,
-                  "cut-half-thickness": 0,
-                  "left-stock": null,
-                  "right-stock": null,
-                  "grain-direction": 1,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "right-stock": {
-                  "type": null,
-                  "item": null,
-                  "quantity": 1,
-                  "length": 2.029,
-                  "width": 0.3805,
-                  "panel-name": "",
-                  "cut": "V",
-                  "cut-coordinate": 0.946,
-                  "cut-half-thickness": 0.0025,
-                  "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 12,
-                      "rotation": null
-                    },
-                    "quantity": 1,
-                    "length": 0.946,
-                    "width": 0.3805,
-                    "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 1,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
-                    "type": null,
-                    "item": null,
-                    "quantity": 1,
-                    "length": 1.078,
-                    "width": 0.3805,
-                    "panel-name": "",
-                    "cut": "V",
-                    "cut-coordinate": 0.946,
-                    "cut-half-thickness": 0.0025,
-                    "left-stock": {
-                      "type": "item",
-                      "item": {
-                        "template-item-id": 12,
-                        "rotation": null
-                      },
-                      "quantity": 1,
-                      "length": 0.946,
-                      "width": 0.3805,
-                      "panel-name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 1,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "right-stock": {
-                      "type": "waste",
-                      "item": null,
-                      "quantity": 1,
-                      "length": 0.127,
-                      "width": 0.3805,
-                      "panel-name": "",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "grain-direction": 0,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "grain-direction": 0,
-              "Description": null,
-              "ProcessOn": null,
-              "ProcessOnTypedObject": null,
-              "UserDefined": false,
-              "ForceExposeToEndUser": true
-            },
-            "right-stock": {
-              "type": null,
-              "item": null,
-              "quantity": 1,
-              "length": 3,
-              "width": 1.0945,
-              "panel-name": "",
-              "cut": "V",
-              "cut-coordinate": 0.015,
-              "cut-half-thickness": 0.0025,
-              "left-stock": {
-                "type": "padding",
-                "item": null,
-                "quantity": 1,
-                "length": 0.015,
-                "width": 1.0945,
-                "panel-name": "",
-                "cut": null,
-                "cut-coordinate": 0,
-                "cut-half-thickness": 0,
-                "left-stock": null,
-                "right-stock": null,
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "right-stock": {
-                "type": null,
-                "item": null,
-                "quantity": 1,
-                "length": 2.98,
-                "width": 1.0945,
-                "panel-name": "",
-                "cut": "V",
-                "cut-coordinate": 1.1515,
-                "cut-half-thickness": 0.0025,
-                "left-stock": {
-                  "type": null,
-                  "item": null,
-                  "quantity": 1,
-                  "length": 1.1515,
-                  "width": 1.0945,
-                  "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.472,
-                  "cut-half-thickness": 0.0025,
-                  "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 9,
-                      "rotation": null
-                    },
-                    "quantity": 1,
-                    "length": 1.1515,
-                    "width": 0.472,
-                    "panel-name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 1,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
-                    "type": null,
-                    "item": null,
-                    "quantity": 1,
-                    "length": 1.1515,
-                    "width": 0.6175,
-                    "panel-name": "",
-                    "cut": "H",
-                    "cut-coordinate": 0.472,
-                    "cut-half-thickness": 0.0025,
-                    "left-stock": {
-                      "type": "item",
-                      "item": {
-                        "template-item-id": 10,
-                        "rotation": null
-                      },
-                      "quantity": 1,
-                      "length": 1.1515,
-                      "width": 0.472,
-                      "panel-name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 1,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "right-stock": {
-                      "type": null,
-                      "item": null,
-                      "quantity": 1,
-                      "length": 1.1515,
-                      "width": 0.1405,
-                      "panel-name": "",
-                      "cut": "H",
-                      "cut-coordinate": 0.1,
-                      "cut-half-thickness": 0.0025,
-                      "left-stock": {
-                        "type": null,
-                        "item": null,
-                        "quantity": 1,
-                        "length": 1.1515,
-                        "width": 0.1,
-                        "panel-name": "",
-                        "cut": "V",
-                        "cut-coordinate": 0.95,
-                        "cut-half-thickness": 0.0025,
-                        "left-stock": {
-                          "type": "item",
-                          "item": {
-                            "template-item-id": 7,
-                            "rotation": null
-                          },
-                          "quantity": 1,
-                          "length": 0.95,
-                          "width": 0.1,
-                          "panel-name": "Kickboard_High Cabinet_SwoodDesign_1",
-                          "cut": null,
-                          "cut-coordinate": 0,
-                          "cut-half-thickness": 0,
-                          "left-stock": null,
-                          "right-stock": null,
-                          "grain-direction": 1,
-                          "Description": null,
-                          "ProcessOn": null,
-                          "ProcessOnTypedObject": null,
-                          "UserDefined": false,
-                          "ForceExposeToEndUser": true
-                        },
-                        "right-stock": {
-                          "type": "waste",
-                          "item": null,
-                          "quantity": 1,
-                          "length": 0.1965,
-                          "width": 0.1,
-                          "panel-name": "",
-                          "cut": null,
-                          "cut-coordinate": 0,
-                          "cut-half-thickness": 0,
-                          "left-stock": null,
-                          "right-stock": null,
-                          "grain-direction": 0,
-                          "Description": null,
-                          "ProcessOn": null,
-                          "ProcessOnTypedObject": null,
-                          "UserDefined": false,
-                          "ForceExposeToEndUser": true
-                        },
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "right-stock": {
-                        "type": "waste",
-                        "item": null,
-                        "quantity": 1,
-                        "length": 1.1515,
-                        "width": 0.0355,
-                        "panel-name": "",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "grain-direction": 0,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "right-stock": {
-                  "type": null,
-                  "item": null,
-                  "quantity": 1,
-                  "length": 1.8235,
-                  "width": 1.0945,
-                  "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.593,
-                  "cut-half-thickness": 0.0025,
-                  "left-stock": {
-                    "type": null,
-                    "item": null,
-                    "quantity": 1,
-                    "length": 1.8235,
-                    "width": 0.593,
-                    "panel-name": "",
-                    "cut": "V",
-                    "cut-coordinate": 0.819,
-                    "cut-half-thickness": 0.0025,
-                    "left-stock": {
-                      "type": "item",
-                      "item": {
-                        "template-item-id": 15,
-                        "rotation": null
-                      },
-                      "quantity": 1,
-                      "length": 0.819,
-                      "width": 0.593,
-                      "panel-name": "Front_Right Door_Door Overlay_Doors_SwoodDesign_1_1",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 1,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "right-stock": {
-                      "type": null,
-                      "item": null,
-                      "quantity": 1,
-                      "length": 0.9995,
-                      "width": 0.593,
-                      "panel-name": "",
-                      "cut": "V",
-                      "cut-coordinate": 0.819,
-                      "cut-half-thickness": 0.0025,
-                      "left-stock": {
-                        "type": "item",
-                        "item": {
-                          "template-item-id": 16,
-                          "rotation": null
-                        },
-                        "quantity": 1,
-                        "length": 0.819,
-                        "width": 0.593,
-                        "panel-name": "Front_Left Door_Door Overlay_Doors_SwoodDesign_1_1",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 1,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "right-stock": {
-                        "type": "waste",
-                        "item": null,
-                        "quantity": 1,
-                        "length": 0.1755,
-                        "width": 0.593,
-                        "panel-name": "",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
-                    "type": null,
-                    "item": null,
-                    "quantity": 1,
-                    "length": 1.8235,
-                    "width": 0.4965,
-                    "panel-name": "",
-                    "cut": "H",
-                    "cut-coordinate": 0.1,
-                    "cut-half-thickness": 0.0025,
-                    "left-stock": {
-                      "type": null,
-                      "item": null,
-                      "quantity": 1,
-                      "length": 1.8235,
-                      "width": 0.1,
-                      "panel-name": "",
-                      "cut": "V",
-                      "cut-coordinate": 1.2,
-                      "cut-half-thickness": 0.0025,
-                      "left-stock": {
-                        "type": "item",
-                        "item": {
-                          "template-item-id": 17,
-                          "rotation": null
-                        },
-                        "quantity": 1,
-                        "length": 1.2,
-                        "width": 0.1,
-                        "panel-name": "Kickboard_Doors_SwoodDesign_1",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 1,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "right-stock": {
-                        "type": "waste",
-                        "item": null,
-                        "quantity": 1,
-                        "length": 0.6185,
-                        "width": 0.1,
-                        "panel-name": "",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "right-stock": {
-                      "type": null,
-                      "item": null,
-                      "quantity": 1,
-                      "length": 1.8235,
-                      "width": 0.3915,
-                      "panel-name": "",
-                      "cut": "H",
-                      "cut-coordinate": 0.05,
-                      "cut-half-thickness": 0.0025,
-                      "left-stock": {
-                        "type": null,
-                        "item": null,
-                        "quantity": 1,
-                        "length": 1.8235,
-                        "width": 0.05,
-                        "panel-name": "",
-                        "cut": "V",
-                        "cut-coordinate": 1.158,
-                        "cut-half-thickness": 0.0025,
-                        "left-stock": {
-                          "type": "item",
-                          "item": {
-                            "template-item-id": 14,
-                            "rotation": null
-                          },
-                          "quantity": 1,
-                          "length": 1.158,
-                          "width": 0.05,
-                          "panel-name": "Front_Doors_SwoodDesign_1",
-                          "cut": null,
-                          "cut-coordinate": 0,
-                          "cut-half-thickness": 0,
-                          "left-stock": null,
-                          "right-stock": null,
-                          "grain-direction": 1,
-                          "Description": null,
-                          "ProcessOn": null,
-                          "ProcessOnTypedObject": null,
-                          "UserDefined": false,
-                          "ForceExposeToEndUser": true
-                        },
-                        "right-stock": {
-                          "type": "waste",
-                          "item": null,
-                          "quantity": 1,
-                          "length": 0.6605,
-                          "width": 0.05,
-                          "panel-name": "",
-                          "cut": null,
-                          "cut-coordinate": 0,
-                          "cut-half-thickness": 0,
-                          "left-stock": null,
-                          "right-stock": null,
-                          "grain-direction": 0,
-                          "Description": null,
-                          "ProcessOn": null,
-                          "ProcessOnTypedObject": null,
-                          "UserDefined": false,
-                          "ForceExposeToEndUser": true
-                        },
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "right-stock": {
-                        "type": "waste",
-                        "item": null,
-                        "quantity": 1,
-                        "length": 1.8235,
-                        "width": 0.3365,
-                        "panel-name": "",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "grain-direction": 0,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "grain-direction": 0,
-              "Description": null,
-              "ProcessOn": null,
-              "ProcessOnTypedObject": null,
-              "UserDefined": false,
-              "ForceExposeToEndUser": true
-            },
-            "grain-direction": 0,
-            "Description": null,
-            "ProcessOn": null,
-            "ProcessOnTypedObject": null,
-            "UserDefined": false,
-            "ForceExposeToEndUser": true
-          },
-          "grain-direction": 1,
-          "Description": null,
-          "ProcessOn": null,
-          "ProcessOnTypedObject": null,
-          "UserDefined": false,
-          "ForceExposeToEndUser": true
-        },
-        {
-          "type": null,
-          "template-stock-id": 1,
-          "item": null,
-          "quantity": 1,
-          "length": 3,
-          "width": 1.5,
-          "panel-name": "",
-          "cut": "V",
-          "cut-coordinate": 0.015,
-          "cut-half-thickness": 0.0025,
-          "left-stock": {
-            "type": "padding",
-            "item": null,
-            "quantity": 1,
-            "length": 0.015,
-            "width": 1.5,
-            "panel-name": "",
-            "cut": null,
-            "cut-coordinate": 0,
-            "cut-half-thickness": 0,
-            "left-stock": null,
-            "right-stock": null,
-            "grain-direction": 0,
-            "Description": null,
-            "ProcessOn": null,
-            "ProcessOnTypedObject": null,
-            "UserDefined": false,
-            "ForceExposeToEndUser": true
-          },
-          "right-stock": {
-            "type": null,
-            "item": null,
-            "quantity": 1,
-            "length": 2.98,
-            "width": 1.5,
-            "panel-name": "",
-            "cut": "V",
-            "cut-coordinate": 0.908,
-            "cut-half-thickness": 0.0025,
-            "left-stock": {
-              "type": null,
-              "item": null,
-              "quantity": 1,
-              "length": 0.908,
-              "width": 1.5,
-              "panel-name": "",
-              "cut": "H",
-              "cut-coordinate": 0.015,
-              "cut-half-thickness": 0.0025,
-              "left-stock": {
-                "type": "padding",
-                "item": null,
-                "quantity": 1,
-                "length": 0.908,
-                "width": 0.015,
-                "panel-name": "",
-                "cut": null,
-                "cut-coordinate": 0,
-                "cut-half-thickness": 0,
-                "left-stock": null,
-                "right-stock": null,
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "right-stock": {
-                "type": null,
-                "item": null,
-                "quantity": 1,
-                "length": 0.908,
-                "width": 1.48,
-                "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.6,
-                "cut-half-thickness": 0.0025,
-                "left-stock": {
-                  "type": "item",
-                  "item": {
-                    "template-item-id": 8,
-                    "rotation": null
-                  },
-                  "quantity": 1,
-                  "length": 0.908,
+                  "length": 2.4,
                   "width": 0.6,
-                  "panel-name": "Bottom_High Cabinet_SwoodDesign_1",
+                  "panel-name": "Right_High Cabinet_SwoodDesign_1",
                   "cut": null,
                   "cut-coordinate": 0,
                   "cut-half-thickness": 0,
                   "left-stock": null,
                   "right-stock": null,
-                  "grain-direction": 1,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "right-stock": {
-                  "type": null,
-                  "item": null,
-                  "quantity": 1,
-                  "length": 0.908,
-                  "width": 0.875,
-                  "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.585,
-                  "cut-half-thickness": 0.0025,
-                  "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 11,
-                      "rotation": null
-                    },
-                    "quantity": 1,
-                    "length": 0.908,
-                    "width": 0.585,
-                    "panel-name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 1,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
-                    "type": "waste",
-                    "item": null,
-                    "quantity": 1,
-                    "length": 0.908,
-                    "width": 0.285,
-                    "panel-name": "",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "grain-direction": 0,
-                  "Description": null,
-                  "ProcessOn": null,
-                  "ProcessOnTypedObject": null,
-                  "UserDefined": false,
-                  "ForceExposeToEndUser": true
-                },
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "grain-direction": 0,
-              "Description": null,
-              "ProcessOn": null,
-              "ProcessOnTypedObject": null,
-              "UserDefined": false,
-              "ForceExposeToEndUser": true
-            },
-            "right-stock": {
-              "type": null,
-              "item": null,
-              "quantity": 1,
-              "length": 2.067,
-              "width": 1.5,
-              "panel-name": "",
-              "cut": "H",
-              "cut-coordinate": 0.015,
-              "cut-half-thickness": 0.0025,
-              "left-stock": {
-                "type": "padding",
-                "item": null,
-                "quantity": 1,
-                "length": 2.067,
-                "width": 0.015,
-                "panel-name": "",
-                "cut": null,
-                "cut-coordinate": 0,
-                "cut-half-thickness": 0,
-                "left-stock": null,
-                "right-stock": null,
-                "grain-direction": 0,
-                "Description": null,
-                "ProcessOn": null,
-                "ProcessOnTypedObject": null,
-                "UserDefined": false,
-                "ForceExposeToEndUser": true
-              },
-              "right-stock": {
-                "type": null,
-                "item": null,
-                "quantity": 1,
-                "length": 2.067,
-                "width": 1.48,
-                "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.562,
-                "cut-half-thickness": 0.0025,
-                "left-stock": {
-                  "type": null,
-                  "item": null,
-                  "quantity": 1,
-                  "length": 2.067,
-                  "width": 0.562,
-                  "panel-name": "",
-                  "cut": "V",
-                  "cut-coordinate": 1.158,
-                  "cut-half-thickness": 0.0025,
-                  "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 13,
-                      "rotation": null
-                    },
-                    "quantity": 1,
-                    "length": 1.158,
-                    "width": 0.562,
-                    "panel-name": "Bottom_Doors_SwoodDesign_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 1,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
-                    "type": "waste",
-                    "item": null,
-                    "quantity": 1,
-                    "length": 0.904,
-                    "width": 0.562,
-                    "panel-name": "",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
                   "grain-direction": 0,
                   "Description": null,
                   "ProcessOn": null,
@@ -28337,14 +29245,483 @@ const reportDataRaw ={
                   "type": "waste",
                   "item": null,
                   "quantity": 1,
-                  "length": 2.067,
-                  "width": 0.913,
+                  "length": 0.575,
+                  "width": 0.6,
                   "panel-name": "",
                   "cut": null,
                   "cut-coordinate": 0,
                   "cut-half-thickness": 0,
                   "left-stock": null,
                   "right-stock": null,
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "grain-direction": 0,
+              "Description": null,
+              "ProcessOn": null,
+              "ProcessOnTypedObject": null,
+              "UserDefined": false,
+              "ForceExposeToEndUser": true
+            },
+            "right-stock": {
+              "type": null,
+              "item": null,
+              "quantity": 1,
+              "length": 3,
+              "width": 1.375,
+              "panel-name": "",
+              "cut": "H",
+              "cut-coordinate": 0.6,
+              "cut-half-thickness": 0.0025,
+              "left-stock": {
+                "type": null,
+                "item": null,
+                "quantity": 1,
+                "length": 3,
+                "width": 0.6,
+                "panel-name": "",
+                "cut": "V",
+                "cut-coordinate": 0.015,
+                "cut-half-thickness": 0.0025,
+                "left-stock": {
+                  "type": "padding",
+                  "item": null,
+                  "quantity": 1,
+                  "length": 0.015,
+                  "width": 0.6,
+                  "panel-name": "",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "right-stock": {
+                  "type": null,
+                  "item": null,
+                  "quantity": 1,
+                  "length": 2.98,
+                  "width": 0.6,
+                  "panel-name": "",
+                  "cut": "V",
+                  "cut-coordinate": 2.4,
+                  "cut-half-thickness": 0.0025,
+                  "left-stock": {
+                    "type": "item",
+                    "item": {
+                      "template-item-id": 11,
+                      "rotation": null
+                    },
+                    "quantity": 1,
+                    "length": 2.4,
+                    "width": 0.6,
+                    "panel-name": "Left_High Cabinet_SwoodDesign_1",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": "waste",
+                    "item": null,
+                    "quantity": 1,
+                    "length": 0.575,
+                    "width": 0.6,
+                    "panel-name": "",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "right-stock": {
+                "type": null,
+                "item": null,
+                "quantity": 1,
+                "length": 3,
+                "width": 0.77,
+                "panel-name": "",
+                "cut": "H",
+                "cut-coordinate": 0.6,
+                "cut-half-thickness": 0.0025,
+                "left-stock": {
+                  "type": null,
+                  "item": null,
+                  "quantity": 1,
+                  "length": 3,
+                  "width": 0.6,
+                  "panel-name": "",
+                  "cut": "V",
+                  "cut-coordinate": 0.015,
+                  "cut-half-thickness": 0.0025,
+                  "left-stock": {
+                    "type": "padding",
+                    "item": null,
+                    "quantity": 1,
+                    "length": 0.015,
+                    "width": 0.6,
+                    "panel-name": "",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": null,
+                    "item": null,
+                    "quantity": 1,
+                    "length": 2.98,
+                    "width": 0.6,
+                    "panel-name": "",
+                    "cut": "V",
+                    "cut-coordinate": 0.95,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": "item",
+                      "item": {
+                        "template-item-id": 16,
+                        "rotation": null
+                      },
+                      "quantity": 1,
+                      "length": 0.95,
+                      "width": 0.6,
+                      "panel-name": "Right_Doors_SwoodDesign_1",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": null,
+                      "item": null,
+                      "quantity": 1,
+                      "length": 2.025,
+                      "width": 0.6,
+                      "panel-name": "",
+                      "cut": "V",
+                      "cut-coordinate": 0.95,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 14,
+                          "rotation": null
+                        },
+                        "quantity": 1,
+                        "length": 0.95,
+                        "width": 0.6,
+                        "panel-name": "Left_Doors_SwoodDesign_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": null,
+                        "item": null,
+                        "quantity": 1,
+                        "length": 1.07,
+                        "width": 0.6,
+                        "panel-name": "",
+                        "cut": "V",
+                        "cut-coordinate": 0.908,
+                        "cut-half-thickness": 0.0025,
+                        "left-stock": {
+                          "type": "item",
+                          "item": {
+                            "template-item-id": 13,
+                            "rotation": null
+                          },
+                          "quantity": 1,
+                          "length": 0.908,
+                          "width": 0.6,
+                          "panel-name": "Front Support_High Cabinet_SwoodDesign_1",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "right-stock": {
+                          "type": "waste",
+                          "item": null,
+                          "quantity": 1,
+                          "length": 0.157,
+                          "width": 0.6,
+                          "panel-name": "",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "right-stock": {
+                  "type": null,
+                  "item": null,
+                  "quantity": 1,
+                  "length": 3,
+                  "width": 0.165,
+                  "panel-name": "",
+                  "cut": "H",
+                  "cut-coordinate": 0.1,
+                  "cut-half-thickness": 0.0025,
+                  "left-stock": {
+                    "type": null,
+                    "item": null,
+                    "quantity": 1,
+                    "length": 3,
+                    "width": 0.1,
+                    "panel-name": "",
+                    "cut": "V",
+                    "cut-coordinate": 0.015,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": "padding",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 0.015,
+                      "width": 0.1,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
+                      "type": null,
+                      "item": null,
+                      "quantity": 1,
+                      "length": 2.98,
+                      "width": 0.1,
+                      "panel-name": "",
+                      "cut": "V",
+                      "cut-coordinate": 1.158,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 17,
+                          "rotation": null
+                        },
+                        "quantity": 1,
+                        "length": 1.158,
+                        "width": 0.1,
+                        "panel-name": "Back Support_Doors_SwoodDesign_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": null,
+                        "item": null,
+                        "quantity": 1,
+                        "length": 1.817,
+                        "width": 0.1,
+                        "panel-name": "",
+                        "cut": "V",
+                        "cut-coordinate": 1.158,
+                        "cut-half-thickness": 0.0025,
+                        "left-stock": {
+                          "type": "item",
+                          "item": {
+                            "template-item-id": 15,
+                            "rotation": null
+                          },
+                          "quantity": 1,
+                          "length": 1.158,
+                          "width": 0.1,
+                          "panel-name": "Front Support_Doors_SwoodDesign_1",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "right-stock": {
+                          "type": "waste",
+                          "item": null,
+                          "quantity": 1,
+                          "length": 0.654,
+                          "width": 0.1,
+                          "panel-name": "",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": "waste",
+                    "item": null,
+                    "quantity": 1,
+                    "length": 3,
+                    "width": 0.06,
+                    "panel-name": "",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
                   "grain-direction": 0,
                   "Description": null,
                   "ProcessOn": null,
@@ -28373,7 +29750,7 @@ const reportDataRaw ={
             "UserDefined": false,
             "ForceExposeToEndUser": true
           },
-          "grain-direction": 1,
+          "grain-direction": 0,
           "Description": null,
           "ProcessOn": null,
           "ProcessOnTypedObject": null,
@@ -28381,9 +29758,9 @@ const reportDataRaw ={
           "ForceExposeToEndUser": true
         }
       ],
-      "material": "Beech 19mm",
-      "name": "Beech Board 19mm",
-      "db-board-id": 5,
+      "material": "MDF 19mm",
+      "name": "MDF Board 19mm",
+      "db-board-id": 48,
       "thickness": 0.019,
       "Description": null,
       "ProcessOn": null,
@@ -28750,15 +30127,15 @@ const reportDataRaw ={
           "length": 2.44,
           "width": 1.22,
           "panel-name": "",
-          "cut": "V",
+          "cut": "H",
           "cut-coordinate": 0.015,
           "cut-half-thickness": 0.0025,
           "left-stock": {
             "type": "padding",
             "item": null,
             "quantity": 1,
-            "length": 0.015,
-            "width": 1.22,
+            "length": 2.44,
+            "width": 0.015,
             "panel-name": "",
             "cut": null,
             "cut-coordinate": 0,
@@ -28776,28 +30153,28 @@ const reportDataRaw ={
             "type": null,
             "item": null,
             "quantity": 1,
-            "length": 2.42,
-            "width": 1.22,
+            "length": 2.44,
+            "width": 1.2,
             "panel-name": "",
-            "cut": "V",
-            "cut-coordinate": 0.3255,
+            "cut": "H",
+            "cut-coordinate": 0.904,
             "cut-half-thickness": 0.0025,
             "left-stock": {
               "type": null,
               "item": null,
               "quantity": 1,
-              "length": 0.3255,
-              "width": 1.22,
+              "length": 2.44,
+              "width": 0.904,
               "panel-name": "",
-              "cut": "H",
+              "cut": "V",
               "cut-coordinate": 0.015,
               "cut-half-thickness": 0.0025,
               "left-stock": {
                 "type": "padding",
                 "item": null,
                 "quantity": 1,
-                "length": 0.3255,
-                "width": 0.015,
+                "length": 0.015,
+                "width": 0.904,
                 "panel-name": "",
                 "cut": null,
                 "cut-coordinate": 0,
@@ -28815,28 +30192,28 @@ const reportDataRaw ={
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 0.3255,
-                "width": 1.2,
+                "length": 2.42,
+                "width": 0.904,
                 "panel-name": "",
-                "cut": "H",
-                "cut-coordinate": 0.565,
+                "cut": "V",
+                "cut-coordinate": 0.555,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
                   "type": "item",
                   "item": {
-                    "template-item-id": 22,
+                    "template-item-id": 20,
                     "rotation": "HWT"
                   },
                   "quantity": 1,
-                  "length": 0.3255,
-                  "width": 0.565,
-                  "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                  "length": 0.555,
+                  "width": 0.904,
+                  "panel-name": "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1",
                   "cut": null,
                   "cut-coordinate": 0,
                   "cut-half-thickness": 0,
                   "left-stock": null,
                   "right-stock": null,
-                  "grain-direction": 1,
+                  "grain-direction": 0,
                   "Description": null,
                   "ProcessOn": null,
                   "ProcessOnTypedObject": null,
@@ -28847,28 +30224,28 @@ const reportDataRaw ={
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 0.3255,
-                  "width": 0.63,
+                  "length": 1.86,
+                  "width": 0.904,
                   "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.565,
+                  "cut": "V",
+                  "cut-coordinate": 0.555,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
                     "type": "item",
                     "item": {
-                      "template-item-id": 22,
+                      "template-item-id": 20,
                       "rotation": "HWT"
                     },
                     "quantity": 1,
-                    "length": 0.3255,
-                    "width": 0.565,
-                    "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                    "length": 0.555,
+                    "width": 0.904,
+                    "panel-name": "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1",
                     "cut": null,
                     "cut-coordinate": 0,
                     "cut-half-thickness": 0,
                     "left-stock": null,
                     "right-stock": null,
-                    "grain-direction": 1,
+                    "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
                     "ProcessOnTypedObject": null,
@@ -28879,8 +30256,8 @@ const reportDataRaw ={
                     "type": "waste",
                     "item": null,
                     "quantity": 1,
-                    "length": 0.3255,
-                    "width": 0.06,
+                    "length": 1.3,
+                    "width": 0.904,
                     "panel-name": "",
                     "cut": null,
                     "cut-coordinate": 0,
@@ -28916,20 +30293,201 @@ const reportDataRaw ={
               "ForceExposeToEndUser": true
             },
             "right-stock": {
+              "type": "waste",
+              "item": null,
+              "quantity": 1,
+              "length": 2.44,
+              "width": 0.291,
+              "panel-name": "",
+              "cut": null,
+              "cut-coordinate": 0,
+              "cut-half-thickness": 0,
+              "left-stock": null,
+              "right-stock": null,
+              "grain-direction": 0,
+              "Description": null,
+              "ProcessOn": null,
+              "ProcessOnTypedObject": null,
+              "UserDefined": false,
+              "ForceExposeToEndUser": true
+            },
+            "grain-direction": 0,
+            "Description": null,
+            "ProcessOn": null,
+            "ProcessOnTypedObject": null,
+            "UserDefined": false,
+            "ForceExposeToEndUser": true
+          },
+          "grain-direction": 0,
+          "Description": null,
+          "ProcessOn": null,
+          "ProcessOnTypedObject": null,
+          "UserDefined": false,
+          "ForceExposeToEndUser": true
+        }
+      ],
+      "material": "MDF 16mm",
+      "name": "MDF 16mm",
+      "db-board-id": 4,
+      "thickness": 0.016,
+      "Description": null,
+      "ProcessOn": null,
+      "ProcessOnTypedObject": null,
+      "UserDefined": false,
+      "ForceExposeToEndUser": true
+    },
+    {
+      "version": 1,
+      "stocks": [
+        {
+          "type": null,
+          "template-stock-id": 4,
+          "item": null,
+          "quantity": 1,
+          "length": 2.44,
+          "width": 1.22,
+          "panel-name": "",
+          "cut": "V",
+          "cut-coordinate": 0.015,
+          "cut-half-thickness": 0.0025,
+          "left-stock": {
+            "type": "padding",
+            "item": null,
+            "quantity": 1,
+            "length": 0.015,
+            "width": 1.22,
+            "panel-name": "",
+            "cut": null,
+            "cut-coordinate": 0,
+            "cut-half-thickness": 0,
+            "left-stock": null,
+            "right-stock": null,
+            "grain-direction": 0,
+            "Description": null,
+            "ProcessOn": null,
+            "ProcessOnTypedObject": null,
+            "UserDefined": false,
+            "ForceExposeToEndUser": true
+          },
+          "right-stock": {
+            "type": null,
+            "item": null,
+            "quantity": 1,
+            "length": 2.42,
+            "width": 1.22,
+            "panel-name": "",
+            "cut": "V",
+            "cut-coordinate": 0.544,
+            "cut-half-thickness": 0.0025,
+            "left-stock": {
               "type": null,
               "item": null,
               "quantity": 1,
-              "length": 2.0895,
+              "length": 0.544,
+              "width": 1.22,
+              "panel-name": "",
+              "cut": "H",
+              "cut-coordinate": 0.015,
+              "cut-half-thickness": 0.0025,
+              "left-stock": {
+                "type": "padding",
+                "item": null,
+                "quantity": 1,
+                "length": 0.544,
+                "width": 0.015,
+                "panel-name": "",
+                "cut": null,
+                "cut-coordinate": 0,
+                "cut-half-thickness": 0,
+                "left-stock": null,
+                "right-stock": null,
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "right-stock": {
+                "type": null,
+                "item": null,
+                "quantity": 1,
+                "length": 0.544,
+                "width": 1.2,
+                "panel-name": "",
+                "cut": "H",
+                "cut-coordinate": 0.8506,
+                "cut-half-thickness": 0.0025,
+                "left-stock": {
+                  "type": "item",
+                  "item": {
+                    "template-item-id": 25,
+                    "rotation": "HWT"
+                  },
+                  "quantity": 1,
+                  "length": 0.544,
+                  "width": 0.8506,
+                  "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 1,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "right-stock": {
+                  "type": "waste",
+                  "item": null,
+                  "quantity": 1,
+                  "length": 0.544,
+                  "width": 0.3444,
+                  "panel-name": "",
+                  "cut": null,
+                  "cut-coordinate": 0,
+                  "cut-half-thickness": 0,
+                  "left-stock": null,
+                  "right-stock": null,
+                  "grain-direction": 0,
+                  "Description": null,
+                  "ProcessOn": null,
+                  "ProcessOnTypedObject": null,
+                  "UserDefined": false,
+                  "ForceExposeToEndUser": true
+                },
+                "grain-direction": 0,
+                "Description": null,
+                "ProcessOn": null,
+                "ProcessOnTypedObject": null,
+                "UserDefined": false,
+                "ForceExposeToEndUser": true
+              },
+              "grain-direction": 0,
+              "Description": null,
+              "ProcessOn": null,
+              "ProcessOnTypedObject": null,
+              "UserDefined": false,
+              "ForceExposeToEndUser": true
+            },
+            "right-stock": {
+              "type": null,
+              "item": null,
+              "quantity": 1,
+              "length": 1.871,
               "width": 1.22,
               "panel-name": "",
               "cut": "V",
-              "cut-coordinate": 0.3255,
+              "cut-coordinate": 0.544,
               "cut-half-thickness": 0.0025,
               "left-stock": {
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 0.3255,
+                "length": 0.544,
                 "width": 1.22,
                 "panel-name": "",
                 "cut": "H",
@@ -28939,7 +30497,7 @@ const reportDataRaw ={
                   "type": "padding",
                   "item": null,
                   "quantity": 1,
-                  "length": 0.3255,
+                  "length": 0.544,
                   "width": 0.015,
                   "panel-name": "",
                   "cut": null,
@@ -28958,22 +30516,22 @@ const reportDataRaw ={
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 0.3255,
+                  "length": 0.544,
                   "width": 1.2,
                   "panel-name": "",
                   "cut": "H",
-                  "cut-coordinate": 0.565,
+                  "cut-coordinate": 0.8506,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
                     "type": "item",
                     "item": {
-                      "template-item-id": 22,
+                      "template-item-id": 25,
                       "rotation": "HWT"
                     },
                     "quantity": 1,
-                    "length": 0.3255,
-                    "width": 0.565,
-                    "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                    "length": 0.544,
+                    "width": 0.8506,
+                    "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
                     "cut": null,
                     "cut-coordinate": 0,
                     "cut-half-thickness": 0,
@@ -28987,56 +30545,17 @@ const reportDataRaw ={
                     "ForceExposeToEndUser": true
                   },
                   "right-stock": {
-                    "type": null,
+                    "type": "waste",
                     "item": null,
                     "quantity": 1,
-                    "length": 0.3255,
-                    "width": 0.63,
+                    "length": 0.544,
+                    "width": 0.3444,
                     "panel-name": "",
-                    "cut": "H",
-                    "cut-coordinate": 0.565,
-                    "cut-half-thickness": 0.0025,
-                    "left-stock": {
-                      "type": "item",
-                      "item": {
-                        "template-item-id": 23,
-                        "rotation": "HWT"
-                      },
-                      "quantity": 1,
-                      "length": 0.3255,
-                      "width": 0.565,
-                      "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 1,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
-                    "right-stock": {
-                      "type": "waste",
-                      "item": null,
-                      "quantity": 1,
-                      "length": 0.3255,
-                      "width": 0.06,
-                      "panel-name": "",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
-                      "grain-direction": 0,
-                      "Description": null,
-                      "ProcessOn": null,
-                      "ProcessOnTypedObject": null,
-                      "UserDefined": false,
-                      "ForceExposeToEndUser": true
-                    },
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
                     "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
@@ -29062,17 +30581,17 @@ const reportDataRaw ={
                 "type": null,
                 "item": null,
                 "quantity": 1,
-                "length": 1.759,
+                "length": 1.322,
                 "width": 1.22,
                 "panel-name": "",
                 "cut": "V",
-                "cut-coordinate": 0.3255,
+                "cut-coordinate": 0.544,
                 "cut-half-thickness": 0.0025,
                 "left-stock": {
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 0.3255,
+                  "length": 0.544,
                   "width": 1.22,
                   "panel-name": "",
                   "cut": "H",
@@ -29082,7 +30601,7 @@ const reportDataRaw ={
                     "type": "padding",
                     "item": null,
                     "quantity": 1,
-                    "length": 0.3255,
+                    "length": 0.544,
                     "width": 0.015,
                     "panel-name": "",
                     "cut": null,
@@ -29101,22 +30620,22 @@ const reportDataRaw ={
                     "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 0.3255,
+                    "length": 0.544,
                     "width": 1.2,
                     "panel-name": "",
                     "cut": "H",
-                    "cut-coordinate": 0.565,
+                    "cut-coordinate": 0.8506,
                     "cut-half-thickness": 0.0025,
                     "left-stock": {
                       "type": "item",
                       "item": {
-                        "template-item-id": 23,
+                        "template-item-id": 25,
                         "rotation": "HWT"
                       },
                       "quantity": 1,
-                      "length": 0.3255,
-                      "width": 0.565,
-                      "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                      "length": 0.544,
+                      "width": 0.8506,
+                      "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
                       "cut": null,
                       "cut-coordinate": 0,
                       "cut-half-thickness": 0,
@@ -29130,56 +30649,17 @@ const reportDataRaw ={
                       "ForceExposeToEndUser": true
                     },
                     "right-stock": {
-                      "type": null,
+                      "type": "waste",
                       "item": null,
                       "quantity": 1,
-                      "length": 0.3255,
-                      "width": 0.63,
+                      "length": 0.544,
+                      "width": 0.3444,
                       "panel-name": "",
-                      "cut": "H",
-                      "cut-coordinate": 0.565,
-                      "cut-half-thickness": 0.0025,
-                      "left-stock": {
-                        "type": "item",
-                        "item": {
-                          "template-item-id": 23,
-                          "rotation": "HWT"
-                        },
-                        "quantity": 1,
-                        "length": 0.3255,
-                        "width": 0.565,
-                        "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 1,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
-                      "right-stock": {
-                        "type": "waste",
-                        "item": null,
-                        "quantity": 1,
-                        "length": 0.3255,
-                        "width": 0.06,
-                        "panel-name": "",
-                        "cut": null,
-                        "cut-coordinate": 0,
-                        "cut-half-thickness": 0,
-                        "left-stock": null,
-                        "right-stock": null,
-                        "grain-direction": 0,
-                        "Description": null,
-                        "ProcessOn": null,
-                        "ProcessOnTypedObject": null,
-                        "UserDefined": false,
-                        "ForceExposeToEndUser": true
-                      },
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
                       "grain-direction": 0,
                       "Description": null,
                       "ProcessOn": null,
@@ -29205,55 +30685,55 @@ const reportDataRaw ={
                   "type": null,
                   "item": null,
                   "quantity": 1,
-                  "length": 1.4285,
+                  "length": 0.773,
                   "width": 1.22,
                   "panel-name": "",
-                  "cut": "H",
-                  "cut-coordinate": 0.015,
+                  "cut": "V",
+                  "cut-coordinate": 0.3255,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
-                    "type": "padding",
-                    "item": null,
-                    "quantity": 1,
-                    "length": 1.4285,
-                    "width": 0.015,
-                    "panel-name": "",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 0,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
                     "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 1.4285,
-                    "width": 1.2,
+                    "length": 0.3255,
+                    "width": 1.22,
                     "panel-name": "",
                     "cut": "H",
-                    "cut-coordinate": 0.8506,
+                    "cut-coordinate": 0.015,
                     "cut-half-thickness": 0.0025,
                     "left-stock": {
+                      "type": "padding",
+                      "item": null,
+                      "quantity": 1,
+                      "length": 0.3255,
+                      "width": 0.015,
+                      "panel-name": "",
+                      "cut": null,
+                      "cut-coordinate": 0,
+                      "cut-half-thickness": 0,
+                      "left-stock": null,
+                      "right-stock": null,
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "right-stock": {
                       "type": null,
                       "item": null,
                       "quantity": 1,
-                      "length": 1.4285,
-                      "width": 0.8506,
+                      "length": 0.3255,
+                      "width": 1.2,
                       "panel-name": "",
-                      "cut": "V",
-                      "cut-coordinate": 0.3255,
+                      "cut": "H",
+                      "cut-coordinate": 0.8506,
                       "cut-half-thickness": 0.0025,
                       "left-stock": {
                         "type": "item",
                         "item": {
-                          "template-item-id": 20,
+                          "template-item-id": 26,
                           "rotation": "HWT"
                         },
                         "quantity": 1,
@@ -29273,19 +30753,91 @@ const reportDataRaw ={
                         "ForceExposeToEndUser": true
                       },
                       "right-stock": {
+                        "type": "waste",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 0.3255,
+                        "width": 0.3444,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "grain-direction": 0,
+                      "Description": null,
+                      "ProcessOn": null,
+                      "ProcessOnTypedObject": null,
+                      "UserDefined": false,
+                      "ForceExposeToEndUser": true
+                    },
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": null,
+                    "item": null,
+                    "quantity": 1,
+                    "length": 0.4425,
+                    "width": 1.22,
+                    "panel-name": "",
+                    "cut": "V",
+                    "cut-coordinate": 0.3255,
+                    "cut-half-thickness": 0.0025,
+                    "left-stock": {
+                      "type": null,
+                      "item": null,
+                      "quantity": 1,
+                      "length": 0.3255,
+                      "width": 1.22,
+                      "panel-name": "",
+                      "cut": "H",
+                      "cut-coordinate": 0.015,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "padding",
+                        "item": null,
+                        "quantity": 1,
+                        "length": 0.3255,
+                        "width": 0.015,
+                        "panel-name": "",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
                         "type": null,
                         "item": null,
                         "quantity": 1,
-                        "length": 1.098,
-                        "width": 0.8506,
+                        "length": 0.3255,
+                        "width": 1.2,
                         "panel-name": "",
-                        "cut": "V",
-                        "cut-coordinate": 0.3255,
+                        "cut": "H",
+                        "cut-coordinate": 0.8506,
                         "cut-half-thickness": 0.0025,
                         "left-stock": {
                           "type": "item",
                           "item": {
-                            "template-item-id": 20,
+                            "template-item-id": 26,
                             "rotation": "HWT"
                           },
                           "quantity": 1,
@@ -29305,56 +30857,17 @@ const reportDataRaw ={
                           "ForceExposeToEndUser": true
                         },
                         "right-stock": {
-                          "type": null,
+                          "type": "waste",
                           "item": null,
                           "quantity": 1,
-                          "length": 0.7675,
-                          "width": 0.8506,
+                          "length": 0.3255,
+                          "width": 0.3444,
                           "panel-name": "",
-                          "cut": "V",
-                          "cut-coordinate": 0.544,
-                          "cut-half-thickness": 0.0025,
-                          "left-stock": {
-                            "type": "item",
-                            "item": {
-                              "template-item-id": 21,
-                              "rotation": "HWT"
-                            },
-                            "quantity": 1,
-                            "length": 0.544,
-                            "width": 0.8506,
-                            "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                            "cut": null,
-                            "cut-coordinate": 0,
-                            "cut-half-thickness": 0,
-                            "left-stock": null,
-                            "right-stock": null,
-                            "grain-direction": 1,
-                            "Description": null,
-                            "ProcessOn": null,
-                            "ProcessOnTypedObject": null,
-                            "UserDefined": false,
-                            "ForceExposeToEndUser": true
-                          },
-                          "right-stock": {
-                            "type": "waste",
-                            "item": null,
-                            "quantity": 1,
-                            "length": 0.2185,
-                            "width": 0.8506,
-                            "panel-name": "",
-                            "cut": null,
-                            "cut-coordinate": 0,
-                            "cut-half-thickness": 0,
-                            "left-stock": null,
-                            "right-stock": null,
-                            "grain-direction": 0,
-                            "Description": null,
-                            "ProcessOn": null,
-                            "ProcessOnTypedObject": null,
-                            "UserDefined": false,
-                            "ForceExposeToEndUser": true
-                          },
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
                           "grain-direction": 0,
                           "Description": null,
                           "ProcessOn": null,
@@ -29380,8 +30893,8 @@ const reportDataRaw ={
                       "type": "waste",
                       "item": null,
                       "quantity": 1,
-                      "length": 1.4285,
-                      "width": 0.3444,
+                      "length": 0.112,
+                      "width": 1.22,
                       "panel-name": "",
                       "cut": null,
                       "cut-coordinate": 0,
@@ -29439,7 +30952,7 @@ const reportDataRaw ={
         },
         {
           "type": null,
-          "template-stock-id": 3,
+          "template-stock-id": 4,
           "item": null,
           "quantity": 1,
           "length": 2.44,
@@ -29519,7 +31032,7 @@ const reportDataRaw ={
                 "left-stock": {
                   "type": "item",
                   "item": {
-                    "template-item-id": 20,
+                    "template-item-id": 26,
                     "rotation": "HWT"
                   },
                   "quantity": 1,
@@ -29545,51 +31058,29 @@ const reportDataRaw ={
                   "length": 2.0895,
                   "width": 0.8506,
                   "panel-name": "",
-                  "cut": "V",
-                  "cut-coordinate": 0.544,
+                  "cut": "H",
+                  "cut-coordinate": 0.565,
                   "cut-half-thickness": 0.0025,
                   "left-stock": {
-                    "type": "item",
-                    "item": {
-                      "template-item-id": 21,
-                      "rotation": "HWT"
-                    },
-                    "quantity": 1,
-                    "length": 0.544,
-                    "width": 0.8506,
-                    "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
-                    "cut": null,
-                    "cut-coordinate": 0,
-                    "cut-half-thickness": 0,
-                    "left-stock": null,
-                    "right-stock": null,
-                    "grain-direction": 1,
-                    "Description": null,
-                    "ProcessOn": null,
-                    "ProcessOnTypedObject": null,
-                    "UserDefined": false,
-                    "ForceExposeToEndUser": true
-                  },
-                  "right-stock": {
                     "type": null,
                     "item": null,
                     "quantity": 1,
-                    "length": 1.5405,
-                    "width": 0.8506,
+                    "length": 2.0895,
+                    "width": 0.565,
                     "panel-name": "",
                     "cut": "V",
-                    "cut-coordinate": 0.544,
+                    "cut-coordinate": 0.3255,
                     "cut-half-thickness": 0.0025,
                     "left-stock": {
                       "type": "item",
                       "item": {
-                        "template-item-id": 21,
+                        "template-item-id": 24,
                         "rotation": "HWT"
                       },
                       "quantity": 1,
-                      "length": 0.544,
-                      "width": 0.8506,
-                      "panel-name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                      "length": 0.3255,
+                      "width": 0.565,
+                      "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
                       "cut": null,
                       "cut-coordinate": 0,
                       "cut-half-thickness": 0,
@@ -29603,17 +31094,212 @@ const reportDataRaw ={
                       "ForceExposeToEndUser": true
                     },
                     "right-stock": {
-                      "type": "waste",
+                      "type": null,
                       "item": null,
                       "quantity": 1,
-                      "length": 0.9915,
-                      "width": 0.8506,
+                      "length": 1.759,
+                      "width": 0.565,
                       "panel-name": "",
-                      "cut": null,
-                      "cut-coordinate": 0,
-                      "cut-half-thickness": 0,
-                      "left-stock": null,
-                      "right-stock": null,
+                      "cut": "V",
+                      "cut-coordinate": 0.3255,
+                      "cut-half-thickness": 0.0025,
+                      "left-stock": {
+                        "type": "item",
+                        "item": {
+                          "template-item-id": 24,
+                          "rotation": "HWT"
+                        },
+                        "quantity": 1,
+                        "length": 0.3255,
+                        "width": 0.565,
+                        "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                        "cut": null,
+                        "cut-coordinate": 0,
+                        "cut-half-thickness": 0,
+                        "left-stock": null,
+                        "right-stock": null,
+                        "grain-direction": 1,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
+                      "right-stock": {
+                        "type": null,
+                        "item": null,
+                        "quantity": 1,
+                        "length": 1.4285,
+                        "width": 0.565,
+                        "panel-name": "",
+                        "cut": "V",
+                        "cut-coordinate": 0.3255,
+                        "cut-half-thickness": 0.0025,
+                        "left-stock": {
+                          "type": "item",
+                          "item": {
+                            "template-item-id": 24,
+                            "rotation": "HWT"
+                          },
+                          "quantity": 1,
+                          "length": 0.3255,
+                          "width": 0.565,
+                          "panel-name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                          "cut": null,
+                          "cut-coordinate": 0,
+                          "cut-half-thickness": 0,
+                          "left-stock": null,
+                          "right-stock": null,
+                          "grain-direction": 1,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "right-stock": {
+                          "type": null,
+                          "item": null,
+                          "quantity": 1,
+                          "length": 1.098,
+                          "width": 0.565,
+                          "panel-name": "",
+                          "cut": "V",
+                          "cut-coordinate": 0.3255,
+                          "cut-half-thickness": 0.0025,
+                          "left-stock": {
+                            "type": "item",
+                            "item": {
+                              "template-item-id": 23,
+                              "rotation": "HWT"
+                            },
+                            "quantity": 1,
+                            "length": 0.3255,
+                            "width": 0.565,
+                            "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                            "cut": null,
+                            "cut-coordinate": 0,
+                            "cut-half-thickness": 0,
+                            "left-stock": null,
+                            "right-stock": null,
+                            "grain-direction": 1,
+                            "Description": null,
+                            "ProcessOn": null,
+                            "ProcessOnTypedObject": null,
+                            "UserDefined": false,
+                            "ForceExposeToEndUser": true
+                          },
+                          "right-stock": {
+                            "type": null,
+                            "item": null,
+                            "quantity": 1,
+                            "length": 0.7675,
+                            "width": 0.565,
+                            "panel-name": "",
+                            "cut": "V",
+                            "cut-coordinate": 0.3255,
+                            "cut-half-thickness": 0.0025,
+                            "left-stock": {
+                              "type": "item",
+                              "item": {
+                                "template-item-id": 23,
+                                "rotation": "HWT"
+                              },
+                              "quantity": 1,
+                              "length": 0.3255,
+                              "width": 0.565,
+                              "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                              "cut": null,
+                              "cut-coordinate": 0,
+                              "cut-half-thickness": 0,
+                              "left-stock": null,
+                              "right-stock": null,
+                              "grain-direction": 1,
+                              "Description": null,
+                              "ProcessOn": null,
+                              "ProcessOnTypedObject": null,
+                              "UserDefined": false,
+                              "ForceExposeToEndUser": true
+                            },
+                            "right-stock": {
+                              "type": null,
+                              "item": null,
+                              "quantity": 1,
+                              "length": 0.437,
+                              "width": 0.565,
+                              "panel-name": "",
+                              "cut": "V",
+                              "cut-coordinate": 0.3255,
+                              "cut-half-thickness": 0.0025,
+                              "left-stock": {
+                                "type": "item",
+                                "item": {
+                                  "template-item-id": 23,
+                                  "rotation": "HWT"
+                                },
+                                "quantity": 1,
+                                "length": 0.3255,
+                                "width": 0.565,
+                                "panel-name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1",
+                                "cut": null,
+                                "cut-coordinate": 0,
+                                "cut-half-thickness": 0,
+                                "left-stock": null,
+                                "right-stock": null,
+                                "grain-direction": 1,
+                                "Description": null,
+                                "ProcessOn": null,
+                                "ProcessOnTypedObject": null,
+                                "UserDefined": false,
+                                "ForceExposeToEndUser": true
+                              },
+                              "right-stock": {
+                                "type": "waste",
+                                "item": null,
+                                "quantity": 1,
+                                "length": 0.1065,
+                                "width": 0.565,
+                                "panel-name": "",
+                                "cut": null,
+                                "cut-coordinate": 0,
+                                "cut-half-thickness": 0,
+                                "left-stock": null,
+                                "right-stock": null,
+                                "grain-direction": 0,
+                                "Description": null,
+                                "ProcessOn": null,
+                                "ProcessOnTypedObject": null,
+                                "UserDefined": false,
+                                "ForceExposeToEndUser": true
+                              },
+                              "grain-direction": 0,
+                              "Description": null,
+                              "ProcessOn": null,
+                              "ProcessOnTypedObject": null,
+                              "UserDefined": false,
+                              "ForceExposeToEndUser": true
+                            },
+                            "grain-direction": 0,
+                            "Description": null,
+                            "ProcessOn": null,
+                            "ProcessOnTypedObject": null,
+                            "UserDefined": false,
+                            "ForceExposeToEndUser": true
+                          },
+                          "grain-direction": 0,
+                          "Description": null,
+                          "ProcessOn": null,
+                          "ProcessOnTypedObject": null,
+                          "UserDefined": false,
+                          "ForceExposeToEndUser": true
+                        },
+                        "grain-direction": 0,
+                        "Description": null,
+                        "ProcessOn": null,
+                        "ProcessOnTypedObject": null,
+                        "UserDefined": false,
+                        "ForceExposeToEndUser": true
+                      },
                       "grain-direction": 0,
                       "Description": null,
                       "ProcessOn": null,
@@ -29621,6 +31307,25 @@ const reportDataRaw ={
                       "UserDefined": false,
                       "ForceExposeToEndUser": true
                     },
+                    "grain-direction": 0,
+                    "Description": null,
+                    "ProcessOn": null,
+                    "ProcessOnTypedObject": null,
+                    "UserDefined": false,
+                    "ForceExposeToEndUser": true
+                  },
+                  "right-stock": {
+                    "type": "waste",
+                    "item": null,
+                    "quantity": 1,
+                    "length": 2.0895,
+                    "width": 0.2806,
+                    "panel-name": "",
+                    "cut": null,
+                    "cut-coordinate": 0,
+                    "cut-half-thickness": 0,
+                    "left-stock": null,
+                    "right-stock": null,
                     "grain-direction": 0,
                     "Description": null,
                     "ProcessOn": null,
@@ -29687,6 +31392,19 @@ const reportDataRaw ={
       "name": "Beech16",
       "db-board-id": 16,
       "thickness": 0.016,
+      "Description": null,
+      "ProcessOn": null,
+      "ProcessOnTypedObject": null,
+      "UserDefined": false,
+      "ForceExposeToEndUser": true
+    },
+    {
+      "version": 1,
+      "stocks": null,
+      "material": "",
+      "name": "",
+      "db-board-id": null,
+      "thickness": -1,
       "Description": null,
       "ProcessOn": null,
       "ProcessOnTypedObject": null,
@@ -29808,7 +31526,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "129.038189704947"
+          "value": "129.038"
         },
         {
           "alias": "TOOL_USED",
@@ -29927,11 +31645,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0506666666666667"
+          "value": "0.051"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "82.2230561542821"
+          "value": "82.223"
         },
         {
           "alias": "TOOL_USED",
@@ -30054,7 +31772,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "94.2230561542821"
+          "value": "94.223"
         },
         {
           "alias": "TOOL_USED",
@@ -30173,11 +31891,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0506666666666667"
+          "value": "0.051"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "97.3060777649152"
+          "value": "97.306"
         },
         {
           "alias": "TOOL_USED",
@@ -30296,11 +32014,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "56.4342212146586"
+          "value": "56.434"
         },
         {
           "alias": "TOOL_USED",
@@ -30419,11 +32137,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "79.0167212146586"
+          "value": "79.017"
         },
         {
           "alias": "TOOL_USED",
@@ -30546,7 +32264,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "94.6430561542821"
+          "value": "94.643"
         },
         {
           "alias": "TOOL_USED",
@@ -31065,7 +32783,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "94.7260777649152"
+          "value": "94.726"
         },
         {
           "alias": "TOOL_USED",
@@ -31184,11 +32902,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0900000000000004"
+          "value": "0.09"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "83.5730561542821"
+          "value": "83.573"
         },
         {
           "alias": "TOOL_USED",
@@ -31457,11 +33175,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "2.28317446507121"
+          "value": "2.283"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "178.60543189548"
+          "value": "178.605"
         },
         {
           "alias": "TOOL_USED",
@@ -31580,11 +33298,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "3.36090786212843"
+          "value": "3.361"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "178.605431895481"
+          "value": "178.605"
         },
         {
           "alias": "TOOL_USED",
@@ -31703,11 +33421,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.259359192785242"
+          "value": "0.259"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "96.1164424293172"
+          "value": "96.116"
         },
         {
           "alias": "TOOL_USED",
@@ -31826,11 +33544,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.0900000000000001"
+          "value": "0.09"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "154.163056154282"
+          "value": "154.163"
         },
         {
           "alias": "TOOL_USED",
@@ -32103,7 +33821,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "93.8030561542821"
+          "value": "93.803"
         },
         {
           "alias": "TOOL_USED",
@@ -32222,11 +33940,11 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUNUSED",
-          "value": "0.107999999999999"
+          "value": "0.108"
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "48.0582212146586"
+          "value": "48.058"
         },
         {
           "alias": "TOOL_USED",
@@ -32499,7 +34217,7 @@ const reportDataRaw ={
         },
         {
           "alias": "TOOL_TIMEUSED",
-          "value": "91.7444406726257"
+          "value": "91.744"
         },
         {
           "alias": "TOOL_USED",
@@ -32866,7 +34584,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -32997,7 +34715,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -33040,7 +34758,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -33052,7 +34770,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -34874,7 +36592,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -34886,7 +36604,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -35093,7 +36811,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -35136,7 +36854,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -35148,7 +36866,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -35267,7 +36985,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -35529,7 +37247,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -35541,7 +37259,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -35660,7 +37378,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -36141,7 +37859,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -36272,7 +37990,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -36315,7 +38033,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -36327,7 +38045,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -38149,7 +39867,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -38161,7 +39879,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -38237,7 +39955,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -38368,7 +40086,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -38411,7 +40129,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -38423,7 +40141,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -38542,7 +40260,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -38804,7 +40522,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -38816,7 +40534,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -38935,7 +40653,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -39416,7 +41134,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -39547,7 +41265,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -39590,7 +41308,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -39602,7 +41320,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -41424,7 +43142,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -41436,7 +43154,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -41512,7 +43230,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -41643,7 +43361,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -41686,7 +43404,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -41698,7 +43416,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -41817,7 +43535,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -42079,7 +43797,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -42091,7 +43809,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -42210,7 +43928,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -42691,7 +44409,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -42822,7 +44540,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -42865,7 +44583,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -42877,7 +44595,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -44699,7 +46417,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -44711,7 +46429,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "4.71238898038469"
+          "value": "4.712"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -44918,7 +46636,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_POINTANGLE",
-          "value": "2.0943951023932"
+          "value": "2.094"
         },
         {
           "alias": "SPINDLE_REFERENCE",
@@ -44961,7 +46679,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -44973,7 +46691,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -45092,7 +46810,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -45354,7 +47072,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -45366,7 +47084,7 @@ const reportDataRaw ={
         },
         {
           "alias": "SPINDLE_CANGLE",
-          "value": "3.14159265358979"
+          "value": "3.142"
         },
         {
           "alias": "SPINDLE_COR1",
@@ -45485,7 +47203,7 @@ const reportDataRaw ={
       "variables": [
         {
           "alias": "SPINDLE_AANGLE",
-          "value": "1.5707963267949"
+          "value": "1.571"
         },
         {
           "alias": "SPINDLE_ACTIVATION",
@@ -45616,21 +47334,48 @@ const reportDataRaw ={
     "articles": [
       {
         "type": "STOCK",
-        "name": "Oak 26mm",
+        "name": "Compound Top",
         "count": 1,
-        "quantity": 0.04478499999999982,
+        "quantity": 0.058565,
         "quantityUnit": "m3",
-        "unitCost": 400,
-        "cost": 17.913999999999927
+        "unitCost": 0.5,
+        "cost": 0.03
+      },
+      {
+        "type": "STOCK",
+        "name": "Oak 2mm",
+        "count": 1,
+        "quantity": 0.003445,
+        "quantityUnit": "m3",
+        "unitCost": 100,
+        "cost": 0.34
+      },
+      {
+        "type": "STOCK",
+        "name": "MDF 16mm",
+        "count": 1,
+        "quantity": 0.02756,
+        "quantityUnit": "m3",
+        "unitCost": 70,
+        "cost": 1.93
+      },
+      {
+        "type": "STOCK",
+        "name": "MDF 16mm",
+        "count": 1,
+        "quantity": 0.02756,
+        "quantityUnit": "m3",
+        "unitCost": 70,
+        "cost": 1.93
       },
       {
         "type": "PANEL_PROCESS_ZONE",
         "name": "Sanding",
         "count": 1,
-        "quantity": 1.7224999999999988,
+        "quantity": 1.7225,
         "quantityUnit": "m2",
         "unitCost": 100,
-        "cost": 172.2499999999999
+        "cost": 172.25
       },
       {
         "type": "STOCK",
@@ -45639,25 +47384,25 @@ const reportDataRaw ={
         "quantity": 0.0022002,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.15401399999999998
+        "cost": 0.15
       },
       {
         "type": "STOCK",
         "name": "MDF 5mm",
         "count": 1,
-        "quantity": 0.005390489999999779,
+        "quantity": 0.00539049,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.3773342999999845
+        "cost": 0.38
       },
       {
         "type": "PROGRAM",
         "name": "Back_Doors_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 2.153536495082452,
+        "quantity": 2.15354,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 2.153536495082452
+        "cost": 2.15
       },
       {
         "type": "STOCK",
@@ -45666,7 +47411,7 @@ const reportDataRaw ={
         "quantity": 0.012365124,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.7095371999999998
+        "cost": 3.71
       },
       {
         "type": "EDGEBAND",
@@ -45675,52 +47420,7 @@ const reportDataRaw ={
         "quantity": 0.593,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.779
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband2 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.5929999999999999,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.7789999999999995
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband3 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.817,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 2.4509999999999996
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband4 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.817,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 2.4509999999999996
-      },
-      {
-        "type": "STOCK",
-        "name": "Beech 19mm",
-        "count": 1,
-        "quantity": 0.009227673000001086,
-        "quantityUnit": "m3",
-        "unitCost": 300,
-        "cost": 2.768301900000326
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband1 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.5929999999999999,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.7789999999999995
+        "cost": 1.78
       },
       {
         "type": "EDGEBAND",
@@ -45729,7 +47429,7 @@ const reportDataRaw ={
         "quantity": 0.593,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.779
+        "cost": 1.78
       },
       {
         "type": "EDGEBAND",
@@ -45738,7 +47438,7 @@ const reportDataRaw ={
         "quantity": 0.817,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.4509999999999996
+        "cost": 2.45
       },
       {
         "type": "EDGEBAND",
@@ -45747,49 +47447,94 @@ const reportDataRaw ={
         "quantity": 0.817,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.4509999999999996
+        "cost": 2.45
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.009227673000000061,
+        "quantity": 0.009227673,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 2.768301900000018
+        "cost": 2.77
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband1 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.593,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.78
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband2 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.593,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.78
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband3 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.817,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 2.45
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband4 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.817,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 2.45
+      },
+      {
+        "type": "STOCK",
+        "name": "Beech 19mm",
+        "count": 1,
+        "quantity": 0.009227673,
+        "quantityUnit": "m3",
+        "unitCost": 300,
+        "cost": 2.77
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.002200200000000003,
+        "quantity": 0.0022002,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.1540140000000002
+        "cost": 0.15
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0011001000000000019,
+        "quantity": 0.0011001,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.33003000000000055
+        "cost": 0.33
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0022800000000000016,
+        "quantity": 0.00228,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.6840000000000005
+        "cost": 0.68
       },
       {
         "type": "PROGRAM",
         "name": "Machine not Configured - Kickboard_Doors_SwoodDesign_1 - Milling",
         "count": 1,
-        "quantity": 1.37122871368248,
+        "quantity": 1.37123,
         "quantityUnit": "Min",
         "unitCost": 0,
         "cost": 0
@@ -45798,52 +47543,52 @@ const reportDataRaw ={
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 1,
-        "quantity": 0.0011399999999999997,
+        "quantity": 0.00114,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.10829999999999998
+        "cost": 0.11
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.010829999999999944,
+        "quantity": 0.01083,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.7580999999999961
+        "cost": 0.76
       },
       {
         "type": "PROGRAM",
         "name": "Left_Doors_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 0.8259128746865027,
+        "quantity": 0.82591,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 0.8259128746865027
+        "cost": 0.83
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 1,
-        "quantity": 0.0011399999999999997,
+        "quantity": 0.00114,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.10829999999999998
+        "cost": 0.11
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.010829999999999944,
+        "quantity": 0.01083,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.7580999999999961
+        "cost": 0.76
       },
       {
         "type": "PROGRAM",
         "name": "Machine not Configured - Right_Doors_SwoodDesign_1 - Milling",
         "count": 1,
-        "quantity": 1.6226124071930303,
+        "quantity": 0.82526,
         "quantityUnit": "Min",
         "unitCost": 0,
         "cost": 0
@@ -45852,46 +47597,46 @@ const reportDataRaw ={
         "type": "STOCK",
         "name": "MDF 5mm",
         "count": 1,
-        "quantity": 0.01041930000000001,
+        "quantity": 0.0104193,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.7293510000000006
+        "cost": 0.73
       },
       {
         "type": "EDGEBAND",
         "name": "Edge Band1 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.9079999999999999,
+        "quantity": 0.908,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.7239999999999998
+        "cost": 2.72
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010351200000000074,
+        "quantity": 0.0103512,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.1053600000000223
+        "cost": 3.11
       },
       {
         "type": "PROGRAM",
         "name": "Bottom_High Cabinet_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 1.5788842692380356,
+        "quantity": 1.57888,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.5788842692380356
+        "cost": 1.58
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband1 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.47200000000000003,
+        "quantity": 0.472,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.4160000000000001
+        "cost": 1.42
       },
       {
         "type": "EDGEBAND",
@@ -45900,70 +47645,16 @@ const reportDataRaw ={
         "quantity": 1.1505,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4515000000000002
+        "cost": 3.45
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband3 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.47099999999999986,
+        "quantity": 0.471,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 1.4129999999999996
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband4 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 1.1495000000000002,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 3.4485000000000006
-      },
-      {
-        "type": "STOCK",
-        "name": "Beech 19mm",
-        "count": 1,
-        "quantity": 0.010326652000004398,
-        "quantityUnit": "m3",
-        "unitCost": 300,
-        "cost": 3.0979956000013193
-      },
-      {
-        "type": "PROGRAM",
-        "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
-        "count": 1,
-        "quantity": 3.014810106009186,
-        "quantityUnit": "Min",
-        "unitCost": 1,
-        "cost": 3.014810106009186
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband1 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.4719999999999999,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.4159999999999997
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband2 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 1.1505,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 3.4515000000000002
-      },
-      {
-        "type": "EDGEBAND",
-        "name": "Edgeband3 [ Mahogany B | MA1 ]",
-        "count": 1,
-        "quantity": 0.4710000000000001,
-        "quantityUnit": "m",
-        "unitCost": 3,
-        "cost": 1.4130000000000003
+        "cost": 1.41
       },
       {
         "type": "EDGEBAND",
@@ -45972,79 +47663,133 @@ const reportDataRaw ={
         "quantity": 1.1495,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4485
+        "cost": 3.45
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010326652000004986,
+        "quantity": 0.010326652,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.0979956000014957
+        "cost": 3.1
+      },
+      {
+        "type": "PROGRAM",
+        "name": "Front_Left Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
+        "count": 1,
+        "quantity": 3.01481,
+        "quantityUnit": "Min",
+        "unitCost": 1,
+        "cost": 3.01
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband1 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.472,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.42
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband2 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 1.1505,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 3.45
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband3 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 0.471,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 1.41
+      },
+      {
+        "type": "EDGEBAND",
+        "name": "Edgeband4 [ Mahogany B | MA1 ]",
+        "count": 1,
+        "quantity": 1.1495,
+        "quantityUnit": "m",
+        "unitCost": 3,
+        "cost": 3.45
+      },
+      {
+        "type": "STOCK",
+        "name": "Beech 19mm",
+        "count": 1,
+        "quantity": 0.010326652,
+        "quantityUnit": "m3",
+        "unitCost": 300,
+        "cost": 3.1
       },
       {
         "type": "PROGRAM",
         "name": "Front_Right Door_Door Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 1,
-        "quantity": 3.032772329293486,
+        "quantity": 3.03277,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 3.032772329293486
+        "cost": 3.03
       },
       {
         "type": "STOCK",
         "name": "Glass 7mm",
         "count": 1,
-        "quantity": 0.0022573810000000027,
+        "quantity": 0.002257381,
         "quantityUnit": "m3",
         "unitCost": 50,
-        "cost": 0.11286905000000014
+        "cost": 0.11
       },
       {
         "type": "STOCK",
         "name": "Glass 7mm",
         "count": 1,
-        "quantity": 0.0022573809999999993,
+        "quantity": 0.002257381,
         "quantityUnit": "m3",
         "unitCost": 50,
-        "cost": 0.11286904999999997
+        "cost": 0.11
       },
       {
         "type": "STOCK",
         "name": "Beech 16mm",
         "count": 3,
-        "quantity": 0.004429924800000001,
+        "quantity": 0.0044299248,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.9869323200000006
+        "cost": 3.99
       },
       {
         "type": "PROGRAM",
         "name": "Back_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 0.6358402655155594,
+        "quantity": 0.63584,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.9075207965466783
+        "cost": 1.91
       },
       {
         "type": "STOCK",
         "name": "Beech 16mm",
         "count": 3,
-        "quantity": 0.007403622400000091,
+        "quantity": 0.0074036224,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 6.663260160000082
+        "cost": 6.66
       },
       {
         "type": "PROGRAM",
         "name": "Bottom_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 0.7450902655155626,
+        "quantity": 0.74509,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 2.2352707965466876
+        "cost": 2.24
       },
       {
         "type": "EDGEBAND",
@@ -46053,25 +47798,25 @@ const reportDataRaw ={
         "quantity": 0.946,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 8.514
+        "cost": 8.51
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband2 [ Mahogany B | MA1 ]",
         "count": 3,
-        "quantity": 0.37949999999999995,
+        "quantity": 0.3795,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4154999999999998
+        "cost": 3.42
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband3 [ Mahogany B | MA1 ]",
         "count": 3,
-        "quantity": 0.37949999999999995,
+        "quantity": 0.3795,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 3.4154999999999998
+        "cost": 3.42
       },
       {
         "type": "EDGEBAND",
@@ -46080,106 +47825,106 @@ const reportDataRaw ={
         "quantity": 0.944,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 8.495999999999999
+        "cost": 8.5
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 3,
-        "quantity": 0.006839106999999967,
+        "quantity": 0.006839107,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 6.15519629999997
+        "cost": 6.16
       },
       {
         "type": "PROGRAM",
         "name": "Front_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 1.3943842692380355,
+        "quantity": 1.39438,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 4.183152807714107
+        "cost": 4.18
       },
       {
         "type": "STOCK",
         "name": "Beech 16mm",
         "count": 3,
-        "quantity": 0.002942520000000003,
+        "quantity": 0.00294252,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 2.6482680000000025
+        "cost": 2.65
       },
       {
         "type": "PROGRAM",
         "name": "Left_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 0.9868031842442062,
+        "quantity": 0.9868,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 2.9604095527326186
+        "cost": 2.96
       },
       {
         "type": "STOCK",
         "name": "Beech 16mm",
         "count": 3,
-        "quantity": 0.002942520000000003,
+        "quantity": 0.00294252,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 2.6482680000000025
+        "cost": 2.65
       },
       {
         "type": "PROGRAM",
         "name": "Right_Drawers Overlay_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 3,
-        "quantity": 0.49304026551555946,
+        "quantity": 0.49304,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.4791207965466784
+        "cost": 1.48
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband1 [ Mahogany B | MA1 ]",
         "count": 1,
-        "quantity": 0.9079999999999999,
+        "quantity": 0.908,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 2.7239999999999998
+        "cost": 2.72
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 1,
-        "quantity": 0.0010896000000000057,
+        "quantity": 0.0010896,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.10351200000000053
+        "cost": 0.1
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.010351200000000003,
+        "quantity": 0.0103512,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 0.7245840000000002
+        "cost": 0.72
       },
       {
         "type": "PROGRAM",
         "name": "Front Support_High Cabinet_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 7.045317962748585,
+        "quantity": 7.04532,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 7.045317962748585
+        "cost": 7.05
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.0018050000000000037,
+        "quantity": 0.001805,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 0.5415000000000011
+        "cost": 0.54
       },
       {
         "type": "EDGEBAND",
@@ -46188,97 +47933,97 @@ const reportDataRaw ={
         "quantity": 2.3,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 6.8999999999999995
+        "cost": 6.9
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 1,
-        "quantity": 0.0028799999999999993,
+        "quantity": 0.00288,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.27359999999999995
+        "cost": 0.27
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.0273600000000005,
+        "quantity": 0.02736,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 1.9152000000000349
+        "cost": 1.92
       },
       {
         "type": "PROGRAM",
         "name": "Left_High Cabinet_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 1.5504128746865027,
+        "quantity": 1.55041,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.5504128746865027
+        "cost": 1.55
       },
       {
         "type": "STOCK",
         "name": "Beech 19mm",
         "count": 1,
-        "quantity": 0.010092420000000143,
+        "quantity": 0.01009242,
         "quantityUnit": "m3",
         "unitCost": 300,
-        "cost": 3.027726000000043
+        "cost": 3.03
       },
       {
         "type": "PROGRAM",
         "name": "Partition_Partition Horizontal_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 1,
-        "quantity": 1.5648842692380358,
+        "quantity": 1.56488,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 1.5648842692380358
+        "cost": 1.56
       },
       {
         "type": "EDGEBAND",
         "name": "Edgeband1 [ Mahogany B | MA1 ]",
         "count": 2,
-        "quantity": 0.9039999999999999,
+        "quantity": 0.904,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 5.4239999999999995
+        "cost": 5.42
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 2,
-        "quantity": 0.0010034400000000084,
+        "quantity": 0.00100344,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.1906536000000016
+        "cost": 0.19
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 2,
-        "quantity": 0.0010034400000000084,
+        "quantity": 0.00100344,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.1906536000000016
+        "cost": 0.19
       },
       {
         "type": "STOCK",
         "name": "MDF 16mm",
         "count": 2,
-        "quantity": 0.008027519999999963,
+        "quantity": 0.00802752,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 1.1238527999999948
+        "cost": 1.12
       },
       {
         "type": "PROGRAM",
         "name": "Shelve_Removable Shelves_High Cabinet_SwoodDesign_1_1_Milling_1_Default",
         "count": 2,
-        "quantity": 1.5305740112104285,
+        "quantity": 1.53057,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 3.061148022420857
+        "cost": 3.06
       },
       {
         "type": "EDGEBAND",
@@ -46287,61 +48032,88 @@ const reportDataRaw ={
         "quantity": 2.3,
         "quantityUnit": "m",
         "unitCost": 3,
-        "cost": 6.8999999999999995
+        "cost": 6.9
       },
       {
         "type": "STOCK",
         "name": "Beech 1mm",
         "count": 1,
-        "quantity": 0.002880000000000014,
+        "quantity": 0.00288,
         "quantityUnit": "m3",
         "unitCost": 95,
-        "cost": 0.27360000000000134
+        "cost": 0.27
       },
       {
         "type": "STOCK",
         "name": "MDF 19mm",
         "count": 1,
-        "quantity": 0.02736000000000016,
+        "quantity": 0.02736,
         "quantityUnit": "m3",
         "unitCost": 70,
-        "cost": 1.9152000000000111
+        "cost": 1.92
       },
       {
         "type": "PROGRAM",
         "name": "Right_High Cabinet_SwoodDesign_1_Milling_1_Default",
         "count": 1,
-        "quantity": 11.026350000000003,
+        "quantity": 11.02635,
         "quantityUnit": "Min",
         "unitCost": 1,
-        "cost": 11.026350000000003
+        "cost": 11.03
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.08255000000000035,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127500000000017
+        "cost": 0.41
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.08255000000000035,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127500000000017
+        "cost": 0.41
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.08255000000000035,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127500000000017
+        "cost": 0.41
+      },
+      {
+        "type": "STOCK",
+        "name": "Steel",
+        "count": 1,
+        "quantity": 0.0381,
+        "quantityUnit": "m",
+        "unitCost": 5,
+        "cost": 0.19
+      },
+      {
+        "type": "STOCK",
+        "name": "Steel",
+        "count": 1,
+        "quantity": 0.08255,
+        "quantityUnit": "m",
+        "unitCost": 5,
+        "cost": 0.41
+      },
+      {
+        "type": "STOCK",
+        "name": "Steel",
+        "count": 1,
+        "quantity": 0.08255,
+        "quantityUnit": "m",
+        "unitCost": 5,
+        "cost": 0.41
       },
       {
         "type": "STOCK",
@@ -46350,88 +48122,61 @@ const reportDataRaw ={
         "quantity": 1.2349,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 6.1745
+        "cost": 6.17
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.0825499999999999,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127499999999995
+        "cost": 0.41
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.08255000000000035,
+        "quantity": 1.2349,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127500000000017
+        "cost": 6.17
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.08255000000000035,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.4127500000000017
+        "cost": 0.41
       },
       {
         "type": "STOCK",
         "name": "Steel",
         "count": 1,
-        "quantity": 0.03810000000000091,
+        "quantity": 0.08255,
         "quantityUnit": "m",
         "unitCost": 5,
-        "cost": 0.19050000000000455
+        "cost": 0.41
       },
       {
-        "type": "STOCK",
-        "name": "Steel",
+        "type": "CUTTINGPATTERN_BOARD",
+        "name": "Beech 19mm (1220x2440)",
         "count": 1,
-        "quantity": 1.2348999999999997,
-        "quantityUnit": "m",
-        "unitCost": 5,
-        "cost": 6.174499999999998
-      },
-      {
-        "type": "STOCK",
-        "name": "Steel",
-        "count": 1,
-        "quantity": 0.08255000000000035,
-        "quantityUnit": "m",
-        "unitCost": 5,
-        "cost": 0.4127500000000017
-      },
-      {
-        "type": "STOCK",
-        "name": "Steel",
-        "count": 1,
-        "quantity": 0.0825499999999999,
-        "quantityUnit": "m",
-        "unitCost": 5,
-        "cost": 0.4127499999999995
+        "quantity": 3,
+        "quantityUnit": "u",
+        "unitCost": 100,
+        "cost": 300
       },
       {
         "type": "CUTTINGPATTERN_BOARD",
         "name": "MDF 19mm (2000x3000)",
         "count": 1,
-        "quantity": 2,
+        "quantity": 1,
         "quantityUnit": "u",
         "unitCost": 50,
-        "cost": 100
-      },
-      {
-        "type": "CUTTINGPATTERN_BOARD",
-        "name": "Beech 19mm (1500x3000)",
-        "count": 1,
-        "quantity": 2,
-        "quantityUnit": "u",
-        "unitCost": 222,
-        "cost": 444
+        "cost": 50
       },
       {
         "type": "CUTTINGPATTERN_BOARD",
@@ -46444,6 +48189,15 @@ const reportDataRaw ={
       },
       {
         "type": "CUTTINGPATTERN_BOARD",
+        "name": "MDF 16mm (1220x2440)",
+        "count": 1,
+        "quantity": 1,
+        "quantityUnit": "u",
+        "unitCost": 20,
+        "cost": 20
+      },
+      {
+        "type": "CUTTINGPATTERN_BOARD",
         "name": "Beech 16mm (1220x2440)",
         "count": 1,
         "quantity": 2,
@@ -46452,7 +48206,7 @@ const reportDataRaw ={
         "cost": 200
       }
     ],
-    "cost": 1803.8327843334937
+    "cost": 1616.15
   },
   "swcps": [
     {
@@ -46497,7 +48251,7 @@ const reportDataRaw ={
     }
   ],
   "license": {
-    "certificate": "eyJsaWNlbnNlSW5mbyI6eyJzdGF0dXMiOnRydWUsInRpZXIiOjAsInR5cGUiOiJTdGFuZGFyZCIsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnlJRCI6IjEwNTEiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwic3RhdHVzU3VicyI6dHJ1ZSwibWVzc2FnZSI6IkxpY2Vuc2UgVmFsaWQifSwicHJvamVjdE5hbWUiOiJTd29vZERlc2lnbiIsInByb2plY3RQYXRoIjoiQzpcXFN3b29kIERhdGEgRGlyZWN0b3J5XFxTV09PRERlc2lnblxcRnJhbWVzXFxSZXBvcnQgRXhhbXBsZVxcU3dvb2REZXNpZ24uc2xkYXNtIiwiY3JlYXRlZERhdGUiOiIyMDI1LTEyLTA5VDE0OjMwOjQ3Ljc4ODU4ODkrMDA6MDAiLCJ0aWVyIjowLCJyZW5ld2FsRGF0ZSI6IjAxLzAxLzIxMDAiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwicGFuZWxzTGVuZ3RoIjoyOCwicHJvZ3JhbXNMZW5ndGgiOjE3LCJhc3NlbWJsaWVzTGVuZ3RoIjoxMSwicGFydHNMZW5ndGgiOjM2fQ==.L+TSUvpt3cQEXIVk5kF5/39MjBd0hCg4wiE8ypMRlbdVmDyadX/UFaOdnvnW3+f/CC6Kk0+NqyKn74KWFkCvfxWZYHoZomt+g7qna3nfIEx1IPmn4BlHW1t73eK90dcz",
+    "certificate": "eyJsaWNlbnNlSW5mbyI6eyJzdGF0dXMiOnRydWUsInRpZXIiOjAsInR5cGUiOiJTdGFuZGFyZCIsInJlbmV3YWxEYXRlIjoiMDEvMDEvMjEwMCIsImNvbXBhbnlJRCI6IjEwNTEiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwic3RhdHVzU3VicyI6dHJ1ZSwibWVzc2FnZSI6IkxpY2Vuc2UgVmFsaWQifSwicHJvamVjdE5hbWUiOiJTd29vZERlc2lnbiIsInByb2plY3RQYXRoIjoiQzpcXFN3b29kIERhdGEgRGlyZWN0b3J5XFxTV09PRERlc2lnblxcRnJhbWVzXFxSZXBvcnQgRXhhbXBsZVxcU3dvb2REZXNpZ24uc2xkYXNtIiwiY3JlYXRlZERhdGUiOiIyMDI2LTA1LTE4VDIyOjU5OjQxLjI5OTg2OTcrMDE6MDAiLCJ0aWVyIjowLCJyZW5ld2FsRGF0ZSI6IjAxLzAxLzIxMDAiLCJjb21wYW55IjoiU29saWQgU29sdXRpb25zIiwicGFuZWxzTGVuZ3RoIjoyOCwicHJvZ3JhbXNMZW5ndGgiOjE3LCJhc3NlbWJsaWVzTGVuZ3RoIjoxMSwicGFydHNMZW5ndGgiOjM2fQ==.Lhj96GfYAryaBTwDqFwSYrbk9SGrDJ/zOWQtmrxj2/4S64mSBGBHyPN9kOaISbgLPExJY6EjcpkI1yhPHlMLXtFJCCtqeKLeMX0OF0rIsKiHb0lMA1Nh0F/c4o+XjC+e",
     "status": true,
     "tier": 0,
     "company": "Solid Solutions",
